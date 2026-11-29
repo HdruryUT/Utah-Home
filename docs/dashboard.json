@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0728,
@@ -303,7 +303,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -625,7 +625,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -702,7 +702,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1028,96 +1028,11 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 375000
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "230-e-700-n-american-fork",
-   "address": "230 E 700 N",
-   "city": "American Fork",
-   "region": "North",
-   "price": 340000,
-   "beds": 5,
-   "baths": 2,
-   "sqft": 2236,
-   "price_per_sqft": 152,
-   "lot_acres": 0.25,
-   "year_built": 1973,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": 1,
-   "url": "https://www.century21.com/homes/detail/ut/american-fork/230-e-700-n/lid-P00800000HJz2d0WcRwZMOHxl9eTVEFkL9X8VPFc",
-   "photo": "https://images-listings.century21.com/SL/21/94/60/7/_P/2194607_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 3,
-   "description": "Fix-and-flip / handyman property. Cash offers only, sold as-is, new roof 2024. Occupied, showings by appointment.",
-   "mls": "2194607",
-   "source": "Century21",
-   "stretch": false,
-   "fit_score": 60,
-   "score_breakdown": {
-    "profit": 28.1,
-    "affordability": 3.8,
-    "resale_layout": 15.0,
-    "value_vs_market": 15.0,
-    "condition": 3.5,
-    "price": 1.9,
-    "lot_garage": 5.0,
-    "hoa": 3.0,
-    "days_on_market": 0,
-    "dealbreakers": -15
-   },
-   "pros": [
-    "$152/sqft vs ~$223 American Fork median (32% below)",
-    "Roomy: 2,236 sqft",
-    "Big lot: 0.25 ac",
-    "Has a garage",
-    "Newer roof",
-    "Strong profit potential: ~$94k after fixing up and selling in 3 yrs",
-    "Clears ~$40k profit even at asking price",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "Built 1973: check for lead paint, the electrical, and the sewer line",
-    "Heavy fixer: may be hard to live in or finance while you work on it",
-    "Cash offers only: you can't use a mortgage",
-    "Payment ~$2,682/mo: doable but tight",
-    "Needs ~$143k cash to buy and fix: more than your cash budget"
-   ],
-   "rehab_tier": "heavy",
-   "market_value": 498628,
-   "arv": 544000,
-   "rehab_cost": 122980,
-   "selling_costs": 32640,
-   "buy_hold_costs": 10200,
-   "flip_profit": 38180,
-   "flip_roi_pct": 8.1,
-   "live_in_years": 3,
-   "live_in_value": 603143,
-   "live_in_gain": 93774,
-   "live_in_roi_pct": 65,
-   "max_offer": 392000,
-   "buy_closing": 10200,
-   "sale_costs": 36189,
-   "target_profit": 40000,
-   "monthly_payment": 2682,
-   "payment_level": "tight",
-   "down_pct": 0.03,
-   "pmi_monthly": 179,
-   "cash_needed": 143380,
-   "cash_ok": false,
-   "status": "pending",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-11-19",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 340000
     }
    ],
    "price_drop": 0
@@ -1349,7 +1264,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1669,7 +1584,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2380,7 +2295,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2714,85 +2629,6 @@
    "price_drop": 4999
   },
   {
-   "id": "146-n-100-w-springville",
-   "address": "146 N 100 W",
-   "city": "Springville",
-   "region": "South",
-   "price": 387500,
-   "beds": 3,
-   "baths": 1,
-   "sqft": 1346,
-   "price_per_sqft": 288,
-   "lot_acres": 0.14,
-   "year_built": 1938,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": 2,
-   "url": "https://www.century21.com/homes/detail/ut/springville/146-n-100-w/lid-P00800000HJw6KrThvDPrqWOLTT0Wxs3T2QxevGe",
-   "photo": "https://images-listings.century21.com/SL/21/94/53/9/_P/2194539_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 26,
-   "description": "Central Springville near downtown. 3-bed, 1-bath with attached garage and carport; room for the buyer's own updates.",
-   "mls": "2194539",
-   "source": "Century21",
-   "stretch": true,
-   "fit_score": 47,
-   "score_breakdown": {
-    "profit": 8.2,
-    "affordability": 9.3,
-    "resale_layout": 11.2,
-    "value_vs_market": 0.9,
-    "condition": 10.0,
-    "price": 0.3,
-    "lot_garage": 4.0,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "Has a garage",
-    "Offer $375k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates"
-   ],
-   "cons": [
-    "Stretch: $8k over your $380k target",
-    "$288/sqft is above the ~$246 Springville median",
-    "Only 1 bathroom: adding a second is a common value-add",
-    "Built 1938: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,720/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 331116,
-   "arv": 441340,
-   "rehab_cost": 33650,
-   "selling_costs": 26480,
-   "buy_hold_costs": 11625,
-   "flip_profit": -17915,
-   "flip_roi_pct": -4.1,
-   "live_in_years": 3,
-   "live_in_value": 489322,
-   "live_in_gain": 27187,
-   "live_in_roi_pct": 30,
-   "max_offer": 375000,
-   "buy_closing": 11625,
-   "sale_costs": 29359,
-   "target_profit": 40000,
-   "monthly_payment": 2720,
-   "payment_level": "tight",
-   "down_pct": 0.115,
-   "pmi_monthly": 109,
-   "cash_needed": 89838,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-11-19",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 387500
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "1064-e-400-s-springville",
    "address": "1064 E 400 S",
    "city": "Springville",
@@ -3104,7 +2940,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -3345,7 +3181,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -3592,7 +3428,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3677,7 +3513,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -4158,7 +3994,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -4398,7 +4234,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -4487,90 +4323,6 @@
     {
      "date": "2026-11-13",
      "price": 389999
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "1716-n-1230-e-payson",
-   "address": "1716 N 1230 E",
-   "city": "Payson",
-   "region": "South",
-   "price": 379490,
-   "beds": 3,
-   "baths": 3,
-   "sqft": 1554,
-   "price_per_sqft": 244,
-   "lot_acres": 0.06,
-   "year_built": 2021,
-   "garage": true,
-   "hoa_monthly": 100,
-   "days_on_market": 52,
-   "url": "https://www.coldwellbankerhomes.com/ut/payson/1716-n-1230-e/pid_73750906/",
-   "photo": "https://images-listings.century21.com/SL/21/85/47/0/_P/2185470_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 35,
-   "description": "Accepting backup offers. Seller offers up to $11,500 toward closing costs or rate buydown. Modern 3 bed with quartz counters, mountain views.",
-   "mls": "2185470",
-   "source": "Century21",
-   "stretch": false,
-   "fit_score": 38,
-   "score_breakdown": {
-    "profit": 3.2,
-    "affordability": 10.9,
-    "resale_layout": 15.0,
-    "value_vs_market": 4.1,
-    "condition": 4.5,
-    "price": 0.5,
-    "lot_garage": 2.5,
-    "hoa": 0,
-    "days_on_market": 2.0,
-    "dealbreakers": -5
-   },
-   "pros": [
-    "Has a garage",
-    "Newer build (2021)",
-    "On market 52 days: room to negotiate",
-    "Seller is offering a rate buydown",
-    "Seller is offering closing-cost help",
-    "Offer $351k or less to clear ~$40k profit",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "Small lot: 0.06 ac",
-    "HOA $100/mo",
-    "Already under contract (accepting backup offers)",
-    "Thin profit: only ~$11k after fixing up and selling in 3 yrs",
-    "Payment ~$2,588/mo: doable but tight"
-   ],
-   "rehab_tier": "light",
-   "market_value": 357420,
-   "arv": 400310,
-   "rehab_cost": 15540,
-   "selling_costs": 24019,
-   "buy_hold_costs": 11385,
-   "flip_profit": -30123,
-   "flip_roi_pct": -7.4,
-   "live_in_years": 3,
-   "live_in_value": 443831,
-   "live_in_gain": 10786,
-   "live_in_roi_pct": 12,
-   "max_offer": 351000,
-   "buy_closing": 11385,
-   "sale_costs": 26630,
-   "target_profit": 40000,
-   "monthly_payment": 2588,
-   "payment_level": "tight",
-   "down_pct": 0.165,
-   "pmi_monthly": 58,
-   "cash_needed": 89541,
-   "cash_ok": true,
-   "status": "pending",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 379490
     }
    ],
    "price_drop": 0
@@ -4720,7 +4472,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -4959,7 +4711,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-12",

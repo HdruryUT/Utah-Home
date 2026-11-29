@@ -161,7 +161,7 @@
     "year_built": 2026
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -257,7 +257,7 @@
      "price": 387500
     }
    ],
-   "status": "active"
+   "status": "gone"
   },
   "146-w-200-n-springville": {
    "data": {
@@ -299,7 +299,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/15-n-jordan-river-way-373/pid_71929982/"
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -391,14 +391,14 @@
     "year_built": 2021
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 379490
     }
    ],
-   "status": "pending"
+   "status": "gone"
   },
   "175-n-700-e-springville": {
    "data": {
@@ -631,7 +631,7 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -664,7 +664,7 @@
     "year_built": 1942
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -729,7 +729,7 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -768,7 +768,7 @@
      "price": 340000
     }
    ],
-   "status": "pending"
+   "status": "gone"
   },
   "244-e-center-st-spanish-fork": {
    "data": {
@@ -1011,7 +1011,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1113,7 +1113,7 @@
     "year_built": 1913
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1197,7 +1197,7 @@
     "url": "https://www.century21.com/homes/detail/ut/payson/368-s-1000-w/lid-P00800000H7NbbykKe3MFZOnS2zqXyYafLZQQB2V"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1297,7 +1297,7 @@
     "year_built": 1923
    },
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -1887,7 +1887,7 @@
     "year_built": 1882
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2018,7 +2018,7 @@
     "year_built": 1913
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -2222,7 +2222,7 @@
     "year_built": 1918
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2356,7 +2356,7 @@
     "year_built": 1974
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2389,7 +2389,7 @@
     "year_built": 1958
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -2420,7 +2420,7 @@
     "year_built": 1950
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-29",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -2430,5 +2430,5 @@
    "status": "active"
   }
  },
- "updated": "2026-11-28"
+ "updated": "2026-11-29"
 }
