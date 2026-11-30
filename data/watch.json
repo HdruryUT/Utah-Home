@@ -17,12 +17,6 @@
   "price": 399800,
   "first_seen": "2026-11-07"
  },
- "/ut/spanish-fork/136-e-900-n/pid_74390622/": {
-  "address": "136 E 900 N",
-  "city": "Spanish Fork",
-  "price": 399000,
-  "first_seen": "2026-11-07"
- },
  "/ut/spanish-fork/241-w-300-s/pid_74421896/": {
   "address": "241 W 300 S",
   "city": "Spanish Fork",
@@ -868,5 +862,35 @@
   "city": "Eagle Mountain",
   "price": 419490,
   "first_seen": "2026-11-28"
+ },
+ "/ut/saratoga-springs/81-n-jordan-river-way/pid_74609853/": {
+  "address": "81 N Jordan River Way",
+  "city": "Saratoga Springs",
+  "price": 444990,
+  "first_seen": "2026-11-30"
+ },
+ "/ut/eagle-mountain/1349-e-reichert-st/pid_74546618/": {
+  "address": "1349 E Reichert St",
+  "city": "Eagle Mountain",
+  "price": 439000,
+  "first_seen": "2026-11-30"
+ },
+ "/ut/orem/309-s-400-e/pid_74538970/": {
+  "address": "309 S 400 E",
+  "city": "Orem",
+  "price": 439900,
+  "first_seen": "2026-11-30"
+ },
+ "/ut/payson/816-n-600-e/pid_74527901/": {
+  "address": "816 N 600 E",
+  "city": "Payson",
+  "price": 440000,
+  "first_seen": "2026-11-30"
+ },
+ "/ut/spanish-fork/587-s-1500-e/pid_74486364/": {
+  "address": "587 S 1500 E",
+  "city": "Spanish Fork",
+  "price": 449900,
+  "first_seen": "2026-11-30"
  }
 }

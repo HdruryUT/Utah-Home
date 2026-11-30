@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0728,
@@ -138,7 +138,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -383,11 +383,91 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 275000
+    }
+   ],
+   "price_drop": 0
+  },
+  {
+   "id": "492-s-700-w-provo",
+   "address": "492 S 700 W",
+   "city": "Provo",
+   "region": "Central",
+   "price": 320000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 1376,
+   "price_per_sqft": 233,
+   "lot_acres": 0.57,
+   "year_built": 1904,
+   "garage": true,
+   "hoa_monthly": 0,
+   "days_on_market": null,
+   "url": "https://www.coldwellbankerhomes.com/ut/provo/492-s-700-w/pid_74923979/",
+   "photo": "https://images-listings.century21.com/SL/22/00/43/2/_P/2200432_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 4,
+   "description": "Bungalow/cottage on 0.57 acres, under contract; square footage from tax records.",
+   "mls": "2200432",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 68,
+   "score_breakdown": {
+    "profit": 17.5,
+    "affordability": 15.0,
+    "resale_layout": 5.2,
+    "value_vs_market": 9.5,
+    "condition": 10.0,
+    "price": 2.6,
+    "lot_garage": 5.0,
+    "hoa": 3.0,
+    "days_on_market": 0
+   },
+   "pros": [
+    "$233/sqft vs ~$263 Provo median (12% below)",
+    "Big lot: 0.57 ac",
+    "Has a garage",
+    "Clears ~$40k profit even at asking price",
+    "Dated but livable: room to add value with cosmetic updates",
+    "Payment ~$2,209/mo: comfortable for your budget",
+    "Trim the fix-up by ~$3k to reach 15% down and lower PMI"
+   ],
+   "cons": [
+    "Built 1904: check for lead paint, the electrical, and the sewer line",
+    "2 bed / 1 bath: fewer buyers when you sell"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 361888,
+   "arv": 405315,
+   "rehab_cost": 34400,
+   "selling_costs": 24319,
+   "buy_hold_costs": 9600,
+   "flip_profit": 16996,
+   "flip_roi_pct": 4.7,
+   "live_in_years": 3,
+   "live_in_value": 449380,
+   "live_in_gain": 58417,
+   "live_in_roi_pct": 66,
+   "max_offer": 338000,
+   "buy_closing": 9600,
+   "sale_costs": 26963,
+   "target_profit": 40000,
+   "monthly_payment": 2209,
+   "payment_level": "comfortable",
+   "down_pct": 0.14,
+   "pmi_monthly": 87,
+   "cash_needed": 88800,
+   "cash_ok": true,
+   "status": "pending",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 320000
     }
    ],
    "price_drop": 0
@@ -544,7 +624,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -780,7 +860,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -861,7 +941,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1109,11 +1189,89 @@
    "cash_ok": false,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 275000
+    }
+   ],
+   "price_drop": 0
+  },
+  {
+   "id": "136-e-900-n-spanish-fork",
+   "address": "136 E 900 N",
+   "city": "Spanish Fork",
+   "region": "South",
+   "price": 395000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1980,
+   "price_per_sqft": 199,
+   "lot_acres": 0.1,
+   "year_built": 1992,
+   "garage": true,
+   "hoa_monthly": 0,
+   "days_on_market": 39,
+   "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/136-e-900-n/pid_74390622/",
+   "photo": "https://images-listings.century21.com/SL/21/92/46/3/_P/2192463_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 7,
+   "description": "Rambler/ranch listed as a starter home in a desirable location; carport.",
+   "mls": "2192463",
+   "source": "Coldwell Banker",
+   "stretch": true,
+   "fit_score": 60,
+   "score_breakdown": {
+    "profit": 13.6,
+    "affordability": 6.7,
+    "resale_layout": 15.0,
+    "value_vs_market": 8.4,
+    "condition": 10.0,
+    "price": 0.0,
+    "lot_garage": 2.5,
+    "hoa": 3.0,
+    "days_on_market": 1.0
+   },
+   "pros": [
+    "Roomy: 1,980 sqft",
+    "Has a garage",
+    "Clears ~$40k profit even at asking price",
+    "Dated but livable: room to add value with cosmetic updates",
+    "3+ bed / 2 bath: the layout most buyers want when you sell"
+   ],
+   "cons": [
+    "Stretch: $15k over your $380k target",
+    "Payment ~$2,935/mo: likely more than you'd want to carry"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 429660,
+   "arv": 481219,
+   "rehab_cost": 49500,
+   "selling_costs": 28873,
+   "buy_hold_costs": 11850,
+   "flip_profit": -4004,
+   "flip_roi_pct": -0.9,
+   "live_in_years": 3,
+   "live_in_value": 533536,
+   "live_in_gain": 45174,
+   "live_in_roi_pct": 51,
+   "max_offer": 400000,
+   "buy_closing": 11850,
+   "sale_costs": 32012,
+   "target_profit": 40000,
+   "monthly_payment": 2935,
+   "payment_level": "high",
+   "down_pct": 0.07,
+   "pmi_monthly": 153,
+   "cash_needed": 89000,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 395000
     }
    ],
    "price_drop": 0
@@ -1185,7 +1343,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1344,7 +1502,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1752,81 +1910,92 @@
    "price_drop": 0
   },
   {
-   "id": "146-w-200-n-springville",
-   "address": "146 W 200 N",
-   "city": "Springville",
-   "region": "South",
-   "price": 385000,
-   "beds": 4,
+   "id": "111-e-700-s-pleasant-grove",
+   "address": "111 E 700 S",
+   "city": "Pleasant Grove",
+   "region": "North",
+   "price": 355000,
+   "beds": 3,
    "baths": 1,
-   "sqft": 1842,
-   "price_per_sqft": 209,
-   "lot_acres": null,
-   "year_built": null,
-   "garage": null,
+   "sqft": 1277,
+   "price_per_sqft": 278,
+   "lot_acres": 0.17,
+   "year_built": 1956,
+   "garage": true,
    "hoa_monthly": 0,
    "days_on_market": null,
-   "url": "https://www.century21.com/homes/detail/ut/springville/146-w-200-n/lid-P00800000HHosrUNwx7uNJp8PFckMmP1EnPueSyo",
-   "photo": "https://images-listings.century21.com/SL/21/87/26/2/_P/2187262_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 44,
-   "description": null,
-   "mls": null,
-   "source": "Century21",
-   "stretch": true,
-   "fit_score": 52,
+   "url": "https://www.coldwellbankerhomes.com/ut/pleasant-grove/111-e-700-s/pid_74376228/",
+   "photo": "https://images-listings.century21.com/SL/21/92/32/0/_P/2192320_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 16,
+   "description": "Single-family home with two bedrooms and a flex third room with its own outside entrance (massage studio). Private yard, close to I-15.",
+   "mls": "2192320",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 53,
    "score_breakdown": {
-    "profit": 10.6,
-    "affordability": 8.0,
-    "resale_layout": 12.8,
-    "value_vs_market": 7.1,
+    "profit": 7.7,
+    "affordability": 12.4,
+    "resale_layout": 11.2,
+    "value_vs_market": 2.8,
     "condition": 10.0,
-    "price": 0.3,
-    "lot_garage": 0,
+    "price": 1.4,
+    "lot_garage": 4.0,
     "hoa": 3.0,
     "days_on_market": 0
    },
    "pros": [
-    "Roomy: 1,842 sqft",
-    "Offer $381k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates"
+    "Has a garage",
+    "Price dropped $30k",
+    "Offer $341k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates",
+    "Trim the fix-up by ~$7k to reach 15% down and lower PMI"
    ],
    "cons": [
-    "Stretch: $5k over your $380k target",
+    "$278/sqft is above the ~$251 Pleasant Grove median",
     "Only 1 bathroom: adding a second is a common value-add",
-    "Payment ~$2,835/mo: likely more than you'd want to carry"
+    "Built 1956: check for lead paint, the electrical, and the sewer line",
+    "Payment ~$2,464/mo: doable but tight"
    ],
    "rehab_tier": "medium",
-   "market_value": 399714,
-   "arv": 458680,
-   "rehab_cost": 46050,
-   "selling_costs": 27521,
-   "buy_hold_costs": 11550,
-   "flip_profit": -11441,
-   "flip_roi_pct": -2.6,
+   "market_value": 320527,
+   "arv": 406080,
+   "rehab_cost": 31925,
+   "selling_costs": 24365,
+   "buy_hold_costs": 10650,
+   "flip_profit": -15860,
+   "flip_roi_pct": -4.0,
    "live_in_years": 3,
-   "live_in_value": 508547,
-   "live_in_gain": 35434,
-   "live_in_roi_pct": 40,
-   "max_offer": 381000,
-   "buy_closing": 11550,
-   "sale_costs": 30513,
+   "live_in_value": 450228,
+   "live_in_gain": 25639,
+   "live_in_roi_pct": 29,
+   "max_offer": 341000,
+   "buy_closing": 10650,
+   "sale_costs": 27014,
    "target_profit": 40000,
-   "monthly_payment": 2835,
-   "payment_level": "high",
-   "down_pct": 0.08,
-   "pmi_monthly": 148,
-   "cash_needed": 88400,
+   "monthly_payment": 2464,
+   "payment_level": "tight",
+   "down_pct": 0.13,
+   "pmi_monthly": 98,
+   "cash_needed": 88725,
    "cash_ok": true,
-   "status": "pending",
+   "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 385000
+    },
+    {
+     "date": "2026-11-19",
+     "price": 375000
+    },
+    {
+     "date": "2026-11-30",
+     "price": 355000
     }
    ],
-   "price_drop": 0
+   "price_drop": 30000
   },
   {
    "id": "341-e-200-s-provo",
@@ -2133,7 +2302,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2374,7 +2543,7 @@
    "cash_ok": false,
    "status": "pending",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -2382,89 +2551,6 @@
     }
    ],
    "price_drop": 0
-  },
-  {
-   "id": "111-e-700-s-pleasant-grove",
-   "address": "111 E 700 S",
-   "city": "Pleasant Grove",
-   "region": "North",
-   "price": 375000,
-   "beds": 3,
-   "baths": 1,
-   "sqft": 1277,
-   "price_per_sqft": 294,
-   "lot_acres": 0.17,
-   "year_built": 1956,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": null,
-   "url": "https://www.coldwellbankerhomes.com/ut/pleasant-grove/111-e-700-s/pid_74376228/",
-   "photo": "https://images-listings.century21.com/SL/21/92/32/0/_P/2192320_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 16,
-   "description": "Single-family home with two bedrooms and a flex third room with its own outside entrance (massage studio). Private yard, close to I-15.",
-   "mls": "2192320",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 48,
-   "score_breakdown": {
-    "profit": 7.8,
-    "affordability": 10.5,
-    "resale_layout": 11.2,
-    "value_vs_market": 0.9,
-    "condition": 10.0,
-    "price": 0.7,
-    "lot_garage": 4.0,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "Has a garage",
-    "Price dropped $10k",
-    "Offer $361k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates"
-   ],
-   "cons": [
-    "$294/sqft is above the ~$251 Pleasant Grove median",
-    "Only 1 bathroom: adding a second is a common value-add",
-    "Built 1956: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,623/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 320527,
-   "arv": 426080,
-   "rehab_cost": 31925,
-   "selling_costs": 25565,
-   "buy_hold_costs": 11250,
-   "flip_profit": -17660,
-   "flip_roi_pct": -4.2,
-   "live_in_years": 3,
-   "live_in_value": 472403,
-   "live_in_gain": 25883,
-   "live_in_roi_pct": 29,
-   "max_offer": 361000,
-   "buy_closing": 11250,
-   "sale_costs": 28344,
-   "target_profit": 40000,
-   "monthly_payment": 2623,
-   "payment_level": "tight",
-   "down_pct": 0.12,
-   "pmi_monthly": 104,
-   "cash_needed": 88175,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-11-28",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 385000
-    },
-    {
-     "date": "2026-11-19",
-     "price": 375000
-    }
-   ],
-   "price_drop": 10000
   },
   {
    "id": "175-n-700-e-springville",
@@ -2699,7 +2785,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3021,7 +3107,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3100,7 +3186,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -3674,7 +3760,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -3832,92 +3918,11 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 379900
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "964-e-200-n-provo",
-   "address": "964 E 200 N",
-   "city": "Provo",
-   "region": "Central",
-   "price": 350000,
-   "beds": 3,
-   "baths": 1,
-   "sqft": 1000,
-   "price_per_sqft": 350,
-   "lot_acres": 0.16,
-   "year_built": 1943,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": 147,
-   "url": "https://www.century21.com/homes/detail/ut/provo/964-e-200-n/lid-P00800000HCRsRhiOvxp0a4fxPmL3DjuAceLqymZ",
-   "photo": "https://images-listings.century21.com/SL/21/65/15/9/_P/2165159_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 18,
-   "description": "Single-level Provo rental with tenants in place through March 2027. 3-bed, 1-bath rambler with attached garage, covered patio, workshop area, landscaped yard. Near BYU and UVU; suits investors or owner-occupants.",
-   "mls": "2165159",
-   "source": "Century21",
-   "stretch": false,
-   "fit_score": 42,
-   "score_breakdown": {
-    "profit": 10.6,
-    "affordability": 10.6,
-    "resale_layout": 11.2,
-    "value_vs_market": 0.8,
-    "condition": 3.5,
-    "price": 1.6,
-    "lot_garage": 4.0,
-    "hoa": 3.0,
-    "days_on_market": 2.0,
-    "dealbreakers": -5
-   },
-   "pros": [
-    "Has a garage",
-    "On market 147 days: room to negotiate",
-    "Offer $345k or less to clear ~$40k profit"
-   ],
-   "cons": [
-    "$350/sqft is above the ~$298 Provo median",
-    "Only 1 bathroom: adding a second is a common value-add",
-    "Built 1943: check for lead paint, the electrical, and the sewer line",
-    "Heavy fixer: may be hard to live in or finance while you work on it",
-    "Tenants in place: you may not be able to move in right away",
-    "Payment ~$2,614/mo: doable but tight"
-   ],
-   "rehab_tier": "heavy",
-   "market_value": 298000,
-   "arv": 432500,
-   "rehab_cost": 55000,
-   "selling_costs": 25950,
-   "buy_hold_costs": 10500,
-   "flip_profit": -8950,
-   "flip_roi_pct": -2.2,
-   "live_in_years": 3,
-   "live_in_value": 479520,
-   "live_in_gain": 35249,
-   "live_in_roi_pct": 39,
-   "max_offer": 345000,
-   "buy_closing": 10500,
-   "sale_costs": 28771,
-   "target_profit": 40000,
-   "monthly_payment": 2614,
-   "payment_level": "tight",
-   "down_pct": 0.07,
-   "pmi_monthly": 136,
-   "cash_needed": 90000,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 350000
     }
    ],
    "price_drop": 0
@@ -4075,7 +4080,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4318,7 +4323,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -4630,7 +4635,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4793,7 +4798,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -4955,7 +4960,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -5036,7 +5041,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",

@@ -23,7 +23,7 @@
     "year_built": 1909
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -46,7 +46,7 @@
     "mls": "2192320",
     "photo": "https://images-listings.century21.com/SL/21/92/32/0/_P/2192320_P00.jpg?format=webp&quality=70&width=800",
     "photo_count": 16,
-    "price": 375000,
+    "price": 355000,
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1277,
@@ -55,7 +55,7 @@
     "year_built": 1956
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -64,6 +64,10 @@
     {
      "date": "2026-11-19",
      "price": 375000
+    },
+    {
+     "date": "2026-11-30",
+     "price": 355000
     }
    ],
    "status": "active"
@@ -193,11 +197,43 @@
     "year_built": 1941
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 345000
+    }
+   ],
+   "status": "active"
+  },
+  "136-e-900-n-spanish-fork": {
+   "data": {
+    "address": "136 E 900 N",
+    "baths": 2,
+    "beds": 4,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/136-e-900-n/pid_74390622/",
+    "city": "Spanish Fork",
+    "days_on_market": 39,
+    "description": "Rambler/ranch listed as a starter home in a desirable location; carport.",
+    "garage": true,
+    "lot_acres": 0.1,
+    "mls": "2192463",
+    "photo": "https://images-listings.century21.com/SL/21/92/46/3/_P/2192463_P00.jpg?format=webp&quality=70&width=800",
+    "photo_count": 7,
+    "price": 395000,
+    "property_type": "single_family",
+    "source": "Coldwell Banker",
+    "sqft": 1980,
+    "status": "active",
+    "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/136-e-900-n/pid_74390622/",
+    "year_built": 1992
+   },
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 395000
     }
    ],
    "status": "active"
@@ -282,7 +318,7 @@
      "price": 385000
     }
    ],
-   "status": "pending"
+   "status": "gone"
   },
   "15-n-jordan-river-way-373-saratoga-springs": {
    "data": {
@@ -456,7 +492,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -522,7 +558,7 @@
     "year_built": 2007
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -697,7 +733,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -794,7 +830,7 @@
     "year_built": 1939
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -946,7 +982,7 @@
     "year_built": 1906
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1044,7 +1080,7 @@
     "year_built": 1937
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1171,7 +1207,7 @@
     "year_built": 1998
    },
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1230,7 +1266,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1265,7 +1301,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -1330,7 +1366,7 @@
     "year_built": 1967
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1394,7 +1430,7 @@
     "year_built": 2001
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -1623,7 +1659,7 @@
     "year_built": 1916
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1689,6 +1725,37 @@
     {
      "date": "2026-11-11",
      "price": 374990
+    }
+   ],
+   "status": "pending"
+  },
+  "492-s-700-w-provo": {
+   "data": {
+    "address": "492 S 700 W",
+    "baths": 1,
+    "beds": 2,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/provo/492-s-700-w/pid_74923979/",
+    "city": "Provo",
+    "description": "Bungalow/cottage on 0.57 acres, under contract; square footage from tax records.",
+    "garage": true,
+    "lot_acres": 0.57,
+    "mls": "2200432",
+    "photo": "https://images-listings.century21.com/SL/22/00/43/2/_P/2200432_P00.jpg?format=webp&quality=70&width=800",
+    "photo_count": 4,
+    "price": 320000,
+    "property_type": "single_family",
+    "source": "Coldwell Banker",
+    "sqft": 1376,
+    "status": "pending",
+    "url": "https://www.coldwellbankerhomes.com/ut/provo/492-s-700-w/pid_74923979/",
+    "year_built": 1904
+   },
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 320000
     }
    ],
    "status": "pending"
@@ -1767,7 +1834,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1800,7 +1867,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -1857,7 +1924,7 @@
     "year_built": 1931
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1985,7 +2052,7 @@
     "year_built": 1903
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2055,7 +2122,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2088,7 +2155,7 @@
     "year_built": 1940
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2121,7 +2188,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2292,14 +2359,14 @@
     "year_built": 1943
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 350000
     }
    ],
-   "status": "active"
+   "status": "gone"
   },
   "964-e-300-n-provo": {
    "data": {
@@ -2324,7 +2391,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -2430,5 +2497,5 @@
    "status": "active"
   }
  },
- "updated": "2026-11-29"
+ "updated": "2026-11-30"
 }
