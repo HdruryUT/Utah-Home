@@ -1,5 +1,5 @@
 {
- "max_pid_seen": 74925787,
- "rolling_page": 46,
+ "max_pid_seen": 74937778,
+ "rolling_page": 76,
  "_note": "max_pid_seen: highest Coldwell Banker pid seen (newer listings have higher pids). rolling_page: where tomorrow's 30-page sweep starts."
 }

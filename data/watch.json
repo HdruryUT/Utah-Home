@@ -892,5 +892,17 @@
   "city": "Spanish Fork",
   "price": 449900,
   "first_seen": "2026-11-30"
+ },
+ "/ut/provo/210-n-300-w/pid_74937765/": {
+  "address": "210 N 300 W",
+  "city": "Provo",
+  "price": 449999,
+  "first_seen": "2026-12-01"
+ },
+ "/ut/saratoga-springs/151-n-provo-river-rd-182/pid_74270460/": {
+  "address": "151 N Provo River Rd 182",
+  "city": "Saratoga Springs",
+  "price": 449990,
+  "first_seen": "2026-12-01"
  }
 }
