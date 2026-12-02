@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0728,
@@ -303,7 +303,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -463,7 +463,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -705,7 +705,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -782,7 +782,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -951,93 +951,6 @@
    "price_drop": 0
   },
   {
-   "id": "1205-hillcrest-dr-springville",
-   "address": "1205 Hillcrest Dr",
-   "city": "Springville",
-   "region": "South",
-   "price": 395000,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 3456,
-   "price_per_sqft": 114,
-   "lot_acres": 0.26,
-   "year_built": 1961,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": 22,
-   "url": "https://www.coldwellbankerhomes.com/ut/springville/1205-hillcrest-dr/pid_74527902/",
-   "photo": "https://images-listings.century21.com/SL/21/93/90/0/_P/2193900_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 26,
-   "description": "Sold as-is on a 0.26-acre corner lot with mountain views, this 1961 brick home needs a full renovation. 3,456 sq ft over two levels, finished basement with own entrance, covered deck and patio. No HOA.",
-   "mls": "2193900",
-   "source": "Coldwell Banker",
-   "stretch": true,
-   "fit_score": 61,
-   "score_breakdown": {
-    "profit": 18.5,
-    "affordability": 0.0,
-    "resale_layout": 15.0,
-    "value_vs_market": 15.0,
-    "condition": 3.5,
-    "price": 0.0,
-    "lot_garage": 5.0,
-    "hoa": 3.0,
-    "days_on_market": 1.0
-   },
-   "pros": [
-    "$114/sqft vs ~$197 Springville median (42% below)",
-    "Roomy: 3,456 sqft",
-    "Big lot: 0.26 ac",
-    "Has a garage",
-    "Strong profit potential: ~$62k after fixing up and selling in 3 yrs",
-    "Clears ~$40k profit even at asking price",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "Stretch: $15k over your $380k target",
-    "Built 1961: check for lead paint, the electrical, and the sewer line",
-    "Heavy fixer: may be hard to live in or finance while you work on it",
-    "Payment ~$3,097/mo: likely more than you'd want to carry",
-    "Needs ~$214k cash to buy and fix: more than your cash budget"
-   ],
-   "rehab_tier": "heavy",
-   "market_value": 680832,
-   "arv": 632000,
-   "rehab_cost": 190080,
-   "selling_costs": 37920,
-   "buy_hold_costs": 11850,
-   "flip_profit": -2850,
-   "flip_roi_pct": -0.5,
-   "live_in_years": 3,
-   "live_in_value": 700710,
-   "live_in_gain": 61737,
-   "live_in_roi_pct": 29,
-   "max_offer": 416000,
-   "buy_closing": 11850,
-   "sale_costs": 42043,
-   "target_profit": 40000,
-   "monthly_payment": 3097,
-   "payment_level": "high",
-   "down_pct": 0.03,
-   "pmi_monthly": 208,
-   "cash_needed": 213780,
-   "cash_ok": false,
-   "status": "active",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-11-22",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 150000
-    },
-    {
-     "date": "2026-11-22",
-     "price": 395000
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "136-e-900-n-spanish-fork",
    "address": "136 E 900 N",
    "city": "Spanish Fork",
@@ -1111,86 +1024,6 @@
     {
      "date": "2026-11-30",
      "price": 395000
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "191-w-100-s-spanish-fork",
-   "address": "191 W 100 S",
-   "city": "Spanish Fork",
-   "region": "South",
-   "price": 375000,
-   "beds": 3,
-   "baths": 1,
-   "sqft": 1792,
-   "price_per_sqft": 209,
-   "lot_acres": 0.15,
-   "year_built": 1942,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": 50,
-   "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/191-w-100-s/pid_73812969/",
-   "photo": "https://images-listings.century21.com/SL/21/86/21/8/_P/2186218_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 25,
-   "description": "Back on market after buyer fell through. Updated: new plumbing, electrical, furnace, A/C, water heater, softener and roof, 2023 flooring and remodeled bath. Appliances included. Walkable to library, sports park and shopping. Terms: cash, conventional, FHA.",
-   "mls": "2186218",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 60,
-   "score_breakdown": {
-    "profit": 11.9,
-    "affordability": 9.1,
-    "resale_layout": 11.2,
-    "value_vs_market": 8.1,
-    "condition": 10.0,
-    "price": 0.7,
-    "lot_garage": 4.0,
-    "hoa": 3.0,
-    "days_on_market": 2.0
-   },
-   "pros": [
-    "Roomy: 1,792 sqft",
-    "Has a garage",
-    "On market 50 days: room to negotiate",
-    "Clears ~$40k profit even at asking price",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Trim the fix-up by ~$4k to reach 10% down and lower PMI"
-   ],
-   "cons": [
-    "Only 1 bathroom: adding a second is a common value-add",
-    "Built 1942: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,737/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 403200,
-   "arv": 451584,
-   "rehab_cost": 44800,
-   "selling_costs": 27095,
-   "buy_hold_costs": 11250,
-   "flip_profit": -6561,
-   "flip_roi_pct": -1.5,
-   "live_in_years": 3,
-   "live_in_value": 500679,
-   "live_in_gain": 39588,
-   "live_in_roi_pct": 44,
-   "max_offer": 375000,
-   "buy_closing": 11250,
-   "sale_costs": 30041,
-   "target_profit": 40000,
-   "monthly_payment": 2737,
-   "payment_level": "tight",
-   "down_pct": 0.09,
-   "pmi_monthly": 142,
-   "cash_needed": 89800,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-11-29",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 375000
     }
    ],
    "price_drop": 0
@@ -1343,7 +1176,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1422,7 +1255,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1742,7 +1575,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2302,7 +2135,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2386,89 +2219,6 @@
     {
      "date": "2026-11-11",
      "price": 349900
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "31-b-st-springville",
-   "address": "31 B St",
-   "city": "Springville",
-   "region": "South",
-   "price": 375000,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1960,
-   "price_per_sqft": 191,
-   "lot_acres": 0.13,
-   "year_built": 1943,
-   "garage": false,
-   "hoa_monthly": 0,
-   "days_on_market": 58,
-   "url": "https://www.coldwellbankerhomes.com/ut/springville/31-b-st/pid_73673396/",
-   "photo": "https://images-listings.century21.com/SL/21/84/75/4/_P/2184754_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 31,
-   "description": "Short sale that requires third-party approval. 4-bedroom Springville home, open floor plan, covered patio. Needs updating and TLC; newer roof within last three years.",
-   "mls": "2184754",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 49,
-   "score_breakdown": {
-    "profit": 19.6,
-    "affordability": 0.6,
-    "resale_layout": 15.0,
-    "value_vs_market": 8.8,
-    "condition": 3.5,
-    "price": 0.7,
-    "lot_garage": 1.5,
-    "hoa": 3.0,
-    "days_on_market": 2.0,
-    "dealbreakers": -6
-   },
-   "pros": [
-    "Roomy: 1,960 sqft",
-    "On market 58 days: room to negotiate",
-    "Strong profit potential: ~$65k after fixing up and selling in 3 yrs",
-    "Clears ~$40k profit even at asking price",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "No garage",
-    "Built 1943: check for lead paint, the electrical, and the sewer line",
-    "Heavy fixer: may be hard to live in or finance while you work on it",
-    "Short sale: needs bank approval, which can take months",
-    "Payment ~$2,946/mo: likely more than you'd want to carry",
-    "Needs ~$130k cash to buy and fix: more than your cash budget"
-   ],
-   "rehab_tier": "heavy",
-   "market_value": 413560,
-   "arv": 536700,
-   "rehab_cost": 107800,
-   "selling_costs": 32202,
-   "buy_hold_costs": 11250,
-   "flip_profit": 10448,
-   "flip_roi_pct": 2.1,
-   "live_in_years": 3,
-   "live_in_value": 595049,
-   "live_in_gain": 65296,
-   "live_in_roi_pct": 50,
-   "max_offer": 400000,
-   "buy_closing": 11250,
-   "sale_costs": 35703,
-   "target_profit": 40000,
-   "monthly_payment": 2946,
-   "payment_level": "high",
-   "down_pct": 0.03,
-   "pmi_monthly": 197,
-   "cash_needed": 130300,
-   "cash_ok": false,
-   "status": "active",
-   "first_seen": "2026-11-09",
-   "last_seen": "2026-11-29",
-   "price_history": [
-    {
-     "date": "2026-11-09",
-     "price": 375000
     }
    ],
    "price_drop": 0
@@ -3026,7 +2776,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -3514,7 +3264,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3599,7 +3349,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -3918,7 +3668,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4239,7 +3989,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -4477,7 +4227,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -4716,7 +4466,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "price_history": [
     {
      "date": "2026-11-12",

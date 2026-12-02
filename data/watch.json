@@ -650,7 +650,7 @@
  "/ut/eagle-mountain/7065-n-cherokee-st/pid_73095131/": {
   "address": "7065 N Cherokee St",
   "city": "Eagle Mountain",
-  "price": 399900,
+  "price": 415000,
   "first_seen": "2026-11-21"
  },
  "/ut/saratoga-springs/37-n-jordan-river-way/pid_72201488/": {
@@ -904,5 +904,17 @@
   "city": "Saratoga Springs",
   "price": 449990,
   "first_seen": "2026-12-01"
+ },
+ "/ut/orem/215-n-360-w/pid_74954821/": {
+  "address": "215 N 360 W",
+  "city": "Orem",
+  "price": 405000,
+  "first_seen": "2026-12-02"
+ },
+ "/ut/saratoga-springs/188-e-hamilton-row/pid_73398089/": {
+  "address": "188 E Hamilton Row",
+  "city": "Saratoga Springs",
+  "price": 424900,
+  "first_seen": "2026-12-02"
  }
 }
