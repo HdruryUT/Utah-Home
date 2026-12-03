@@ -530,7 +530,7 @@
  "/ut/eagle-mountain/2152-e-weeping-willow-way-n/pid_72157951/": {
   "address": "2152 E Weeping Willow Way N",
   "city": "Eagle Mountain",
-  "price": 418000,
+  "price": 410000,
   "first_seen": "2026-11-17"
  },
  "/ut/eagle-mountain/3918-e-parkers-pl/pid_72391779/": {
@@ -916,5 +916,17 @@
   "city": "Saratoga Springs",
   "price": 424900,
   "first_seen": "2026-12-02"
+ },
+ "/ut/american-fork/1195-e-300-n/pid_74973744/": {
+  "address": "1195 E 300 N",
+  "city": "American Fork",
+  "price": 449999,
+  "first_seen": "2026-12-03"
+ },
+ "/ut/spanish-fork/1385-e-500-s/pid_74947006/": {
+  "address": "1385 E 500 S",
+  "city": "Spanish Fork",
+  "price": 450000,
+  "first_seen": "2026-12-03"
  }
 }
