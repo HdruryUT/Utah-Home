@@ -197,7 +197,7 @@
     "year_built": 1941
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -496,7 +496,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1337,7 +1337,7 @@
     "year_built": 1923
    },
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -1545,7 +1545,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1623,12 +1623,12 @@
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1218,
-    "status": "active",
+    "status": "pending",
     "url": "https://www.coldwellbankerhomes.com/ut/provo/456-e-400-s/pid_74211275/",
     "year_built": 1894
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1639,7 +1639,7 @@
      "price": 283000
     }
    ],
-   "status": "active"
+   "status": "pending"
   },
   "47-e-100-s-goshen": {
    "data": {
@@ -1696,7 +1696,7 @@
     "year_built": 1944
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1928,7 +1928,7 @@
     "year_built": 1931
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2000,6 +2000,37 @@
    ],
    "status": "pending"
   },
+  "618-e-500-n-provo": {
+   "data": {
+    "address": "618 E 500 N",
+    "baths": 1,
+    "beds": 5,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/provo/618-e-500-n/pid_74981976/",
+    "city": "Provo",
+    "description": "Classic 1919 Provo bungalow about four blocks south of BYU, deep lot with alley access. Priced as-is for an investor or sweat-equity buyer. Expect work on the roof, plumbing, and bathroom; mostly unfinished basement with low ceilings. Zoned RC.",
+    "garage": false,
+    "lot_acres": 0.17,
+    "mls": "2202158",
+    "photo": "https://images-listings.century21.com/SL/22/02/15/8/_P/2202158_P00.jpg?format=webp&quality=70&width=800",
+    "photo_count": 37,
+    "price": 360000,
+    "property_type": "single_family",
+    "source": "Coldwell Banker",
+    "sqft": 1722,
+    "status": "active",
+    "url": "https://www.coldwellbankerhomes.com/ut/provo/618-e-500-n/pid_74981976/",
+    "year_built": 1919
+   },
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 360000
+    }
+   ],
+   "status": "active"
+  },
   "627-e-800-n-spanish-fork": {
    "data": {
     "address": "627 E 800 N",
@@ -2024,7 +2055,7 @@
     "year_built": 1916
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2255,19 +2286,19 @@
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1000,
-    "status": "active",
+    "status": "pending",
     "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/868-e-200-s/pid_71710846/",
     "year_built": 1908
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-11",
      "price": 349900
     }
    ],
-   "status": "active"
+   "status": "pending"
   },
   "950-w-500-n-provo": {
    "data": {
@@ -2501,5 +2532,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }

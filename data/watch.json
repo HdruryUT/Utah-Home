@@ -928,5 +928,23 @@
   "city": "Spanish Fork",
   "price": 450000,
   "first_seen": "2026-12-03"
+ },
+ "/ut/orem/867-n-235-e/pid_74990263/": {
+  "address": "867 N 235 E",
+  "city": "Orem",
+  "price": 450000,
+  "first_seen": "2026-12-04"
+ },
+ "/ut/provo/2906-w-1170-n/pid_74967860/": {
+  "address": "2906 W 1170 N",
+  "city": "Provo",
+  "price": 419900,
+  "first_seen": "2026-12-04"
+ },
+ "/ut/santaquin/635-s-raintree-ln/pid_74967868/": {
+  "address": "635 S Raintree Ln",
+  "city": "Santaquin",
+  "price": 419999,
+  "first_seen": "2026-12-04"
  }
 }

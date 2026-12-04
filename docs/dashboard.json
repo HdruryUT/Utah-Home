@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0728,
@@ -138,7 +138,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -216,9 +216,9 @@
    "pmi_monthly": 43,
    "cash_needed": 89880,
    "cash_ok": true,
-   "status": "active",
+   "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -860,7 +860,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1900,7 +1900,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1979,11 +1979,91 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-11",
      "price": 369900
+    }
+   ],
+   "price_drop": 0
+  },
+  {
+   "id": "618-e-500-n-provo",
+   "address": "618 E 500 N",
+   "city": "Provo",
+   "region": "Central",
+   "price": 360000,
+   "beds": 5,
+   "baths": 1,
+   "sqft": 1722,
+   "price_per_sqft": 209,
+   "lot_acres": 0.17,
+   "year_built": 1919,
+   "garage": false,
+   "hoa_monthly": 0,
+   "days_on_market": null,
+   "url": "https://www.coldwellbankerhomes.com/ut/provo/618-e-500-n/pid_74981976/",
+   "photo": "https://images-listings.century21.com/SL/22/02/15/8/_P/2202158_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 37,
+   "description": "Classic 1919 Provo bungalow about four blocks south of BYU, deep lot with alley access. Priced as-is for an investor or sweat-equity buyer. Expect work on the roof, plumbing, and bathroom; mostly unfinished basement with low ceilings. Zoned RC.",
+   "mls": "2202158",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 51,
+   "score_breakdown": {
+    "profit": 17.3,
+    "affordability": 2.0,
+    "resale_layout": 12.8,
+    "value_vs_market": 9.9,
+    "condition": 3.5,
+    "price": 1.2,
+    "lot_garage": 1.5,
+    "hoa": 3.0,
+    "days_on_market": 0
+   },
+   "pros": [
+    "$209/sqft vs ~$240 Provo median (13% below)",
+    "Roomy: 1,722 sqft",
+    "Clears ~$40k profit even at asking price"
+   ],
+   "cons": [
+    "Only 1 bathroom: adding a second is a common value-add",
+    "No garage",
+    "Built 1919: check for lead paint, the electrical, and the sewer line",
+    "Heavy fixer: may be hard to live in or finance while you work on it",
+    "Payment ~$2,833/mo: likely more than you'd want to carry",
+    "Needs ~$116k cash to buy and fix: more than your cash budget"
+   ],
+   "rehab_tier": "heavy",
+   "market_value": 413280,
+   "arv": 502065,
+   "rehab_cost": 94710,
+   "selling_costs": 30124,
+   "buy_hold_costs": 10800,
+   "flip_profit": 6431,
+   "flip_roi_pct": 1.4,
+   "live_in_years": 3,
+   "live_in_value": 556648,
+   "live_in_gain": 57740,
+   "live_in_roi_pct": 50,
+   "max_offer": 377000,
+   "buy_closing": 10800,
+   "sale_costs": 33399,
+   "target_profit": 40000,
+   "monthly_payment": 2833,
+   "payment_level": "high",
+   "down_pct": 0.03,
+   "pmi_monthly": 189,
+   "cash_needed": 116310,
+   "cash_ok": false,
+   "status": "active",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "price": 360000
     }
    ],
    "price_drop": 0
@@ -2136,9 +2216,9 @@
    "pmi_monthly": 54,
    "cash_needed": 89732,
    "cash_ok": true,
-   "status": "active",
+   "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2781,7 +2861,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2941,7 +3021,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -3023,7 +3103,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "price_history": [
     {
      "date": "2026-11-07",
