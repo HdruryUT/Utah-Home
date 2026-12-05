@@ -23,7 +23,7 @@
     "year_built": 1909
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -165,7 +165,7 @@
     "year_built": 2026
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -339,7 +339,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/15-n-jordan-river-way-373/pid_71929982/"
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -374,6 +374,38 @@
     }
    ],
    "status": "pending"
+  },
+  "1605-s-800-e-orem": {
+   "data": {
+    "address": "1605 S 800 E",
+    "baths": 1,
+    "beds": 3,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/orem/1605-s-800-e/pid_74751645/",
+    "city": "Orem",
+    "days_on_market": 21,
+    "description": "Freshly remodeled 3-bedroom home on a secluded, wooded 0.36-acre lot with mountain and valley views. New flooring, countertops, paint, windows, furnace and central air. Move-in ready. Irregular lot slopes toward the union canal; plat map attached.",
+    "garage": true,
+    "lot_acres": 0.36,
+    "mls": "2196111",
+    "photo": "https://images-listings.century21.com/SL/21/96/11/1/_P/2196111_P00.jpg?format=webp&quality=70&width=800",
+    "photo_count": 31,
+    "price": 385000,
+    "property_type": "single_family",
+    "source": "Coldwell Banker",
+    "sqft": 1236,
+    "status": "active",
+    "url": "https://www.coldwellbankerhomes.com/ut/orem/1605-s-800-e/pid_74751645/",
+    "year_built": 1943
+   },
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "price_history": [
+    {
+     "date": "2026-12-05",
+     "price": 385000
+    }
+   ],
+   "status": "active"
   },
   "1660-n-500-w-lehi": {
    "data": {
@@ -431,7 +463,7 @@
     "year_built": 2021
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -654,15 +686,15 @@
     "beds": 4,
     "cb_url": "https://www.coldwellbankerhomes.com/ut/lehi/190-w-600-n/pid_73615098/",
     "city": "Lehi",
-    "days_on_market": 60,
-    "description": "Vacant 1934 bungalow on a 0.16-acre corner lot. Original-cabinet kitchen, basement with laundry and storage. Sold as-is, suited to renovation or investment.",
+    "days_on_market": 86,
+    "description": "Price reduced to $349,900 on a vacant, vintage home in central Lehi, offered as a renovation or investment opportunity. Corner lot with mature trees, covered front porch, original built-in kitchen cabinets, basement with laundry and storage. A lot line adjustment is pending. Marketed as 3 bedrooms, county records show 4.",
     "garage": false,
     "hoa_monthly": 0,
-    "lot_acres": 0.16,
+    "lot_acres": 0.15,
     "mls": "2184190",
     "photo": "https://images-listings.century21.com/SL/21/84/19/0/_P/2184190_P00.jpg?format=webp&quality=70&width=800",
     "photo_count": 29,
-    "price": 375000,
+    "price": 349900,
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1221,
@@ -671,11 +703,15 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-09",
      "price": 375000
+    },
+    {
+     "date": "2026-12-05",
+     "price": 349900
     }
    ],
    "status": "active"
@@ -704,7 +740,7 @@
     "year_built": 1942
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -769,7 +805,7 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -834,7 +870,7 @@
     "year_built": 1939
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1051,7 +1087,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1148,19 +1184,19 @@
     "property_type": "single_family",
     "source": "Century21",
     "sqft": 1546,
-    "status": "active",
+    "status": "pending",
     "url": "https://www.coldwellbankerhomes.com/ut/payson/314-n-100-w/pid_73586339/",
     "year_built": 1913
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 379500
     }
    ],
-   "status": "active"
+   "status": "pending"
   },
   "341-e-200-s-provo": {
    "data": {
@@ -1211,7 +1247,7 @@
     "year_built": 1998
    },
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1237,7 +1273,7 @@
     "url": "https://www.century21.com/homes/detail/ut/payson/368-s-1000-w/lid-P00800000H7NbbykKe3MFZOnS2zqXyYafLZQQB2V"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1305,7 +1341,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -1489,7 +1525,7 @@
     "year_built": 1896
    },
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -1755,14 +1791,14 @@
     "year_built": 1904
    },
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-30",
      "price": 320000
     }
    ],
-   "status": "pending"
+   "status": "gone"
   },
   "530-e-900-n-spanish-fork": {
    "data": {
@@ -1805,14 +1841,14 @@
     "url": "https://www.century21.com/homes/detail/ut/provo/542-e-3400/lid-P00800000HDqSzlOU08PfHrOKUGxTqIlP0X8Zjwq"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 389900
     }
    ],
-   "status": "pending"
+   "status": "gone"
   },
   "544-s-500-e-payson": {
    "data": {
@@ -1838,7 +1874,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1905,6 +1941,38 @@
    ],
    "status": "gone"
   },
+  "565-n-100-w-spanish-fork": {
+   "data": {
+    "address": "565 N 100 W",
+    "baths": 2,
+    "beds": 3,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/565-n-100-w/pid_75007357/",
+    "city": "Spanish Fork",
+    "days_on_market": 0,
+    "description": "Affordable 3-bedroom rambler with new LVP flooring, new carpet, new kitchen cabinets and countertops, new vanity, fresh paint. A/C, water heater, furnace and appliances replaced within the last 4 years. 2 covered carport spaces.",
+    "garage": false,
+    "lot_acres": 0.13,
+    "mls": "2202890",
+    "photo": "https://images-listings.century21.com/SL/22/02/89/0/_P/2202890_P00.jpg?format=webp&quality=70&width=800",
+    "photo_count": 31,
+    "price": 385000,
+    "property_type": "single_family",
+    "source": "Coldwell Banker",
+    "sqft": 1716,
+    "status": "active",
+    "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/565-n-100-w/pid_75007357/",
+    "year_built": 1951
+   },
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "price_history": [
+    {
+     "date": "2026-12-05",
+     "price": 385000
+    }
+   ],
+   "status": "active"
+  },
   "575-e-400-n-spanish-fork": {
    "data": {
     "address": "575 E 400 N",
@@ -1958,7 +2026,7 @@
     "year_built": 1882
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2022,7 +2090,7 @@
     "year_built": 1919
    },
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -2120,7 +2188,7 @@
     "year_built": 1913
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -2157,7 +2225,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2190,7 +2258,7 @@
     "year_built": 1940
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2223,11 +2291,42 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 359990
+    }
+   ],
+   "status": "active"
+  },
+  "855-w-1100-n-orem": {
+   "data": {
+    "address": "855 W 1100 N",
+    "baths": 2,
+    "beds": 4,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/orem/855-w-1100-n/pid_75004959/",
+    "city": "Orem",
+    "description": "4-bed single-family rambler in an established Orem neighborhood on a fenced, landscaped lot with mature trees and covered carport. Three bedrooms main level, fourth in basement with large family room. Plumbing for a second bath stubbed in, newer furnace. Near Bonneville Elementary and I-15.",
+    "garage": true,
+    "lot_acres": 0.24,
+    "mls": "2202786",
+    "photo": "https://images-listings.century21.com/SL/22/02/78/6/_P/2202786_P00.jpg?format=webp&quality=70&width=800",
+    "photo_count": 34,
+    "price": 389900,
+    "property_type": "single_family",
+    "source": "Coldwell Banker",
+    "sqft": 2040,
+    "status": "active",
+    "url": "https://www.coldwellbankerhomes.com/ut/orem/855-w-1100-n/pid_75004959/",
+    "year_built": 1977
+   },
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "price_history": [
+    {
+     "date": "2026-12-05",
+     "price": 389900
     }
    ],
    "status": "active"
@@ -2315,7 +2414,7 @@
     "mls": "2184216",
     "photo": "https://images-listings.century21.com/SL/21/84/21/6/_P/2184216_P00.jpg?format=webp&quality=70&width=800",
     "photo_count": 15,
-    "price": 319900,
+    "price": 310000,
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 753,
@@ -2324,7 +2423,7 @@
     "year_built": 1918
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2333,6 +2432,10 @@
     {
      "date": "2026-11-18",
      "price": 319900
+    },
+    {
+     "date": "2026-12-05",
+     "price": 310000
     }
    ],
    "status": "active"
@@ -2394,7 +2497,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2458,7 +2561,7 @@
     "year_built": 1974
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2491,7 +2594,7 @@
     "year_built": 1958
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -2522,7 +2625,7 @@
     "year_built": 1950
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-05",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -2532,5 +2635,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }

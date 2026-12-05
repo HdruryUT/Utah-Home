@@ -404,7 +404,7 @@
  "/ut/payson/443-e-100-n/pid_74763548/": {
   "address": "443 E 100 N",
   "city": "Payson",
-  "price": 450000,
+  "price": 435000,
   "first_seen": "2026-11-14"
  },
  "/ut/springville/678-s-200-e/pid_74757466/": {
@@ -416,7 +416,7 @@
  "/ut/spanish-fork/648-w-center-st/pid_74734976/": {
   "address": "648 W Center St",
   "city": "Spanish Fork",
-  "price": 450000,
+  "price": 445000,
   "first_seen": "2026-11-14"
  },
  "/ut/provo/95-n-1600-w/pid_74734926/": {
@@ -428,7 +428,7 @@
  "/ut/eagle-mountain/2951-e-ash-point/pid_74757471/": {
   "address": "2951 E Ash Point",
   "city": "Eagle Mountain",
-  "price": 450000,
+  "price": 405000,
   "first_seen": "2026-11-15"
  },
  "/ut/goshen/110-s-110-west-main/pid_74754201/": {
@@ -946,5 +946,11 @@
   "city": "Santaquin",
   "price": 419999,
   "first_seen": "2026-12-04"
+ },
+ "/ut/american-fork/376-s-780-e/pid_74980585/": {
+  "address": "376 S 780 E",
+  "city": "American Fork",
+  "price": 450000,
+  "first_seen": "2026-12-05"
  }
 }
