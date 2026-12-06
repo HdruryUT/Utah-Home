@@ -32,7 +32,7 @@
  "/ut/lindon/364-w-lakeview-rd-n/pid_74461259/": {
   "address": "364 W Lakeview Rd N",
   "city": "Lindon",
-  "price": 414900,
+  "price": 399900,
   "first_seen": "2026-11-07"
  },
  "/ut/provo/1051-e-620-n/pid_74599226/": {
@@ -56,7 +56,7 @@
  "/ut/orem/853-n-235-e/pid_74554996/": {
   "address": "853 N 235 E",
   "city": "Orem",
-  "price": 405000,
+  "price": 399999,
   "first_seen": "2026-11-07"
  },
  "/ut/eagle-mountain/2369-e-prairie-ln/pid_74503985/": {
@@ -952,5 +952,11 @@
   "city": "American Fork",
   "price": 450000,
   "first_seen": "2026-12-05"
+ },
+ "/ut/orem/855-w-1100-n/pid_75004959/": {
+  "address": "855 W 1100 N",
+  "city": "Orem",
+  "price": 399900,
+  "first_seen": "2026-12-06"
  }
 }
