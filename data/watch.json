@@ -35,12 +35,6 @@
   "price": 399900,
   "first_seen": "2026-11-07"
  },
- "/ut/provo/1051-e-620-n/pid_74599226/": {
-  "address": "1051 E 620 N",
-  "city": "Provo",
-  "price": 399000,
-  "first_seen": "2026-11-07"
- },
  "/ut/orem/670-n-800-w/pid_74624948/": {
   "address": "670 N 800 W",
   "city": "Orem",
@@ -105,12 +99,6 @@
   "address": "13 N 710 W",
   "city": "Spanish Fork",
   "price": 417900,
-  "first_seen": "2026-11-08"
- },
- "/ut/spanish-fork/582-n-1120-e/pid_74246961/": {
-  "address": "582 N 1120 E",
-  "city": "Spanish Fork",
-  "price": 405000,
   "first_seen": "2026-11-08"
  },
  "/ut/orem/690-n-120-e/pid_74143117/": {
@@ -245,12 +233,6 @@
   "price": 429000,
   "first_seen": "2026-11-10"
  },
- "/ut/eagle-mountain/1320-e-raptor-rd/pid_73092219/": {
-  "address": "1320 E Raptor Rd",
-  "city": "Eagle Mountain",
-  "price": 405000,
-  "first_seen": "2026-11-10"
- },
  "/ut/spanish-fork/1644-e-ridgefield-rd/pid_73081533/": {
   "address": "1644 E Ridgefield Rd",
   "city": "Spanish Fork",
@@ -303,12 +285,6 @@
   "address": "109 W 930 N",
   "city": "Santaquin",
   "price": 399900,
-  "first_seen": "2026-11-10"
- },
- "/ut/provo/1065-e-420-st-s/pid_72707002/": {
-  "address": "1065 E 420 St S",
-  "city": "Provo",
-  "price": 397000,
   "first_seen": "2026-11-10"
  },
  "/ut/spanish-fork/1566-s-2000-e/pid_72758049/": {
@@ -641,12 +617,6 @@
   "price": 399999,
   "first_seen": "2026-11-21"
  },
- "/ut/payson/1713-n-1260-e-133/pid_74847273/": {
-  "address": "1713 N 1260 E #133",
-  "city": "Payson",
-  "price": 396900,
-  "first_seen": "2026-11-21"
- },
  "/ut/eagle-mountain/7065-n-cherokee-st/pid_73095131/": {
   "address": "7065 N Cherokee St",
   "city": "Eagle Mountain",
@@ -764,7 +734,7 @@
  "/ut/orem/852-w-530-n/pid_74025583/": {
   "address": "852 W 530 N",
   "city": "Orem",
-  "price": 449900,
+  "price": 444900,
   "first_seen": "2026-11-26"
  },
  "/ut/provo/1695-s-450-w/pid_73731245/": {
@@ -782,7 +752,7 @@
  "/ut/payson/799-w-1150-s/pid_73668287/": {
   "address": "799 W 1150 S",
   "city": "Payson",
-  "price": 439900,
+  "price": 429900,
   "first_seen": "2026-11-26"
  },
  "/ut/spanish-fork/859-w-60-n/pid_73541070/": {
@@ -824,7 +794,7 @@
  "/ut/santaquin/1552-s-sageberry-dr-w-sr-tbb/pid_73481686/": {
   "address": "1552 S Sageberry Dr W",
   "city": "Santaquin",
-  "price": 430000,
+  "price": 445000,
   "first_seen": "2026-11-26"
  },
  "/ut/orem/235-e-300-n/pid_73925811/": {
@@ -958,5 +928,65 @@
   "city": "Orem",
   "price": 399900,
   "first_seen": "2026-12-06"
+ },
+ "/ut/pleasant-grove/447-e-100-s/pid_75011500/": {
+  "address": "447 E 100 S",
+  "city": "Pleasant Grove",
+  "price": 442999,
+  "first_seen": "2026-12-07"
+ },
+ "/ut/eagle-mountain/1092-e-bell-buoy-way-lot-1409/pid_75010967/": {
+  "address": "1092 E Bell Buoy Way Lot #1409",
+  "city": "Eagle Mountain",
+  "price": 419683,
+  "first_seen": "2026-12-07"
+ },
+ "/ut/eagle-mountain/3843-n-calista-way-lot-170/pid_74991593/": {
+  "address": "3843 N Calista Way Lot #170",
+  "city": "Eagle Mountain",
+  "price": 429653,
+  "first_seen": "2026-12-07"
+ },
+ "/ut/saratoga-springs/423-e-halls-creek-rd-318/pid_73843071/": {
+  "address": "423 E Halls Creek Rd #318",
+  "city": "Saratoga Springs",
+  "price": 439990,
+  "first_seen": "2026-12-07"
+ },
+ "/ut/american-fork/163-n-300-w/pid_73789824/": {
+  "address": "163 N 300 W",
+  "city": "American Fork",
+  "price": 415000,
+  "first_seen": "2026-12-07"
+ },
+ "/ut/saratoga-springs/4013-s-lake-mountain-dr-e/pid_73745193/": {
+  "address": "4013 S Lake Mountain Dr E",
+  "city": "Saratoga Springs",
+  "price": 399500,
+  "first_seen": "2026-12-07"
+ },
+ "/ut/santaquin/1554-s-sageberry-dr-w-sr-tbb/pid_73427119/": {
+  "address": "1554 S Sageberry Dr W",
+  "city": "Santaquin",
+  "price": 445000,
+  "first_seen": "2026-12-07"
+ },
+ "/ut/eagle-mountain/7162-n-ute-dr-e/pid_73402304/": {
+  "address": "7162 N Ute Dr E",
+  "city": "Eagle Mountain",
+  "price": 429000,
+  "first_seen": "2026-12-07"
+ },
+ "/ut/orem/1592-s-main-st/pid_74023412/": {
+  "address": "1592 S Main St",
+  "city": "Orem",
+  "price": 448000,
+  "first_seen": "2026-12-07"
+ },
+ "/ut/eagle-mountain/3884-n-christopher-street-lot-144/pid_73939854/": {
+  "address": "3884 N Christopher St Lot #144",
+  "city": "Eagle Mountain",
+  "price": 439991,
+  "first_seen": "2026-12-07"
  }
 }
