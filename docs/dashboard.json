@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0728,
@@ -303,7 +303,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -388,87 +388,6 @@
     {
      "date": "2026-11-07",
      "price": 275000
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "855-w-1100-n-orem",
-   "address": "855 W 1100 N",
-   "city": "Orem",
-   "region": "Central",
-   "price": 389900,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 2040,
-   "price_per_sqft": 191,
-   "lot_acres": 0.24,
-   "year_built": 1977,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": null,
-   "url": "https://www.coldwellbankerhomes.com/ut/orem/855-w-1100-n/pid_75004959/",
-   "photo": "https://images-listings.century21.com/SL/22/02/78/6/_P/2202786_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 34,
-   "description": "4-bed single-family rambler in an established Orem neighborhood on a fenced, landscaped lot with mature trees and covered carport. Three bedrooms main level, fourth in basement with large family room. Plumbing for a second bath stubbed in, newer furnace. Near Bonneville Elementary and I-15.",
-   "mls": "2202786",
-   "source": "Coldwell Banker",
-   "stretch": true,
-   "fit_score": 66,
-   "score_breakdown": {
-    "profit": 16.4,
-    "affordability": 7.2,
-    "resale_layout": 15.0,
-    "value_vs_market": 9.1,
-    "condition": 10.0,
-    "price": 0.2,
-    "lot_garage": 5.0,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "$191/sqft vs ~$213 Orem median (10% below)",
-    "Roomy: 2,040 sqft",
-    "Big lot: 0.24 ac",
-    "Has a garage",
-    "Clears ~$40k profit even at asking price",
-    "Dated but livable: room to add value with cosmetic updates",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "Stretch: $10k over your $380k target",
-    "Built 1977: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,898/mo: likely more than you'd want to carry"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 434520,
-   "arv": 486662,
-   "rehab_cost": 51000,
-   "selling_costs": 29200,
-   "buy_hold_costs": 11697,
-   "flip_profit": 4866,
-   "flip_roi_pct": 1.1,
-   "live_in_years": 3,
-   "live_in_value": 539571,
-   "live_in_gain": 54600,
-   "live_in_roi_pct": 61,
-   "max_offer": 404000,
-   "buy_closing": 11697,
-   "sale_costs": 32374,
-   "target_profit": 40000,
-   "monthly_payment": 2898,
-   "payment_level": "high",
-   "down_pct": 0.07,
-   "pmi_monthly": 151,
-   "cash_needed": 89990,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "price_history": [
-    {
-     "date": "2026-12-05",
-     "price": 389900
     }
    ],
    "price_drop": 0
@@ -783,7 +702,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1340,7 +1259,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1579,7 +1498,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -2144,7 +2063,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -2382,7 +2301,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -3115,7 +3034,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -3445,7 +3364,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -3524,7 +3443,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -3682,7 +3601,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3763,7 +3682,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -4003,7 +3922,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -4169,7 +4088,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -4323,7 +4242,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -4562,7 +4481,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -4644,7 +4563,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -4725,7 +4644,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -4806,7 +4725,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4887,7 +4806,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-08",
    "price_history": [
     {
      "date": "2026-11-07",

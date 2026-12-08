@@ -620,7 +620,7 @@
  "/ut/eagle-mountain/7065-n-cherokee-st/pid_73095131/": {
   "address": "7065 N Cherokee St",
   "city": "Eagle Mountain",
-  "price": 415000,
+  "price": 399900,
   "first_seen": "2026-11-21"
  },
  "/ut/saratoga-springs/37-n-jordan-river-way/pid_72201488/": {
@@ -988,5 +988,23 @@
   "city": "Eagle Mountain",
   "price": 439991,
   "first_seen": "2026-12-07"
+ },
+ "/ut/american-fork/388-n-east-ln-e/pid_75026883/": {
+  "address": "388 N East Ln E",
+  "city": "American Fork",
+  "price": 445000,
+  "first_seen": "2026-12-08"
+ },
+ "/ut/payson/1068-s-1150-w/pid_75026884/": {
+  "address": "1068 S 1150 W",
+  "city": "Payson",
+  "price": 435000,
+  "first_seen": "2026-12-08"
+ },
+ "/ut/pleasant-grove/160-maple-ln/pid_73244934/": {
+  "address": "160 Maple Ln",
+  "city": "Pleasant Grove",
+  "price": 430000,
+  "first_seen": "2026-12-08"
  }
 }
