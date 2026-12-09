@@ -1006,5 +1006,29 @@
   "city": "Pleasant Grove",
   "price": 430000,
   "first_seen": "2026-12-08"
+ },
+ "/ut/payson/196-w-300-s/pid_75042604/": {
+  "address": "196 W 300 S",
+  "city": "Payson",
+  "price": 420000,
+  "first_seen": "2026-12-09"
+ },
+ "/ut/spanish-fork/824-e-200-n/pid_75041503/": {
+  "address": "824 E 200 N",
+  "city": "Spanish Fork",
+  "price": 419900,
+  "first_seen": "2026-12-09"
+ },
+ "/ut/eagle-mountain/3827-n-calista-way-lot-172/pid_75036051/": {
+  "address": "3827 N Calista Way Lot #172",
+  "city": "Eagle Mountain",
+  "price": 439856,
+  "first_seen": "2026-12-09"
+ },
+ "/ut/saratoga-springs/37-jordan-river-way/pid_72201488/": {
+  "address": "37 Jordan River Way",
+  "city": "Saratoga Springs",
+  "price": 399990,
+  "first_seen": "2026-12-09"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0728,
@@ -65,6 +65,85 @@
   "target_max": 380000
  },
  "rows": [
+  {
+   "id": "1047-w-720-n-orem",
+   "address": "1047 W 720 N",
+   "city": "Orem",
+   "region": "Central",
+   "price": 340000,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2238,
+   "price_per_sqft": 152,
+   "lot_acres": 0.13,
+   "year_built": 1999,
+   "garage": false,
+   "hoa_monthly": 0,
+   "days_on_market": null,
+   "url": "https://www.coldwellbankerhomes.com/ut/orem/1047-w-720-n/pid_75043100/",
+   "photo": "https://images-listings.century21.com/SL/22/04/54/7/_P/2204547_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 2,
+   "description": "Single Family home in Orem with 3 bedrooms, 2 full baths and 1 partial bath, 2,238 sq ft on 0.13 acre, 3-story A-Frame with full basement, brick exterior, 1-space covered carport. Under contract.",
+   "mls": "2204547",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 87,
+   "score_breakdown": {
+    "profit": 30.0,
+    "affordability": 11.5,
+    "resale_layout": 15.0,
+    "value_vs_market": 13.8,
+    "condition": 10.0,
+    "price": 1.9,
+    "lot_garage": 1.5,
+    "hoa": 3.0,
+    "days_on_market": 0
+   },
+   "pros": [
+    "$152/sqft vs ~$205 Orem median (26% below)",
+    "Roomy: 2,238 sqft",
+    "Strong profit potential: ~$129k after fixing up and selling in 3 yrs",
+    "Clears ~$40k profit even at asking price",
+    "Dated but livable: room to add value with cosmetic updates",
+    "3+ bed / 2 bath: the layout most buyers want when you sell"
+   ],
+   "cons": [
+    "No garage",
+    "Payment ~$2,542/mo: doable but tight"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 458790,
+   "arv": 513845,
+   "rehab_cost": 55950,
+   "selling_costs": 30831,
+   "buy_hold_costs": 10200,
+   "flip_profit": 76864,
+   "flip_roi_pct": 18.9,
+   "live_in_years": 3,
+   "live_in_value": 569709,
+   "live_in_gain": 129377,
+   "live_in_roi_pct": 144,
+   "max_offer": 427000,
+   "buy_closing": 10200,
+   "sale_costs": 34183,
+   "target_profit": 40000,
+   "monthly_payment": 2542,
+   "payment_level": "tight",
+   "down_pct": 0.07,
+   "pmi_monthly": 132,
+   "cash_needed": 89950,
+   "cash_ok": true,
+   "status": "pending",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "price": 340000
+    }
+   ],
+   "price_drop": 0
+  },
   {
    "id": "130-w-600-n-spanish-fork",
    "address": "130 W 600 N",
@@ -218,7 +297,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -462,7 +541,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -544,7 +623,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -702,7 +781,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -940,7 +1019,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -1179,7 +1258,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1498,7 +1577,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -1740,7 +1819,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1748,94 +1827,6 @@
     }
    ],
    "price_drop": 0
-  },
-  {
-   "id": "111-e-700-s-pleasant-grove",
-   "address": "111 E 700 S",
-   "city": "Pleasant Grove",
-   "region": "North",
-   "price": 355000,
-   "beds": 3,
-   "baths": 1,
-   "sqft": 1277,
-   "price_per_sqft": 278,
-   "lot_acres": 0.17,
-   "year_built": 1956,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": null,
-   "url": "https://www.coldwellbankerhomes.com/ut/pleasant-grove/111-e-700-s/pid_74376228/",
-   "photo": "https://images-listings.century21.com/SL/21/92/32/0/_P/2192320_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 16,
-   "description": "Single-family home with two bedrooms and a flex third room with its own outside entrance (massage studio). Private yard, close to I-15.",
-   "mls": "2192320",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 53,
-   "score_breakdown": {
-    "profit": 7.7,
-    "affordability": 12.4,
-    "resale_layout": 11.2,
-    "value_vs_market": 2.8,
-    "condition": 10.0,
-    "price": 1.4,
-    "lot_garage": 4.0,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "Has a garage",
-    "Price dropped $30k",
-    "Offer $341k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Trim the fix-up by ~$7k to reach 15% down and lower PMI"
-   ],
-   "cons": [
-    "$278/sqft is above the ~$251 Pleasant Grove median",
-    "Only 1 bathroom: adding a second is a common value-add",
-    "Built 1956: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,464/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 320527,
-   "arv": 406080,
-   "rehab_cost": 31925,
-   "selling_costs": 24365,
-   "buy_hold_costs": 10650,
-   "flip_profit": -15860,
-   "flip_roi_pct": -4.0,
-   "live_in_years": 3,
-   "live_in_value": 450228,
-   "live_in_gain": 25639,
-   "live_in_roi_pct": 29,
-   "max_offer": 341000,
-   "buy_closing": 10650,
-   "sale_costs": 27014,
-   "target_profit": 40000,
-   "monthly_payment": 2464,
-   "payment_level": "tight",
-   "down_pct": 0.13,
-   "pmi_monthly": 98,
-   "cash_needed": 88725,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 385000
-    },
-    {
-     "date": "2026-11-19",
-     "price": 375000
-    },
-    {
-     "date": "2026-11-30",
-     "price": 355000
-    }
-   ],
-   "price_drop": 30000
   },
   {
    "id": "341-e-200-s-provo",
@@ -1983,7 +1974,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2142,7 +2133,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2221,7 +2212,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-12-06",
@@ -2380,90 +2371,11 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-11",
      "price": 349900
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "4027-o-fallons-way-eagle-mountain",
-   "address": "4027 O Fallons Way",
-   "city": "Eagle Mountain",
-   "region": "North",
-   "price": 379000,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1700,
-   "price_per_sqft": 223,
-   "lot_acres": 0.22,
-   "year_built": 2001,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": 21,
-   "url": "https://www.coldwellbankerhomes.com/ut/eagle-mountain/4027-o-fallons-way/pid_74407367/",
-   "photo": "https://images-listings.century21.com/SL/21/92/65/7/_P/2192657_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 23,
-   "description": "3-bed, 2-bath tri-level home with attached garage, a blank canvas for buyers. Bank-owned, sold as-is; buyers to verify all details including square footage.",
-   "mls": "2192657",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 49,
-   "score_breakdown": {
-    "profit": 17.2,
-    "affordability": 0.3,
-    "resale_layout": 15.0,
-    "value_vs_market": 3.2,
-    "condition": 3.5,
-    "price": 0.6,
-    "lot_garage": 5.0,
-    "hoa": 3.0,
-    "days_on_market": 1.0
-   },
-   "pros": [
-    "Roomy: 1,700 sqft",
-    "Big lot: 0.22 ac",
-    "Has a garage",
-    "Clears ~$40k profit even at asking price",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "Heavy fixer: may be hard to live in or finance while you work on it",
-    "Payment ~$2,976/mo: likely more than you'd want to carry",
-    "Needs ~$116k cash to buy and fix: more than your cash budget"
-   ],
-   "rehab_tier": "heavy",
-   "market_value": 346800,
-   "arv": 519250,
-   "rehab_cost": 93500,
-   "selling_costs": 31155,
-   "buy_hold_costs": 11370,
-   "flip_profit": 4225,
-   "flip_roi_pct": 0.9,
-   "live_in_years": 3,
-   "live_in_value": 575702,
-   "live_in_gain": 57290,
-   "live_in_roi_pct": 49,
-   "max_offer": 396000,
-   "buy_closing": 11370,
-   "sale_costs": 34542,
-   "target_profit": 40000,
-   "monthly_payment": 2976,
-   "payment_level": "high",
-   "down_pct": 0.03,
-   "pmi_monthly": 199,
-   "cash_needed": 116240,
-   "cash_ok": false,
-   "status": "pending",
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-12-06",
-   "price_history": [
-    {
-     "date": "2026-11-13",
-     "price": 379000
     }
    ],
    "price_drop": 0
@@ -2538,7 +2450,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2783,7 +2695,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2955,7 +2867,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3197,7 +3109,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3763,7 +3675,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3922,7 +3834,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -4006,7 +3918,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -4165,7 +4077,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -4242,7 +4154,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -4319,7 +4231,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -4481,7 +4393,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-12",

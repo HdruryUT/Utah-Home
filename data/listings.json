@@ -1,5 +1,37 @@
 {
  "listings": {
+  "1047-w-720-n-orem": {
+   "data": {
+    "address": "1047 W 720 N",
+    "baths": 3,
+    "beds": 3,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/orem/1047-w-720-n/pid_75043100/",
+    "city": "Orem",
+    "description": "Single Family home in Orem with 3 bedrooms, 2 full baths and 1 partial bath, 2,238 sq ft on 0.13 acre, 3-story A-Frame with full basement, brick exterior, 1-space covered carport. Under contract.",
+    "garage": false,
+    "hoa_monthly": 0,
+    "lot_acres": 0.13,
+    "mls": "2204547",
+    "photo": "https://images-listings.century21.com/SL/22/04/54/7/_P/2204547_P00.jpg?format=webp&quality=70&width=800",
+    "photo_count": 2,
+    "price": 340000,
+    "property_type": "single_family",
+    "source": "Coldwell Banker",
+    "sqft": 2238,
+    "status": "pending",
+    "url": "https://www.coldwellbankerhomes.com/ut/orem/1047-w-720-n/pid_75043100/",
+    "year_built": 1999
+   },
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "price": 340000
+    }
+   ],
+   "status": "pending"
+  },
   "1064-e-400-s-springville": {
    "data": {
     "address": "1064 E 400 S",
@@ -55,7 +87,7 @@
     "year_built": 1956
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -70,7 +102,7 @@
      "price": 355000
     }
    ],
-   "status": "active"
+   "status": "gone"
   },
   "1205-hillcrest-dr-springville": {
    "data": {
@@ -165,7 +197,7 @@
     "year_built": 2026
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -229,7 +261,7 @@
     "year_built": 1992
    },
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -339,7 +371,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/15-n-jordan-river-way-373/pid_71929982/"
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -366,7 +398,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/springville/1563-s-600-e/pid_72346076/"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -495,7 +527,7 @@
     "year_built": 1957
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -528,7 +560,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -561,7 +593,7 @@
     "year_built": 1914
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -594,7 +626,7 @@
     "year_built": 2007
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -934,7 +966,7 @@
     "year_built": 1909
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1273,7 +1305,7 @@
     "url": "https://www.century21.com/homes/detail/ut/payson/368-s-1000-w/lid-P00800000H7NbbykKe3MFZOnS2zqXyYafLZQQB2V"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1306,7 +1338,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1406,7 +1438,7 @@
     "year_built": 1967
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1470,14 +1502,14 @@
     "year_built": 2001
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-13",
      "price": 379000
     }
    ],
-   "status": "pending"
+   "status": "gone"
   },
   "41-n-jordan-river-way-365-saratoga-springs": {
    "data": {
@@ -1494,7 +1526,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/41-n-jordan-river-way-365/pid_72177617/"
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1581,7 +1613,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1664,7 +1696,7 @@
     "year_built": 1894
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1732,7 +1764,7 @@
     "year_built": 1944
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1760,7 +1792,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/49-n-jordan-river-way-363/pid_72176268/"
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1964,7 +1996,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -2123,7 +2155,7 @@
     "year_built": 1916
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2188,7 +2220,7 @@
     "year_built": 1954
    },
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-12-06",
@@ -2221,7 +2253,7 @@
     "year_built": 1913
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -2423,7 +2455,7 @@
     "year_built": 1908
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2562,7 +2594,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -2668,5 +2700,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }
