@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0728,
@@ -135,7 +135,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -217,7 +217,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -382,7 +382,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -704,7 +704,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -859,7 +859,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1099,7 +1099,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1178,7 +1178,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1498,7 +1498,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1577,7 +1577,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -1657,7 +1657,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2054,7 +2054,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -2778,7 +2778,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3027,7 +3027,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -3194,7 +3194,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -3594,7 +3594,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -4000,7 +4000,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-12-05",

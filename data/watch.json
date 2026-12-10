@@ -1030,5 +1030,11 @@
   "city": "Saratoga Springs",
   "price": 399990,
   "first_seen": "2026-12-09"
+ },
+ "/ut/provo/472-s-2050-w/pid_74831836/": {
+  "address": "472 S 2050 W",
+  "city": "Provo",
+  "price": 399900,
+  "first_seen": "2026-12-10"
  }
 }

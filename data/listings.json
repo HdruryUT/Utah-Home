@@ -23,7 +23,7 @@
     "year_built": 1999
    },
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -229,7 +229,7 @@
     "year_built": 1941
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -430,7 +430,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -735,7 +735,7 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -837,7 +837,7 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -1221,7 +1221,7 @@
     "year_built": 1913
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1279,7 +1279,7 @@
     "year_built": 1998
    },
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1405,7 +1405,7 @@
     "year_built": 1923
    },
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -1996,7 +1996,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -2028,7 +2028,7 @@
     "year_built": 1931
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2058,7 +2058,7 @@
     "year_built": 1882
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2122,7 +2122,7 @@
     "year_built": 1919
    },
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -2488,7 +2488,7 @@
     "year_built": 1918
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2626,7 +2626,7 @@
     "year_built": 1974
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2659,7 +2659,7 @@
     "year_built": 1958
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -2690,7 +2690,7 @@
     "year_built": 1950
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -2700,5 +2700,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }
