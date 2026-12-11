@@ -5,28 +5,10 @@
   "price": 424999,
   "first_seen": "2026-11-07"
  },
- "/ut/orem/837-w-500-n/pid_74644208/": {
-  "address": "837 W 500 N",
-  "city": "Orem",
-  "price": 399000,
-  "first_seen": "2026-11-07"
- },
  "/ut/american-fork/296-w-500-n/pid_74358890/": {
   "address": "296 W 500 N",
   "city": "American Fork",
   "price": 399800,
-  "first_seen": "2026-11-07"
- },
- "/ut/spanish-fork/241-w-300-s/pid_74421896/": {
-  "address": "241 W 300 S",
-  "city": "Spanish Fork",
-  "price": 400000,
-  "first_seen": "2026-11-07"
- },
- "/ut/springville/1233-e-center-st/pid_74439764/": {
-  "address": "1233 E Center St",
-  "city": "Springville",
-  "price": 400000,
   "first_seen": "2026-11-07"
  },
  "/ut/lindon/364-w-lakeview-rd-n/pid_74461259/": {
@@ -62,7 +44,7 @@
  "/ut/santaquin/798-s-brubaker-way/pid_74480983/": {
   "address": "798 S Brubaker Way",
   "city": "Santaquin",
-  "price": 420000,
+  "price": 410000,
   "first_seen": "2026-11-07"
  },
  "/ut/american-fork/665-n-250-w/pid_74444290/": {
@@ -224,7 +206,7 @@
  "/ut/eagle-mountain/1953-e-atlas-cedar-rd-e/pid_74671926/": {
   "address": "1953 E Atlas Cedar Rd E",
   "city": "Eagle Mountain",
-  "price": 450000,
+  "price": 435999,
   "first_seen": "2026-11-10"
  },
  "/ut/springville/30-s-1300-e/pid_74675997/": {
@@ -332,7 +314,7 @@
  "/ut/eagle-mountain/1786-e-sunrise-dr-n/pid_74724279/": {
   "address": "1786 E Sunrise Dr N",
   "city": "Eagle Mountain",
-  "price": 432600,
+  "price": 424900,
   "first_seen": "2026-11-12"
  },
  "/ut/provo/1090-e-460-st-s/pid_70357269/": {
@@ -1036,5 +1018,65 @@
   "city": "Provo",
   "price": 399900,
   "first_seen": "2026-12-10"
+ },
+ "/ut/eagle-mountain/3893-e-chilton-rd/pid_75074749/": {
+  "address": "3893 E Chilton Rd",
+  "city": "Eagle Mountain",
+  "price": 449000,
+  "first_seen": "2026-12-11"
+ },
+ "/ut/provo/1188-s-1100-w/pid_75074743/": {
+  "address": "1188 S 1100 W",
+  "city": "Provo",
+  "price": 425000,
+  "first_seen": "2026-12-11"
+ },
+ "/ut/santaquin/307-n-peach-st/pid_75074735/": {
+  "address": "307 N Peach St",
+  "city": "Santaquin",
+  "price": 425000,
+  "first_seen": "2026-12-11"
+ },
+ "/ut/springville/335-n-300-w/pid_75073017/": {
+  "address": "335 N 300 W",
+  "city": "Springville",
+  "price": 449900,
+  "first_seen": "2026-12-11"
+ },
+ "/ut/springville/1470-archmore-loop/pid_74626783/": {
+  "address": "1470 Archmore Loop",
+  "city": "Springville",
+  "price": 450000,
+  "first_seen": "2026-12-11"
+ },
+ "/ut/eagle-mountain/949-e-eden-st-1699/pid_74620510/": {
+  "address": "949 E Eden St #1699",
+  "city": "Eagle Mountain",
+  "price": 417990,
+  "first_seen": "2026-12-11"
+ },
+ "/ut/saratoga-springs/47-e-brushy-canyon-st-s/pid_74535552/": {
+  "address": "47 E Brushy Canyon St S",
+  "city": "Saratoga Springs",
+  "price": 445000,
+  "first_seen": "2026-12-11"
+ },
+ "/ut/springville/448-n-850-w/pid_74590566/": {
+  "address": "448 N 850 W",
+  "city": "Springville",
+  "price": 450000,
+  "first_seen": "2026-12-11"
+ },
+ "/ut/saratoga-springs/348-e-halls-creek-rd/pid_74390614/": {
+  "address": "348 E Halls Creek Rd",
+  "city": "Saratoga Springs",
+  "price": 439990,
+  "first_seen": "2026-12-11"
+ },
+ "/ut/eagle-mountain/928-e-cody-st-6118/pid_74315811/": {
+  "address": "928 E Cody St #6118",
+  "city": "Eagle Mountain",
+  "price": 444990,
+  "first_seen": "2026-12-11"
  }
 }

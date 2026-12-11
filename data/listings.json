@@ -55,7 +55,7 @@
     "year_built": 1909
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -111,15 +111,15 @@
     "beds": 4,
     "cb_url": "https://www.coldwellbankerhomes.com/ut/springville/1205-hillcrest-dr/pid_74527902/",
     "city": "Springville",
-    "days_on_market": 22,
-    "description": "Sold as-is on a 0.26-acre corner lot with mountain views, this 1961 brick home needs a full renovation. 3,456 sq ft over two levels, finished basement with own entrance, covered deck and patio. No HOA.",
+    "days_on_market": 41,
+    "description": "Sold as-is on a 0.26-acre corner lot with mountain views, this 1961 brick home needs a full renovation. Finished basement with its own entrance, two fireplaces, covered deck and patio. No HOA; all current contents stay.",
     "garage": true,
     "hoa_monthly": 0,
     "lot_acres": 0.26,
     "mls": "2193900",
     "photo": "https://images-listings.century21.com/SL/21/93/90/0/_P/2193900_P00.jpg?format=webp&quality=70&width=800",
     "photo_count": 26,
-    "price": 395000,
+    "price": 385000,
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 3456,
@@ -128,7 +128,7 @@
     "year_built": 1961
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -137,9 +137,13 @@
     {
      "date": "2026-11-22",
      "price": 395000
+    },
+    {
+     "date": "2026-12-11",
+     "price": 385000
     }
    ],
-   "status": "gone"
+   "status": "active"
   },
   "1226-e-570-n-spanish-fork": {
    "data": {
@@ -261,7 +265,7 @@
     "year_built": 1992
    },
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -304,32 +308,32 @@
     "address": "146 N 100 W",
     "baths": 1,
     "beds": 3,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/springville/146-n-100-w/pid_74599225/",
     "city": "Springville",
-    "days_on_market": 2,
-    "description": "Central Springville near downtown. 3-bed, 1-bath with attached garage and carport; room for the buyer's own updates.",
+    "days_on_market": 36,
+    "description": "Single-family home in an established Springville neighborhood near downtown. 3 bedrooms, 1 bathroom, updated carpet, paint and bathroom, attached garage, carport, newer roof. Square footage is a courtesy estimate from Utah County.",
     "garage": true,
-    "hoa_monthly": 0,
     "lot_acres": 0.14,
     "mls": "2194539",
     "photo": "https://images-listings.century21.com/SL/21/94/53/9/_P/2194539_P00.jpg?format=webp&quality=70&width=800",
     "photo_count": 26,
     "price": 387500,
     "property_type": "single_family",
-    "source": "Century21",
+    "source": "Coldwell Banker",
     "sqft": 1346,
     "status": "active",
-    "url": "https://www.century21.com/homes/detail/ut/springville/146-n-100-w/lid-P00800000HJw6KrThvDPrqWOLTT0Wxs3T2QxevGe",
+    "url": "https://www.coldwellbankerhomes.com/ut/springville/146-n-100-w/pid_74599225/",
     "year_built": 1938
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-19",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 387500
     }
    ],
-   "status": "gone"
+   "status": "active"
   },
   "146-w-200-n-springville": {
    "data": {
@@ -425,19 +429,19 @@
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1236,
-    "status": "active",
+    "status": "pending",
     "url": "https://www.coldwellbankerhomes.com/ut/orem/1605-s-800-e/pid_74751645/",
     "year_built": 1943
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-12-05",
      "price": 385000
     }
    ],
-   "status": "active"
+   "status": "pending"
   },
   "1660-n-500-w-lehi": {
    "data": {
@@ -462,7 +466,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -560,7 +564,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -626,7 +630,7 @@
     "year_built": 2007
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -805,7 +809,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -897,19 +901,19 @@
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1680,
-    "status": "active",
+    "status": "pending",
     "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/244-e-center-st/pid_73348577/",
     "year_built": 1939
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-09",
      "price": 380000
     }
    ],
-   "status": "active"
+   "status": "pending"
   },
   "257-s-200-w-payson": {
    "data": {
@@ -997,7 +1001,7 @@
     "year_built": 1906
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1022,7 +1026,7 @@
     "url": "https://www.century21.com/homes/detail/ut/provo/2775-w-1390/lid-P00800000HF6fPENYgxoxs863S6xp3PZj9ZHl3o7"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1054,7 +1058,7 @@
     "year_built": 1906
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1246,7 +1250,7 @@
     "url": "https://www.century21.com/homes/detail/ut/provo/341-e-200-s/lid-P00800000HIF4yl7LlfqsqLjYEOeh079eGwPtBZ2"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1338,7 +1342,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1373,7 +1377,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -1438,7 +1442,7 @@
     "year_built": 1967
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1731,7 +1735,7 @@
     "year_built": 1916
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1906,7 +1910,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1939,7 +1943,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -2091,7 +2095,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -2187,7 +2191,7 @@
     "year_built": 1903
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2290,7 +2294,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2332,6 +2336,70 @@
    ],
    "status": "gone"
   },
+  "7629-n-short-st-eagle-mountain": {
+   "data": {
+    "address": "7629 N Short St",
+    "baths": 3,
+    "beds": 3,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/eagle-mountain/7629-n-short-st/pid_75065069/",
+    "city": "Eagle Mountain",
+    "description": "A starter home in a quiet subdivision in east Eagle Mountain, priced below market and needs some updating. New roof, solar panels, stainless appliances, large primary suite. Mostly finished basement could add two bedrooms and a bathroom.",
+    "garage": true,
+    "lot_acres": 0.13,
+    "mls": "2204272",
+    "photo": "https://images-listings.century21.com/SL/22/04/27/2/_P/2204272_P00.jpg?format=webp&quality=70&width=800",
+    "photo_count": 23,
+    "price": 375000,
+    "property_type": "single_family",
+    "source": "Coldwell Banker",
+    "sqft": 2416,
+    "status": "active",
+    "url": "https://www.coldwellbankerhomes.com/ut/eagle-mountain/7629-n-short-st/pid_75065069/",
+    "year_built": 2001
+   },
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 375000
+    }
+   ],
+   "status": "active"
+  },
+  "821-w-1280-n-provo": {
+   "data": {
+    "address": "821 W 1280 N",
+    "baths": 2,
+    "beds": 3,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/provo/821-w-1280-n/pid_74692360/",
+    "city": "Provo",
+    "days_on_market": 30,
+    "description": "Single-level 3-bedroom, 2-bath rambler with hardwood floors and updated kitchen with quartz countertops. Fully fenced backyard, detached extra-length garage, no HOA.",
+    "garage": true,
+    "hoa_monthly": 0,
+    "lot_acres": 0.17,
+    "mls": "2195545",
+    "photo": "https://images-listings.century21.com/SL/21/95/54/5/_P/2195545_P00.jpg?format=webp&quality=70&width=800",
+    "photo_count": 26,
+    "price": 389900,
+    "property_type": "single_family",
+    "source": "Coldwell Banker",
+    "sqft": 1128,
+    "status": "active",
+    "url": "https://www.coldwellbankerhomes.com/ut/provo/821-w-1280-n/pid_74692360/",
+    "year_built": 1949
+   },
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 389900
+    }
+   ],
+   "status": "active"
+  },
   "83-n-jordan-river-way-saratoga-springs": {
    "data": {
     "address": "83 N Jordan River Way",
@@ -2356,11 +2424,43 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 359990
+    }
+   ],
+   "status": "active"
+  },
+  "837-w-500-n-orem": {
+   "data": {
+    "address": "837 W 500 N",
+    "baths": 1,
+    "beds": 3,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/orem/837-w-500-n/pid_74644208/",
+    "city": "Orem",
+    "days_on_market": 34,
+    "description": "Freshly painted 3-bed, 1-bath Orem home on a quiet street with fenced backyard. Kitchen updated a few years ago. Roof about 5 years old, HVAC replaced 2024, owned solar transfers to buyer.",
+    "garage": false,
+    "lot_acres": 0.18,
+    "mls": "2195043",
+    "photo": "https://images-listings.century21.com/SL/21/95/04/3/_P/2195043_P00.jpg?format=webp&quality=70&width=800",
+    "photo_count": 30,
+    "price": 389000,
+    "property_type": "single_family",
+    "source": "Coldwell Banker",
+    "sqft": 1045,
+    "status": "active",
+    "url": "https://www.coldwellbankerhomes.com/ut/orem/837-w-500-n/pid_74644208/",
+    "year_built": 1950
+   },
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "price": 389000
     }
    ],
    "status": "active"
@@ -2418,7 +2518,7 @@
     "year_built": 1940
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2594,7 +2694,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -2700,5 +2800,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }
