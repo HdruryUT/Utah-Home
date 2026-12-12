@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0723,
@@ -217,7 +217,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -299,7 +299,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -379,7 +379,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -554,85 +554,6 @@
    "price_drop": 0
   },
   {
-   "id": "1563-s-600-e-springville",
-   "address": "1563 S 600 E",
-   "city": "Springville",
-   "region": "South",
-   "price": 384900,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 2190,
-   "price_per_sqft": 176,
-   "lot_acres": null,
-   "year_built": null,
-   "garage": null,
-   "hoa_monthly": 0,
-   "days_on_market": null,
-   "url": "https://www.coldwellbankerhomes.com/ut/springville/1563-s-600-e/pid_72346076/",
-   "photo": "https://images-listings.century21.com/SL/21/69/78/5/_P/2169785_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 30,
-   "description": null,
-   "mls": "2169785",
-   "source": "Century21",
-   "stretch": true,
-   "fit_score": 65,
-   "score_breakdown": {
-    "profit": 19.6,
-    "affordability": 7.4,
-    "resale_layout": 15.0,
-    "value_vs_market": 9.9,
-    "condition": 10.0,
-    "price": 0.3,
-    "lot_garage": 0,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "$176/sqft vs ~$202 Springville median (13% below)",
-    "Roomy: 2,190 sqft",
-    "Strong profit potential: ~$65k after fixing up and selling in 3 yrs",
-    "Clears ~$40k profit even at asking price",
-    "Dated but livable: room to add value with cosmetic updates",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "Stretch: $5k over your $380k target",
-    "Payment ~$2,878/mo: likely more than you'd want to carry"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 442380,
-   "arv": 495466,
-   "rehab_cost": 54750,
-   "selling_costs": 29728,
-   "buy_hold_costs": 11547,
-   "flip_profit": 14541,
-   "flip_roi_pct": 3.2,
-   "live_in_years": 3,
-   "live_in_value": 549332,
-   "live_in_gain": 65175,
-   "live_in_roi_pct": 73,
-   "max_offer": 409000,
-   "buy_closing": 11547,
-   "sale_costs": 32960,
-   "target_profit": 40000,
-   "monthly_payment": 2878,
-   "payment_level": "high",
-   "down_pct": 0.06,
-   "pmi_monthly": 151,
-   "cash_needed": 89391,
-   "cash_ok": true,
-   "status": "pending",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 384900
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "380-e-200-s-spanish-fork",
    "address": "380 E 200 S",
    "city": "Spanish Fork",
@@ -786,7 +707,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -863,7 +784,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -941,7 +862,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1591,7 +1512,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1991,7 +1912,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2146,7 +2067,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2305,7 +2226,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2384,7 +2305,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-12-06",
@@ -2474,85 +2395,6 @@
    "price_drop": 0
   },
   {
-   "id": "868-e-200-s-spanish-fork",
-   "address": "868 E 200 S",
-   "city": "Spanish Fork",
-   "region": "South",
-   "price": 349900,
-   "beds": 3,
-   "baths": 1,
-   "sqft": 1000,
-   "price_per_sqft": 350,
-   "lot_acres": 0.18,
-   "year_built": 1908,
-   "garage": false,
-   "hoa_monthly": 0,
-   "days_on_market": 160,
-   "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/868-e-200-s/pid_71710846/",
-   "photo": "https://images-listings.century21.com/SL/21/62/41/4/_P/2162414_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 16,
-   "description": "Back on the market after a buyer withdrew over financing. Small 1908 bungalow, large backyard, no HOA, updated windows, appliances, carpet, water softener, insulation, lighting.",
-   "mls": "2162414",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 50,
-   "score_breakdown": {
-    "profit": 6.3,
-    "affordability": 14.2,
-    "resale_layout": 11.2,
-    "value_vs_market": 0.0,
-    "condition": 10.0,
-    "price": 1.6,
-    "lot_garage": 1.5,
-    "hoa": 3.0,
-    "days_on_market": 2.0
-   },
-   "pros": [
-    "On market 160 days: room to negotiate",
-    "Offer $331k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates"
-   ],
-   "cons": [
-    "$350/sqft is above the ~$285 Spanish Fork median",
-    "Only 1 bathroom: adding a second is a common value-add",
-    "No garage",
-    "Built 1908: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,318/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 285000,
-   "arv": 389900,
-   "rehab_cost": 25000,
-   "selling_costs": 23394,
-   "buy_hold_costs": 10497,
-   "flip_profit": -18891,
-   "flip_roi_pct": -4.9,
-   "live_in_years": 3,
-   "live_in_value": 432289,
-   "live_in_gain": 20955,
-   "live_in_roi_pct": 23,
-   "max_offer": 331000,
-   "buy_closing": 10497,
-   "sale_costs": 25937,
-   "target_profit": 40000,
-   "monthly_payment": 2318,
-   "payment_level": "tight",
-   "down_pct": 0.155,
-   "pmi_monthly": 54,
-   "cash_needed": 89732,
-   "cash_ok": true,
-   "status": "pending",
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
-   "price_history": [
-    {
-     "date": "2026-11-11",
-     "price": 349900
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "821-w-1280-n-provo",
    "address": "821 W 1280 N",
    "city": "Provo",
@@ -2632,6 +2474,85 @@
    "price_drop": 0
   },
   {
+   "id": "868-e-200-s-spanish-fork",
+   "address": "868 E 200 S",
+   "city": "Spanish Fork",
+   "region": "South",
+   "price": 349900,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1000,
+   "price_per_sqft": 350,
+   "lot_acres": 0.18,
+   "year_built": 1908,
+   "garage": false,
+   "hoa_monthly": 0,
+   "days_on_market": 160,
+   "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/868-e-200-s/pid_71710846/",
+   "photo": "https://images-listings.century21.com/SL/21/62/41/4/_P/2162414_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 16,
+   "description": "Back on the market after a buyer withdrew over financing. Small 1908 bungalow, large backyard, no HOA, updated windows, appliances, carpet, water softener, insulation, lighting.",
+   "mls": "2162414",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 50,
+   "score_breakdown": {
+    "profit": 6.3,
+    "affordability": 14.2,
+    "resale_layout": 11.2,
+    "value_vs_market": 0.0,
+    "condition": 10.0,
+    "price": 1.6,
+    "lot_garage": 1.5,
+    "hoa": 3.0,
+    "days_on_market": 2.0
+   },
+   "pros": [
+    "On market 160 days: room to negotiate",
+    "Offer $331k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates"
+   ],
+   "cons": [
+    "$350/sqft is above the ~$285 Spanish Fork median",
+    "Only 1 bathroom: adding a second is a common value-add",
+    "No garage",
+    "Built 1908: check for lead paint, the electrical, and the sewer line",
+    "Payment ~$2,318/mo: doable but tight"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 285000,
+   "arv": 389900,
+   "rehab_cost": 25000,
+   "selling_costs": 23394,
+   "buy_hold_costs": 10497,
+   "flip_profit": -18891,
+   "flip_roi_pct": -4.9,
+   "live_in_years": 3,
+   "live_in_value": 432289,
+   "live_in_gain": 20955,
+   "live_in_roi_pct": 23,
+   "max_offer": 331000,
+   "buy_closing": 10497,
+   "sale_costs": 25937,
+   "target_profit": 40000,
+   "monthly_payment": 2318,
+   "payment_level": "tight",
+   "down_pct": 0.155,
+   "pmi_monthly": 54,
+   "cash_needed": 89732,
+   "cash_ok": true,
+   "status": "pending",
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-12-12",
+   "price_history": [
+    {
+     "date": "2026-11-11",
+     "price": 349900
+    }
+   ],
+   "price_drop": 0
+  },
+  {
    "id": "175-n-700-e-springville",
    "address": "175 N 700 E",
    "city": "Springville",
@@ -2701,7 +2622,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2780,7 +2701,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3025,7 +2946,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3357,7 +3278,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -3439,7 +3360,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4088,7 +4009,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -4488,7 +4409,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -4565,7 +4486,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -4642,7 +4563,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -4804,7 +4725,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-12",
