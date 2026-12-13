@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0723,
@@ -135,7 +135,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -464,7 +464,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -1192,7 +1192,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1271,7 +1271,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1591,7 +1591,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1670,7 +1670,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -1750,7 +1750,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1762,6 +1762,89 @@
     }
    ],
    "price_drop": 25100
+  },
+  {
+   "id": "7065-n-cherokee-st-eagle-mountain",
+   "address": "7065 N Cherokee St",
+   "city": "Eagle Mountain",
+   "region": "North",
+   "price": 389900,
+   "beds": 3,
+   "baths": 3,
+   "sqft": 2217,
+   "price_per_sqft": 176,
+   "lot_acres": 0.13,
+   "year_built": 2008,
+   "garage": true,
+   "hoa_monthly": 0,
+   "days_on_market": 119,
+   "url": "https://www.coldwellbankerhomes.com/ut/eagle-mountain/7065-n-cherokee-st/pid_73095131/",
+   "photo": "https://images-listings.century21.com/SL/21/79/14/6/_P/2179146_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 31,
+   "description": "Short sale listed at $389,900 with equity potential and an unfinished basement. Corner lot with mountain views from the primary bedroom, an oversized front porch, walk-in closets, open kitchen and dining area, RV parking with a 220V outlet.",
+   "mls": "2179146",
+   "source": "Coldwell Banker",
+   "stretch": true,
+   "fit_score": 55,
+   "score_breakdown": {
+    "profit": 12.5,
+    "affordability": 6.8,
+    "resale_layout": 15.0,
+    "value_vs_market": 7.2,
+    "condition": 10.0,
+    "price": 0.2,
+    "lot_garage": 4.0,
+    "hoa": 3.0,
+    "days_on_market": 2.0,
+    "dealbreakers": -6
+   },
+   "pros": [
+    "Roomy: 2,217 sqft",
+    "Has a garage",
+    "Newer build (2008)",
+    "On market 119 days: room to negotiate",
+    "RV parking",
+    "Clears ~$40k profit even at asking price",
+    "Dated but livable: room to add value with cosmetic updates",
+    "3+ bed / 2 bath: the layout most buyers want when you sell"
+   ],
+   "cons": [
+    "Stretch: $10k over your $380k target",
+    "Short sale: needs bank approval, which can take months",
+    "Payment ~$2,928/mo: likely more than you'd want to carry"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 405711,
+   "arv": 478580,
+   "rehab_cost": 55425,
+   "selling_costs": 28715,
+   "buy_hold_costs": 11697,
+   "flip_profit": -7157,
+   "flip_roi_pct": -1.6,
+   "live_in_years": 3,
+   "live_in_value": 530610,
+   "live_in_gain": 41752,
+   "live_in_roi_pct": 47,
+   "max_offer": 392000,
+   "buy_closing": 11697,
+   "sale_costs": 31837,
+   "target_profit": 40000,
+   "monthly_payment": 2928,
+   "payment_level": "high",
+   "down_pct": 0.055,
+   "pmi_monthly": 154,
+   "cash_needed": 88566,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 389900
+    }
+   ],
+   "price_drop": 0
   },
   {
    "id": "18534-wilson-ave-eagle-mountain",
@@ -2147,7 +2230,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -2385,7 +2468,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -3029,7 +3112,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3445,7 +3528,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -3606,7 +3689,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -3845,7 +3928,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3926,7 +4009,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -4654,6 +4737,93 @@
    "price_drop": 0
   },
   {
+   "id": "55-n-jordon-river-way-saratoga-springs",
+   "address": "55 N Jordon River Way",
+   "city": "Saratoga Springs",
+   "region": "North",
+   "price": 349990,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1031,
+   "price_per_sqft": 339,
+   "lot_acres": 0.08,
+   "year_built": 2027,
+   "garage": true,
+   "hoa_monthly": 144,
+   "days_on_market": 94,
+   "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/55-n-jordon-river-way/pid_72955193/",
+   "photo": "https://images-listings.century21.com/SL/21/77/36/8/_P/2177368_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 29,
+   "description": "Two-story new-construction home in the Wander community, about 1,033 sq ft, two bedrooms, up to 2.5 baths, island kitchen, two-car garage. Seller offers up to $20,000 toward closing costs with preferred lender. Photos show a different home.",
+   "mls": "2177368",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 35,
+   "score_breakdown": {
+    "profit": 1.4,
+    "affordability": 13.6,
+    "resale_layout": 9.0,
+    "value_vs_market": 0.0,
+    "condition": 4.5,
+    "price": 1.6,
+    "lot_garage": 2.5,
+    "hoa": 0,
+    "days_on_market": 2.0
+   },
+   "pros": [
+    "Has a garage",
+    "Newer build (2027)",
+    "On market 94 days: room to negotiate",
+    "Price dropped $10k",
+    "Seller is offering closing-cost help",
+    "Offer $316k or less to clear ~$40k profit",
+    "Trim the fix-up by ~$2k to reach 20% down and drop PMI entirely"
+   ],
+   "cons": [
+    "$339/sqft is above the ~$280 Saratoga Springs median",
+    "Small lot: 0.08 ac",
+    "HOA $144/mo",
+    "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
+    "Payment ~$2,365/mo: doable but tight"
+   ],
+   "rehab_tier": "light",
+   "market_value": 288680,
+   "arv": 360300,
+   "rehab_cost": 10310,
+   "selling_costs": 21618,
+   "buy_hold_costs": 10500,
+   "flip_profit": -32118,
+   "flip_roi_pct": -8.7,
+   "live_in_years": 3,
+   "live_in_value": 399471,
+   "live_in_gain": 4703,
+   "live_in_roi_pct": 5,
+   "max_offer": 316000,
+   "buy_closing": 10500,
+   "sale_costs": 23968,
+   "target_profit": 40000,
+   "monthly_payment": 2365,
+   "payment_level": "tight",
+   "down_pct": 0.195,
+   "pmi_monthly": 52,
+   "cash_needed": 89058,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-11-10",
+   "last_seen": "2026-12-13",
+   "price_history": [
+    {
+     "date": "2026-11-10",
+     "price": 359990
+    },
+    {
+     "date": "2026-12-13",
+     "price": 349990
+    }
+   ],
+   "price_drop": 10000
+  },
+  {
    "id": "130-n-provo-river-rd-241-saratoga-springs",
    "address": "130 N Provo River Rd #241",
    "city": "Saratoga Springs",
@@ -4735,88 +4905,6 @@
    "price_drop": 0
   },
   {
-   "id": "55-n-jordon-river-way-saratoga-springs",
-   "address": "55 N Jordon River Way",
-   "city": "Saratoga Springs",
-   "region": "North",
-   "price": 359990,
-   "beds": 2,
-   "baths": 2.5,
-   "sqft": 1031,
-   "price_per_sqft": 349,
-   "lot_acres": 0.08,
-   "year_built": 2027,
-   "garage": true,
-   "hoa_monthly": 144,
-   "days_on_market": 94,
-   "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/55-n-jordon-river-way/pid_72955193/",
-   "photo": "https://images-listings.century21.com/SL/21/77/36/8/_P/2177368_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 29,
-   "description": "Two-story new-construction home in the Wander community, about 1,033 sq ft, two bedrooms, up to 2.5 baths, island kitchen, two-car garage. Seller offers up to $20,000 toward closing costs with preferred lender. Photos show a different home.",
-   "mls": "2177368",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 33,
-   "score_breakdown": {
-    "profit": 1.4,
-    "affordability": 12.7,
-    "resale_layout": 9.0,
-    "value_vs_market": 0.0,
-    "condition": 4.5,
-    "price": 1.2,
-    "lot_garage": 2.5,
-    "hoa": 0,
-    "days_on_market": 2.0
-   },
-   "pros": [
-    "Has a garage",
-    "Newer build (2027)",
-    "On market 94 days: room to negotiate",
-    "Seller is offering closing-cost help",
-    "Offer $326k or less to clear ~$40k profit",
-    "Trim the fix-up by ~$4k to reach 20% down and drop PMI entirely"
-   ],
-   "cons": [
-    "$349/sqft is above the ~$280 Saratoga Springs median",
-    "Small lot: 0.08 ac",
-    "HOA $144/mo",
-    "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
-    "Payment ~$2,437/mo: doable but tight"
-   ],
-   "rehab_tier": "light",
-   "market_value": 288680,
-   "arv": 370300,
-   "rehab_cost": 10310,
-   "selling_costs": 22218,
-   "buy_hold_costs": 10800,
-   "flip_profit": -33018,
-   "flip_roi_pct": -8.7,
-   "live_in_years": 3,
-   "live_in_value": 410558,
-   "live_in_gain": 4825,
-   "live_in_roi_pct": 5,
-   "max_offer": 326000,
-   "buy_closing": 10800,
-   "sale_costs": 24633,
-   "target_profit": 40000,
-   "monthly_payment": 2437,
-   "payment_level": "tight",
-   "down_pct": 0.19,
-   "pmi_monthly": 53,
-   "cash_needed": 89508,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-12-11",
-   "price_history": [
-    {
-     "date": "2026-11-10",
-     "price": 359990
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "61-n-jordan-river-way-359-saratoga-springs",
    "address": "61 N Jordan River Way #359",
    "city": "Saratoga Springs",
@@ -4888,7 +4976,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-10",

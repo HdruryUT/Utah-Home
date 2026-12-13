@@ -23,7 +23,7 @@
     "year_built": 1999
    },
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -739,7 +739,7 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -809,7 +809,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -841,7 +841,7 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -906,7 +906,7 @@
     "year_built": 1939
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1225,7 +1225,7 @@
     "year_built": 1913
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1283,7 +1283,7 @@
     "year_built": 1998
    },
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1910,7 +1910,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1934,7 +1934,7 @@
     "mls": "2177368",
     "photo": "https://images-listings.century21.com/SL/21/77/36/8/_P/2177368_P00.jpg?format=webp&quality=70&width=800",
     "photo_count": 29,
-    "price": 359990,
+    "price": 349990,
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1031,
@@ -1943,11 +1943,15 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-10",
      "price": 359990
+    },
+    {
+     "date": "2026-12-13",
+     "price": 349990
     }
    ],
    "status": "active"
@@ -2000,7 +2004,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -2095,7 +2099,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -2126,7 +2130,7 @@
     "year_built": 1919
    },
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -2266,6 +2270,38 @@
     {
      "date": "2026-11-26",
      "price": 379000
+    }
+   ],
+   "status": "active"
+  },
+  "7065-n-cherokee-st-eagle-mountain": {
+   "data": {
+    "address": "7065 N Cherokee St",
+    "baths": 3,
+    "beds": 3,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/eagle-mountain/7065-n-cherokee-st/pid_73095131/",
+    "city": "Eagle Mountain",
+    "days_on_market": 119,
+    "description": "Short sale listed at $389,900 with equity potential and an unfinished basement. Corner lot with mountain views from the primary bedroom, an oversized front porch, walk-in closets, open kitchen and dining area, RV parking with a 220V outlet.",
+    "garage": true,
+    "lot_acres": 0.13,
+    "mls": "2179146",
+    "photo": "https://images-listings.century21.com/SL/21/79/14/6/_P/2179146_P00.jpg?format=webp&quality=70&width=800",
+    "photo_count": 31,
+    "price": 389900,
+    "property_type": "single_family",
+    "source": "Coldwell Banker",
+    "sqft": 2217,
+    "status": "active",
+    "url": "https://www.coldwellbankerhomes.com/ut/eagle-mountain/7065-n-cherokee-st/pid_73095131/",
+    "year_built": 2008
+   },
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "price_history": [
+    {
+     "date": "2026-12-13",
+     "price": 389900
     }
    ],
    "status": "active"
@@ -2588,7 +2624,7 @@
     "year_built": 1918
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2726,7 +2762,7 @@
     "year_built": 1974
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2759,7 +2795,7 @@
     "year_built": 1958
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -2790,7 +2826,7 @@
     "year_built": 1950
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -2800,5 +2836,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }
