@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0723,
@@ -299,7 +299,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -626,7 +626,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1022,7 +1022,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -1108,7 +1108,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1351,7 +1351,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1431,7 +1431,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1777,11 +1777,11 @@
    "year_built": 2008,
    "garage": true,
    "hoa_monthly": 0,
-   "days_on_market": 119,
+   "days_on_market": 120,
    "url": "https://www.coldwellbankerhomes.com/ut/eagle-mountain/7065-n-cherokee-st/pid_73095131/",
    "photo": "https://images-listings.century21.com/SL/21/79/14/6/_P/2179146_P00.jpg?format=webp&quality=70&width=800",
    "photo_count": 31,
-   "description": "Short sale listed at $389,900 with equity potential and an unfinished basement. Corner lot with mountain views from the primary bedroom, an oversized front porch, walk-in closets, open kitchen and dining area, RV parking with a 220V outlet.",
+   "description": "Bank-approved short sale listed at $389,900, with equity potential and an unfinished basement. Corner lot, mountain views from primary bedroom, covered porch, RV parking, 220V plug.",
    "mls": "2179146",
    "source": "Coldwell Banker",
    "stretch": true,
@@ -1802,7 +1802,7 @@
     "Roomy: 2,217 sqft",
     "Has a garage",
     "Newer build (2008)",
-    "On market 119 days: room to negotiate",
+    "On market 120 days: room to negotiate",
     "RV parking",
     "Clears ~$40k profit even at asking price",
     "Dated but livable: room to add value with cosmetic updates",
@@ -1837,7 +1837,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -1995,7 +1995,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2150,7 +2150,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2309,90 +2309,11 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-11",
      "price": 369900
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "690-n-120-e-orem",
-   "address": "690 N 120 E",
-   "city": "Orem",
-   "region": "Central",
-   "price": 375000,
-   "beds": 3,
-   "baths": 1,
-   "sqft": 1286,
-   "price_per_sqft": 292,
-   "lot_acres": 0.18,
-   "year_built": 1954,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": 59,
-   "url": "https://www.coldwellbankerhomes.com/ut/orem/690-n-120-e/pid_74143117/",
-   "photo": "https://images-listings.century21.com/SL/21/89/76/1/_P/2189761_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 36,
-   "description": "Well-kept rambler on a corner lot in a quiet established Orem neighborhood with mature trees and a large yard. Carport. Price reduced.",
-   "mls": "2189761",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 51,
-   "score_breakdown": {
-    "profit": 7.8,
-    "affordability": 10.6,
-    "resale_layout": 11.2,
-    "value_vs_market": 1.8,
-    "condition": 10.0,
-    "price": 0.7,
-    "lot_garage": 4.0,
-    "hoa": 3.0,
-    "days_on_market": 2.0
-   },
-   "pros": [
-    "Has a garage",
-    "On market 59 days: room to negotiate",
-    "Offer $361k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates"
-   ],
-   "cons": [
-    "$292/sqft is above the ~$256 Orem median",
-    "Only 1 bathroom: adding a second is a common value-add",
-    "Built 1954: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,612/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 329216,
-   "arv": 426440,
-   "rehab_cost": 32150,
-   "selling_costs": 25586,
-   "buy_hold_costs": 11250,
-   "flip_profit": -17546,
-   "flip_roi_pct": -4.2,
-   "live_in_years": 3,
-   "live_in_value": 472802,
-   "live_in_gain": 26034,
-   "live_in_roi_pct": 29,
-   "max_offer": 361000,
-   "buy_closing": 11250,
-   "sale_costs": 28368,
-   "target_profit": 40000,
-   "monthly_payment": 2612,
-   "payment_level": "tight",
-   "down_pct": 0.12,
-   "pmi_monthly": 104,
-   "cash_needed": 88400,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-12",
-   "price_history": [
-    {
-     "date": "2026-12-06",
-     "price": 375000
     }
    ],
    "price_drop": 0
@@ -2547,7 +2468,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2626,7 +2547,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2705,7 +2626,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2867,7 +2788,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3029,7 +2950,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3201,7 +3122,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3280,7 +3201,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -3610,7 +3531,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -3694,6 +3615,87 @@
     {
      "date": "2026-11-10",
      "price": 379900
+    }
+   ],
+   "price_drop": 0
+  },
+  {
+   "id": "2152-e-weeping-willow-way-n-eagle-mountain",
+   "address": "2152 E Weeping Willow Way N",
+   "city": "Eagle Mountain",
+   "region": "North",
+   "price": 395000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1720,
+   "price_per_sqft": 230,
+   "lot_acres": 0.16,
+   "year_built": 2000,
+   "garage": true,
+   "hoa_monthly": 0,
+   "days_on_market": 172,
+   "url": "https://www.coldwellbankerhomes.com/ut/eagle-mountain/2152-e-weeping-willow-way-n/pid_72157951/",
+   "photo": "https://images-listings.century21.com/SL/21/67/53/0/_P/2167530_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 22,
+   "description": "Move-in-ready two-level (tri/multi-level) home, 4 bed 2 bath. Seller will offer a $5,000 concession on a reasonable offer. New flooring, roof under two years old, new lawn. No HOA. RV pad and ample side parking.",
+   "mls": "2167530",
+   "source": "Coldwell Banker",
+   "stretch": true,
+   "fit_score": 43,
+   "score_breakdown": {
+    "profit": 1.7,
+    "affordability": 10.6,
+    "resale_layout": 15.0,
+    "value_vs_market": 2.1,
+    "condition": 4.5,
+    "price": 0.0,
+    "lot_garage": 4.0,
+    "hoa": 3.0,
+    "days_on_market": 2.0
+   },
+   "pros": [
+    "Roomy: 1,720 sqft",
+    "Has a garage",
+    "On market 172 days: room to negotiate",
+    "Offer $362k or less to clear ~$40k profit",
+    "3+ bed / 2 bath: the layout most buyers want when you sell"
+   ],
+   "cons": [
+    "Stretch: $15k over your $380k target",
+    "$230/sqft is above the ~$203 Eagle Mountain median",
+    "Thin profit: only ~$6k after fixing up and selling in 3 yrs",
+    "Already updated: little left for you to add value",
+    "Payment ~$2,615/mo: doable but tight"
+   ],
+   "rehab_tier": "light",
+   "market_value": 349160,
+   "arv": 412200,
+   "rehab_cost": 17200,
+   "selling_costs": 24732,
+   "buy_hold_costs": 11850,
+   "flip_profit": -36582,
+   "flip_roi_pct": -8.6,
+   "live_in_years": 3,
+   "live_in_value": 457014,
+   "live_in_gain": 5543,
+   "live_in_roi_pct": 6,
+   "max_offer": 362000,
+   "buy_closing": 11850,
+   "sale_costs": 27421,
+   "target_profit": 40000,
+   "monthly_payment": 2615,
+   "payment_level": "tight",
+   "down_pct": 0.15,
+   "pmi_monthly": 62,
+   "cash_needed": 88300,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 395000
     }
    ],
    "price_drop": 0
@@ -3847,7 +3849,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -4092,7 +4094,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -4177,7 +4179,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4333,7 +4335,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -4415,7 +4417,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -4492,11 +4494,91 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-11",
      "price": 359990
+    }
+   ],
+   "price_drop": 0
+  },
+  {
+   "id": "690-n-120-e-orem",
+   "address": "690 N 120 E",
+   "city": "Orem",
+   "region": "Central",
+   "price": 375000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1286,
+   "price_per_sqft": 292,
+   "lot_acres": 0.18,
+   "year_built": 1954,
+   "garage": false,
+   "hoa_monthly": 0,
+   "days_on_market": 67,
+   "url": "https://www.coldwellbankerhomes.com/ut/orem/690-n-120-e/pid_74143117/",
+   "photo": "https://images-listings.century21.com/SL/21/89/76/1/_P/2189761_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 36,
+   "description": "Well-kept Rambler/Ranch corner-lot home in a quiet, established Orem neighborhood with mature trees, large yard, 1 carport space. Move-in ready.",
+   "mls": "2189761",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 39,
+   "score_breakdown": {
+    "profit": 1.5,
+    "affordability": 12.9,
+    "resale_layout": 11.2,
+    "value_vs_market": 1.8,
+    "condition": 4.5,
+    "price": 0.7,
+    "lot_garage": 1.5,
+    "hoa": 3.0,
+    "days_on_market": 2.0
+   },
+   "pros": [
+    "On market 67 days: room to negotiate",
+    "Offer $341k or less to clear ~$40k profit"
+   ],
+   "cons": [
+    "$292/sqft is above the ~$256 Orem median",
+    "Only 1 bathroom: adding a second is a common value-add",
+    "No garage",
+    "Built 1954: check for lead paint, the electrical, and the sewer line",
+    "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
+    "Already updated: little left for you to add value",
+    "Payment ~$2,423/mo: doable but tight"
+   ],
+   "rehab_tier": "light",
+   "market_value": 329216,
+   "arv": 387860,
+   "rehab_cost": 12860,
+   "selling_costs": 23272,
+   "buy_hold_costs": 11250,
+   "flip_profit": -34522,
+   "flip_roi_pct": -8.6,
+   "live_in_years": 3,
+   "live_in_value": 430027,
+   "live_in_gain": 5116,
+   "live_in_roi_pct": 6,
+   "max_offer": 341000,
+   "buy_closing": 11250,
+   "sale_costs": 25802,
+   "target_profit": 40000,
+   "monthly_payment": 2423,
+   "payment_level": "tight",
+   "down_pct": 0.175,
+   "pmi_monthly": 57,
+   "cash_needed": 89735,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    {
+     "date": "2026-12-06",
+     "price": 375000
     }
    ],
    "price_drop": 0
@@ -4569,7 +4651,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -4646,7 +4728,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -5057,7 +5139,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -5138,7 +5220,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",

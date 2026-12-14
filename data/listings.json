@@ -128,7 +128,7 @@
     "year_built": 1961
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -265,7 +265,7 @@
     "year_built": 1992
    },
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -326,7 +326,7 @@
     "year_built": 1938
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -375,7 +375,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/15-n-jordan-river-way-373/pid_71929982/"
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -434,7 +434,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -466,7 +466,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -531,7 +531,7 @@
     "year_built": 1957
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -564,7 +564,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -597,7 +597,7 @@
     "year_built": 1914
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -630,7 +630,7 @@
     "year_built": 2007
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -850,6 +850,39 @@
    ],
    "status": "active"
   },
+  "2152-e-weeping-willow-way-n-eagle-mountain": {
+   "data": {
+    "address": "2152 E Weeping Willow Way N",
+    "baths": 2,
+    "beds": 4,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/eagle-mountain/2152-e-weeping-willow-way-n/pid_72157951/",
+    "city": "Eagle Mountain",
+    "days_on_market": 172,
+    "description": "Move-in-ready two-level (tri/multi-level) home, 4 bed 2 bath. Seller will offer a $5,000 concession on a reasonable offer. New flooring, roof under two years old, new lawn. No HOA. RV pad and ample side parking.",
+    "garage": true,
+    "hoa_monthly": 0,
+    "lot_acres": 0.16,
+    "mls": "2167530",
+    "photo": "https://images-listings.century21.com/SL/21/67/53/0/_P/2167530_P00.jpg?format=webp&quality=70&width=800",
+    "photo_count": 22,
+    "price": 395000,
+    "property_type": "single_family",
+    "source": "Coldwell Banker",
+    "sqft": 1720,
+    "status": "active",
+    "url": "https://www.coldwellbankerhomes.com/ut/eagle-mountain/2152-e-weeping-willow-way-n/pid_72157951/",
+    "year_built": 2000
+   },
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 395000
+    }
+   ],
+   "status": "active"
+  },
   "230-e-700-n-american-fork": {
    "data": {
     "address": "230 E 700 N",
@@ -970,7 +1003,7 @@
     "year_built": 1909
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1342,7 +1375,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1377,7 +1410,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -1442,7 +1475,7 @@
     "year_built": 1967
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1530,7 +1563,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/41-n-jordan-river-way-365/pid_72177617/"
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1617,7 +1650,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1796,7 +1829,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/49-n-jordan-river-way-363/pid_72176268/"
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2163,7 +2196,7 @@
     "year_built": 1916
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2211,9 +2244,9 @@
     "beds": 3,
     "cb_url": "https://www.coldwellbankerhomes.com/ut/orem/690-n-120-e/pid_74143117/",
     "city": "Orem",
-    "days_on_market": 59,
-    "description": "Well-kept rambler on a corner lot in a quiet established Orem neighborhood with mature trees and a large yard. Carport. Price reduced.",
-    "garage": true,
+    "days_on_market": 67,
+    "description": "Well-kept Rambler/Ranch corner-lot home in a quiet, established Orem neighborhood with mature trees, large yard, 1 carport space. Move-in ready.",
+    "garage": false,
     "hoa_monthly": 0,
     "lot_acres": 0.18,
     "mls": "2189761",
@@ -2228,7 +2261,7 @@
     "year_built": 1954
    },
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-12-06",
@@ -2261,7 +2294,7 @@
     "year_built": 1913
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -2281,8 +2314,8 @@
     "beds": 3,
     "cb_url": "https://www.coldwellbankerhomes.com/ut/eagle-mountain/7065-n-cherokee-st/pid_73095131/",
     "city": "Eagle Mountain",
-    "days_on_market": 119,
-    "description": "Short sale listed at $389,900 with equity potential and an unfinished basement. Corner lot with mountain views from the primary bedroom, an oversized front porch, walk-in closets, open kitchen and dining area, RV parking with a 220V outlet.",
+    "days_on_market": 120,
+    "description": "Bank-approved short sale listed at $389,900, with equity potential and an unfinished basement. Corner lot, mountain views from primary bedroom, covered porch, RV parking, 220V plug.",
     "garage": true,
     "lot_acres": 0.13,
     "mls": "2179146",
@@ -2297,7 +2330,7 @@
     "year_built": 2008
    },
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -2330,7 +2363,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2394,7 +2427,7 @@
     "year_built": 2001
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2427,7 +2460,7 @@
     "year_built": 1949
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2460,7 +2493,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2492,7 +2525,7 @@
     "year_built": 1950
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2554,7 +2587,7 @@
     "year_built": 1940
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2591,7 +2624,7 @@
     "year_built": 1908
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2730,7 +2763,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-14",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -2836,5 +2869,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-13"
+ "updated": "2026-12-14"
 }

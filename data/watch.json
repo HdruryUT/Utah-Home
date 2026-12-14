@@ -17,16 +17,10 @@
   "price": 399900,
   "first_seen": "2026-11-07"
  },
- "/ut/orem/670-n-800-w/pid_74624948/": {
-  "address": "670 N 800 W",
-  "city": "Orem",
-  "price": 414900,
-  "first_seen": "2026-11-07"
- },
  "/ut/saratoga-springs/117-n-riverside-dr/pid_74612271/": {
   "address": "117 N Riverside Dr",
   "city": "Saratoga Springs",
-  "price": 415000,
+  "price": 399900,
   "first_seen": "2026-11-07"
  },
  "/ut/orem/853-n-235-e/pid_74554996/": {
@@ -65,12 +59,6 @@
   "price": 430000,
   "first_seen": "2026-11-07"
  },
- "/ut/spanish-fork/540-e-400-n/pid_74390638/": {
-  "address": "540 E 400 N",
-  "city": "Spanish Fork",
-  "price": 434900,
-  "first_seen": "2026-11-07"
- },
  "/ut/provo/140-s-800-w/pid_74590565/": {
   "address": "140 S 800 W",
   "city": "Provo",
@@ -81,24 +69,6 @@
   "address": "13 N 710 W",
   "city": "Spanish Fork",
   "price": 417900,
-  "first_seen": "2026-11-08"
- },
- "/ut/orem/690-n-120-e/pid_74143117/": {
-  "address": "690 N 120 E",
-  "city": "Orem",
-  "price": 399000,
-  "first_seen": "2026-11-08"
- },
- "/ut/provo/881-w-200-s/pid_74143105/": {
-  "address": "881 W 200 S",
-  "city": "Provo",
-  "price": 405000,
-  "first_seen": "2026-11-08"
- },
- "/ut/provo/981-w-900-n/pid_73823330/": {
-  "address": "981 W 900 N",
-  "city": "Provo",
-  "price": 400000,
   "first_seen": "2026-11-08"
  },
  "/ut/lehi/153-e-600-n/pid_74092069/": {
@@ -117,12 +87,6 @@
   "address": "7269 N Escalante Dr",
   "city": "Eagle Mountain",
   "price": 419900,
-  "first_seen": "2026-11-08"
- },
- "/ut/eagle-mountain/3702-n-tumwater-dr-w/pid_74110999/": {
-  "address": "3702 N Tumwater Dr W",
-  "city": "Eagle Mountain",
-  "price": 420000,
   "first_seen": "2026-11-08"
  },
  "/ut/eagle-mountain/557-e-hearth-ln/pid_74116221/": {
@@ -147,12 +111,6 @@
   "address": "1245 W 1600 N",
   "city": "Mapleton",
   "price": 440000,
-  "first_seen": "2026-11-08"
- },
- "/ut/spanish-fork/491-e-600-n/pid_73847321/": {
-  "address": "491 E 600 N",
-  "city": "Spanish Fork",
-  "price": 439400,
   "first_seen": "2026-11-08"
  },
  "/ut/lehi/4209-w-1960-n/pid_74131710/": {
@@ -194,7 +152,7 @@
  "/ut/santaquin/1563-s-deerbrook-spec-sr-267/pid_73629002/": {
   "address": "1563 S Deerbrook Spec #SR 267",
   "city": "Santaquin",
-  "price": 420000,
+  "price": 419900,
   "first_seen": "2026-11-09"
  },
  "/ut/american-fork/93-s-100-w/pid_73783621/": {
@@ -233,16 +191,10 @@
   "price": 449999,
   "first_seen": "2026-11-10"
  },
- "/ut/american-fork/224-w-pacific/pid_72947773/": {
-  "address": "224 W Pacific",
-  "city": "American Fork",
-  "price": 420000,
-  "first_seen": "2026-11-10"
- },
  "/ut/eagle-mountain/4384-n-maple-dr/pid_72868843/": {
   "address": "4384 N Maple Dr",
   "city": "Eagle Mountain",
-  "price": 427400,
+  "price": 424900,
   "first_seen": "2026-11-10"
  },
  "/ut/lehi/336-n-1030-e-t-1/pid_72805675/": {
@@ -278,14 +230,8 @@
  "/ut/saratoga-springs/419-e-halls-creek-rd/pid_73200108/": {
   "address": "419 E Halls Creek Rd",
   "city": "Saratoga Springs",
-  "price": 449990,
+  "price": 489990,
   "first_seen": "2026-11-10"
- },
- "/ut/provo/821-w-1280-n/pid_74692360/": {
-  "address": "821 W 1280 N",
-  "city": "Provo",
-  "price": 410000,
-  "first_seen": "2026-11-11"
  },
  "/ut/american-fork/173-e-100-n/pid_72448391/": {
   "address": "173 E 100 N",
@@ -323,16 +269,10 @@
   "price": 424900,
   "first_seen": "2026-11-12"
  },
- "/ut/saratoga-springs/363-e-halls-creek-rd/pid_71010452/": {
-  "address": "363 E Halls Creek Rd",
-  "city": "Saratoga Springs",
-  "price": 419990,
-  "first_seen": "2026-11-12"
- },
  "/ut/eagle-mountain/4673-e-golden-meadow-crossing/pid_67477536/": {
   "address": "4673 E Golden Meadow Crossing",
   "city": "Eagle Mountain",
-  "price": 437900,
+  "price": 425000,
   "first_seen": "2026-11-12"
  },
  "/ut/springville/1474-s-archmore-loop/pid_74401755/": {
@@ -344,7 +284,7 @@
  "/ut/saratoga-springs/77-n-jordan-river-way/pid_74621703/": {
   "address": "77 N Jordan River Way",
   "city": "Saratoga Springs",
-  "price": 409990,
+  "price": 414990,
   "first_seen": "2026-11-13"
  },
  "/ut/saratoga-springs/75-n-jordan-river-rd/pid_74624949/": {
@@ -356,7 +296,7 @@
  "/ut/orem/1605-s-800-e/pid_74751645/": {
   "address": "1605 S 800 E",
   "city": "Orem",
-  "price": 399900,
+  "price": 385000,
   "first_seen": "2026-11-14"
  },
  "/ut/payson/443-e-100-n/pid_74763548/": {
@@ -401,28 +341,16 @@
   "price": 419900,
   "first_seen": "2026-11-16"
  },
- "/ut/eagle-mountain/3529-n-sparrow-ln-215/pid_72483550/": {
-  "address": "3529 N Sparrow Ln #215",
-  "city": "Eagle Mountain",
-  "price": 438900,
-  "first_seen": "2026-11-16"
- },
  "/ut/provo/2159-s-dakota-ave/pid_72543705/": {
   "address": "2159 S Dakota Ave",
   "city": "Provo",
   "price": 435000,
   "first_seen": "2026-11-16"
  },
- "/ut/orem/992-n-300-e/pid_72503180/": {
-  "address": "992 N 300 E",
-  "city": "Orem",
-  "price": 419900,
-  "first_seen": "2026-11-16"
- },
  "/ut/eagle-mountain/868-e-eden-st-1685/pid_72807149/": {
   "address": "868 E Eden St #1685",
   "city": "Eagle Mountain",
-  "price": 444990,
+  "price": 418990,
   "first_seen": "2026-11-16"
  },
  "/ut/eagle-mountain/4117-e-ofallons-way/pid_74788392/": {
@@ -455,12 +383,6 @@
   "price": 429900,
   "first_seen": "2026-11-17"
  },
- "/ut/spanish-fork/684-n-1120-e/pid_71644262/": {
-  "address": "684 N 1120 E",
-  "city": "Spanish Fork",
-  "price": 450000,
-  "first_seen": "2026-11-17"
- },
  "/ut/springville/127-w-300-n/pid_72217840/": {
   "address": "127 W 300 N",
   "city": "Springville",
@@ -476,7 +398,7 @@
  "/ut/saratoga-springs/37-n-jordan-river-way-366/pid_72201488/": {
   "address": "37 N Jordan River Way #366",
   "city": "Saratoga Springs",
-  "price": 404990,
+  "price": 399990,
   "first_seen": "2026-11-17"
  },
  "/ut/saratoga-springs/23-n-jordan-river-way/pid_71931576/": {
@@ -497,22 +419,10 @@
   "price": 439900,
   "first_seen": "2026-11-17"
  },
- "/ut/eagle-mountain/6764-n-star-lake-dr/pid_71071324/": {
-  "address": "6764 N Star Lake Dr",
-  "city": "Eagle Mountain",
-  "price": 449900,
-  "first_seen": "2026-11-17"
- },
  "/ut/saratoga-springs/352-bayside-dr/pid_71363083/": {
   "address": "352 Bayside Dr",
   "city": "Saratoga Springs",
   "price": 449000,
-  "first_seen": "2026-11-17"
- },
- "/ut/eagle-mountain/3327-e-windhover-rd/pid_72310759/": {
-  "address": "3327 E Windhover Rd",
-  "city": "Eagle Mountain",
-  "price": 444900,
   "first_seen": "2026-11-17"
  },
  "/ut/eagle-mountain/3629-n-annabell-street-lot-1404/pid_74803680/": {
@@ -530,7 +440,7 @@
  "/ut/eagle-mountain/3403-n-goldfinch-dr-5006/pid_74800418/": {
   "address": "3403 N GoldFinch Dr #5006",
   "city": "Eagle Mountain",
-  "price": 431900,
+  "price": 419900,
   "first_seen": "2026-11-18"
  },
  "/ut/eagle-mountain/2075-e-revere-way/pid_74816650/": {
@@ -543,18 +453,6 @@
   "address": "419 S 540 W",
   "city": "Spanish Fork",
   "price": 439900,
-  "first_seen": "2026-11-19"
- },
- "/ut/salem/467-e-590-n-50/pid_74366582/": {
-  "address": "467 E 590 N #50",
-  "city": "Salem",
-  "price": 399800,
-  "first_seen": "2026-11-19"
- },
- "/ut/santaquin/85-e-100-n/pid_74364285/": {
-  "address": "85 E 100 N",
-  "city": "Santaquin",
-  "price": 420000,
   "first_seen": "2026-11-19"
  },
  "/ut/santaquin/76-w-770-n/pid_74840847/": {
@@ -590,7 +488,7 @@
  "/ut/provo/82-s-1530-w/pid_74848548/": {
   "address": "82 S 1530 W",
   "city": "Provo",
-  "price": 415000,
+  "price": 400000,
   "first_seen": "2026-11-21"
  },
  "/ut/eagle-mountain/4326-e-angie-s-aly/pid_74848559/": {
@@ -599,28 +497,16 @@
   "price": 399999,
   "first_seen": "2026-11-21"
  },
- "/ut/eagle-mountain/7065-n-cherokee-st/pid_73095131/": {
-  "address": "7065 N Cherokee St",
-  "city": "Eagle Mountain",
-  "price": 399900,
-  "first_seen": "2026-11-21"
- },
  "/ut/saratoga-springs/37-n-jordan-river-way/pid_72201488/": {
   "address": "37 N Jordan River Way",
   "city": "Saratoga Springs",
-  "price": 404990,
+  "price": 399990,
   "first_seen": "2026-11-22"
  },
  "/ut/eagle-mountain/3529-n-sparrow-ln-215/pid_74865439/": {
   "address": "3529 N Sparrow Ln #215",
   "city": "Eagle Mountain",
   "price": 439800,
-  "first_seen": "2026-11-23"
- },
- "/ut/provo/378-w-1570-s/pid_71521173/": {
-  "address": "378 W 1570 S",
-  "city": "Provo",
-  "price": 427500,
   "first_seen": "2026-11-23"
  },
  "/ut/pleasant-grove/675-s-main-st/pid_71505949/": {
@@ -638,20 +524,8 @@
  "/ut/provo/241-n-1080-e/pid_74882950/": {
   "address": "241 N 1080 E",
   "city": "Provo",
-  "price": 439000,
+  "price": 425000,
   "first_seen": "2026-11-24"
- },
- "/ut/eagle-mountain/3922-n-christopher-street-lot-149/pid_74490957/": {
-  "address": "3922 N Christopher Street Lot #149",
-  "city": "Eagle Mountain",
-  "price": 442615,
-  "first_seen": "2026-11-25"
- },
- "/ut/american-fork/290-s-300-e/pid_74419471/": {
-  "address": "290 S 300 E",
-  "city": "American Fork",
-  "price": 435000,
-  "first_seen": "2026-11-25"
  },
  "/ut/saratoga-springs/344-e-halls-creek-rd/pid_74390618/": {
   "address": "344 E Halls Creek Rd",
@@ -662,7 +536,7 @@
  "/ut/saratoga-springs/348-e-halls-creek-rd-182/pid_74390614/": {
   "address": "348 E Halls Creek Rd #182",
   "city": "Saratoga Springs",
-  "price": 439990,
+  "price": 444990,
   "first_seen": "2026-11-25"
  },
  "/ut/saratoga-springs/352-e-halls-creek-rd/pid_74401739/": {
@@ -707,21 +581,9 @@
   "price": 449900,
   "first_seen": "2026-11-25"
  },
- "/ut/springville/1205-hillcrest-dr/pid_74527902/": {
-  "address": "1205 Hillcrest Dr",
-  "city": "Springville",
-  "price": 410000,
-  "first_seen": "2026-11-25"
- },
  "/ut/orem/852-w-530-n/pid_74025583/": {
   "address": "852 W 530 N",
   "city": "Orem",
-  "price": 444900,
-  "first_seen": "2026-11-26"
- },
- "/ut/provo/1695-s-450-w/pid_73731245/": {
-  "address": "1695 S 450 W",
-  "city": "Provo",
   "price": 444900,
   "first_seen": "2026-11-26"
  },
@@ -746,7 +608,7 @@
  "/ut/eagle-mountain/5044-n-folkstone-dr/pid_73777643/": {
   "address": "5044 N Folkstone Dr",
   "city": "Eagle Mountain",
-  "price": 448900,
+  "price": 439000,
   "first_seen": "2026-11-26"
  },
  "/ut/eagle-mountain/1357-e-reichert-st/pid_73795408/": {
@@ -764,25 +626,19 @@
  "/ut/santaquin/1558-s-sageberry-dr-w-sr-tbb/pid_73659368/": {
   "address": "1558 S Sageberry Dr W",
   "city": "Santaquin",
-  "price": 445000,
+  "price": 444900,
   "first_seen": "2026-11-26"
  },
  "/ut/santaquin/1550-s-sageberry-dr-w-sr-tbb/pid_73659370/": {
   "address": "1550 S Sageberry Dr W",
   "city": "Santaquin",
-  "price": 415000,
+  "price": 414900,
   "first_seen": "2026-11-26"
  },
  "/ut/santaquin/1552-s-sageberry-dr-w-sr-tbb/pid_73481686/": {
   "address": "1552 S Sageberry Dr W",
   "city": "Santaquin",
-  "price": 445000,
-  "first_seen": "2026-11-26"
- },
- "/ut/orem/235-e-300-n/pid_73925811/": {
-  "address": "235 E 300 N",
-  "city": "Orem",
-  "price": 450000,
+  "price": 444900,
   "first_seen": "2026-11-26"
  },
  "/ut/provo/1660-w-150-n/pid_73911887/": {
@@ -818,13 +674,7 @@
  "/ut/saratoga-springs/81-n-jordan-river-way/pid_74609853/": {
   "address": "81 N Jordan River Way",
   "city": "Saratoga Springs",
-  "price": 444990,
-  "first_seen": "2026-11-30"
- },
- "/ut/eagle-mountain/1349-e-reichert-st/pid_74546618/": {
-  "address": "1349 E Reichert St",
-  "city": "Eagle Mountain",
-  "price": 439000,
+  "price": 449990,
   "first_seen": "2026-11-30"
  },
  "/ut/orem/309-s-400-e/pid_74538970/": {
@@ -848,7 +698,7 @@
  "/ut/provo/210-n-300-w/pid_74937765/": {
   "address": "210 N 300 W",
   "city": "Provo",
-  "price": 449999,
+  "price": 439999,
   "first_seen": "2026-12-01"
  },
  "/ut/saratoga-springs/151-n-provo-river-rd-182/pid_74270460/": {
@@ -923,12 +773,6 @@
   "price": 419683,
   "first_seen": "2026-12-07"
  },
- "/ut/eagle-mountain/3843-n-calista-way-lot-170/pid_74991593/": {
-  "address": "3843 N Calista Way Lot #170",
-  "city": "Eagle Mountain",
-  "price": 429653,
-  "first_seen": "2026-12-07"
- },
  "/ut/saratoga-springs/423-e-halls-creek-rd-318/pid_73843071/": {
   "address": "423 E Halls Creek Rd #318",
   "city": "Saratoga Springs",
@@ -941,16 +785,10 @@
   "price": 415000,
   "first_seen": "2026-12-07"
  },
- "/ut/saratoga-springs/4013-s-lake-mountain-dr-e/pid_73745193/": {
-  "address": "4013 S Lake Mountain Dr E",
-  "city": "Saratoga Springs",
-  "price": 399500,
-  "first_seen": "2026-12-07"
- },
  "/ut/santaquin/1554-s-sageberry-dr-w-sr-tbb/pid_73427119/": {
   "address": "1554 S Sageberry Dr W",
   "city": "Santaquin",
-  "price": 445000,
+  "price": 444900,
   "first_seen": "2026-12-07"
  },
  "/ut/eagle-mountain/7162-n-ute-dr-e/pid_73402304/": {
@@ -1070,7 +908,7 @@
  "/ut/saratoga-springs/348-e-halls-creek-rd/pid_74390614/": {
   "address": "348 E Halls Creek Rd",
   "city": "Saratoga Springs",
-  "price": 439990,
+  "price": 444990,
   "first_seen": "2026-12-11"
  },
  "/ut/eagle-mountain/928-e-cody-st-6118/pid_74315811/": {
@@ -1096,5 +934,11 @@
   "city": "Eagle Mountain",
   "price": 415000,
   "first_seen": "2026-12-12"
+ },
+ "/ut/eagle-mountain/932-e-eden-st-1693/pid_72417227/": {
+  "address": "932 E Eden St #1693",
+  "city": "Eagle Mountain",
+  "price": 419490,
+  "first_seen": "2026-12-14"
  }
 }
