@@ -23,7 +23,7 @@
     "year_built": 1999
    },
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -55,7 +55,7 @@
     "year_built": 1909
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -128,7 +128,7 @@
     "year_built": 1961
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -201,7 +201,7 @@
     "year_built": 2026
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -326,7 +326,7 @@
     "year_built": 1938
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -434,7 +434,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -531,7 +531,7 @@
     "year_built": 1957
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -564,7 +564,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -597,7 +597,7 @@
     "year_built": 1914
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -706,7 +706,7 @@
     "url": "https://www.century21.com/homes/detail/ut/eagle-mountain/18534-wilson-ave/lid-P00800000HIxycfhqgTzkVVM2E5zctrN4k6QFNSU"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1003,7 +1003,7 @@
     "year_built": 1909
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1059,7 +1059,7 @@
     "url": "https://www.century21.com/homes/detail/ut/provo/2775-w-1390/lid-P00800000HF6fPENYgxoxs863S6xp3PZj9ZHl3o7"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1221,7 +1221,7 @@
     "year_built": 1986
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1258,7 +1258,7 @@
     "year_built": 1913
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1266,6 +1266,37 @@
     }
    ],
    "status": "pending"
+  },
+  "315-n-100-w-santaquin": {
+   "data": {
+    "address": "315 N 100 W",
+    "baths": 2,
+    "beds": 3,
+    "city": "Santaquin",
+    "days_on_market": 6,
+    "description": "Manufactured single-level 3-bedroom, 2-bath home on a 0.19-acre corner lot. Newer water heater, furnace and roof. Needs updates, priced for renovation. Seller financing available.",
+    "garage": false,
+    "lot_acres": 0.19,
+    "mls": "2204451",
+    "photo": "https://images-listings.century21.com/SL/22/04/45/1/_P/2204451_P00.jpg?format=webp&quality=70&width=800",
+    "photo_count": 12,
+    "price": 319900,
+    "property_type": "single_family",
+    "source": "Century21",
+    "sqft": 1080,
+    "status": "active",
+    "url": "https://www.century21.com/homes/detail/ut/santaquin/315-n-100-w/lid-P00800000HLhoXwcgq9XAMJ1O7IkwmDyWLcFLelR",
+    "year_built": 1996
+   },
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 319900
+    }
+   ],
+   "status": "active"
   },
   "341-e-200-s-provo": {
    "data": {
@@ -1283,7 +1314,7 @@
     "url": "https://www.century21.com/homes/detail/ut/provo/341-e-200-s/lid-P00800000HIF4yl7LlfqsqLjYEOeh079eGwPtBZ2"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1316,7 +1347,7 @@
     "year_built": 1998
    },
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1342,7 +1373,7 @@
     "url": "https://www.century21.com/homes/detail/ut/payson/368-s-1000-w/lid-P00800000H7NbbykKe3MFZOnS2zqXyYafLZQQB2V"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1410,7 +1441,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -1442,7 +1473,7 @@
     "year_built": 1923
    },
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -1475,7 +1506,7 @@
     "year_built": 1967
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1733,7 +1764,7 @@
     "year_built": 1894
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1768,7 +1799,7 @@
     "year_built": 1916
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1801,7 +1832,7 @@
     "year_built": 1944
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1943,7 +1974,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2037,7 +2068,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -2099,14 +2130,14 @@
     "year_built": 1882
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 329000
     }
    ],
-   "status": "pending"
+   "status": "gone"
   },
   "61-n-jordan-river-way-359-saratoga-springs": {
    "data": {
@@ -2158,19 +2189,19 @@
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1722,
-    "status": "active",
+    "status": "pending",
     "url": "https://www.coldwellbankerhomes.com/ut/provo/618-e-500-n/pid_74981976/",
     "year_built": 1919
    },
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-12-04",
      "price": 360000
     }
    ],
-   "status": "active"
+   "status": "pending"
   },
   "627-e-800-n-spanish-fork": {
    "data": {
@@ -2261,7 +2292,7 @@
     "year_built": 1954
    },
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-12-06",
@@ -2363,7 +2394,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2460,7 +2491,7 @@
     "year_built": 1949
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2525,7 +2556,7 @@
     "year_built": 1950
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2587,7 +2618,7 @@
     "year_built": 1940
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2657,7 +2688,7 @@
     "year_built": 1918
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2763,7 +2794,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -2795,7 +2826,7 @@
     "year_built": 1974
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2828,7 +2859,7 @@
     "year_built": 1958
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -2859,7 +2890,7 @@
     "year_built": 1950
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -2869,5 +2900,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

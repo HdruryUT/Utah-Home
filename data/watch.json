@@ -669,7 +669,7 @@
   "address": "932 E Eden St #1693",
   "city": "Eagle Mountain",
   "price": 419490,
-  "first_seen": "2026-11-28"
+  "first_seen": "2026-12-14"
  },
  "/ut/saratoga-springs/81-n-jordan-river-way/pid_74609853/": {
   "address": "81 N Jordan River Way",
@@ -935,10 +935,16 @@
   "price": 415000,
   "first_seen": "2026-12-12"
  },
- "/ut/eagle-mountain/932-e-eden-st-1693/pid_72417227/": {
-  "address": "932 E Eden St #1693",
+ "/ut/provo/1508-w-100-s/pid_75106451/": {
+  "address": "1508 W 100 S",
+  "city": "Provo",
+  "price": 435000,
+  "first_seen": "2026-12-15"
+ },
+ "/ut/eagle-mountain/5181-n-oak-creek-dr-e/pid_75106448/": {
+  "address": "5181 N Oak Creek Dr E",
   "city": "Eagle Mountain",
-  "price": 419490,
-  "first_seen": "2026-12-14"
+  "price": 431997,
+  "first_seen": "2026-12-15"
  }
 }

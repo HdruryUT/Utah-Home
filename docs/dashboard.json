@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0723,
@@ -135,7 +135,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -379,7 +379,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -544,7 +544,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -640,83 +640,6 @@
    "price_drop": 10000
   },
   {
-   "id": "609-e-100-n-spanish-fork",
-   "address": "609 E 100 N",
-   "city": "Spanish Fork",
-   "region": "South",
-   "price": 329000,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1418,
-   "price_per_sqft": 232,
-   "lot_acres": 0.14,
-   "year_built": 1882,
-   "garage": null,
-   "hoa_monthly": 0,
-   "days_on_market": null,
-   "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/609-e-100-n/pid_73814997/",
-   "photo": "https://images-listings.century21.com/SL/21/86/24/4/_P/2186244_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 15,
-   "description": "Historic 1882 two-story across from Park Elementary, corner lot. Restore and personalize. Under contract.",
-   "mls": "2186244",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 65,
-   "score_breakdown": {
-    "profit": 10.8,
-    "affordability": 14.8,
-    "resale_layout": 15.0,
-    "value_vs_market": 7.9,
-    "condition": 10.0,
-    "price": 2.3,
-    "lot_garage": 1.5,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "Offer $325k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Trim the fix-up by ~$5k to reach 15% down and lower PMI",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "Built 1882: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,270/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 351664,
-   "arv": 393864,
-   "rehab_cost": 35450,
-   "selling_costs": 23632,
-   "buy_hold_costs": 9870,
-   "flip_profit": -4088,
-   "flip_roi_pct": -1.1,
-   "live_in_years": 3,
-   "live_in_value": 436684,
-   "live_in_gain": 36163,
-   "live_in_roi_pct": 40,
-   "max_offer": 325000,
-   "buy_closing": 9870,
-   "sale_costs": 26201,
-   "target_profit": 40000,
-   "monthly_payment": 2270,
-   "payment_level": "tight",
-   "down_pct": 0.135,
-   "pmi_monthly": 90,
-   "cash_needed": 89735,
-   "cash_ok": true,
-   "status": "pending",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 329000
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "368-s-1000-w-payson",
    "address": "368 S 1000 W",
    "city": "Payson",
@@ -784,7 +707,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1108,7 +1031,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1192,7 +1115,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1271,7 +1194,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1351,7 +1274,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1431,7 +1354,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1591,7 +1514,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1670,11 +1593,89 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-12-05",
      "price": 385000
+    }
+   ],
+   "price_drop": 0
+  },
+  {
+   "id": "315-n-100-w-santaquin",
+   "address": "315 N 100 W",
+   "city": "Santaquin",
+   "region": "South",
+   "price": 319900,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1080,
+   "price_per_sqft": 296,
+   "lot_acres": 0.19,
+   "year_built": 1996,
+   "garage": false,
+   "hoa_monthly": 0,
+   "days_on_market": 6,
+   "url": "https://www.century21.com/homes/detail/ut/santaquin/315-n-100-w/lid-P00800000HLhoXwcgq9XAMJ1O7IkwmDyWLcFLelR",
+   "photo": "https://images-listings.century21.com/SL/22/04/45/1/_P/2204451_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 12,
+   "description": "Manufactured single-level 3-bedroom, 2-bath home on a 0.19-acre corner lot. Newer water heater, furnace and roof. Needs updates, priced for renovation. Seller financing available.",
+   "mls": "2204451",
+   "source": "Century21",
+   "stretch": false,
+   "fit_score": 56,
+   "score_breakdown": {
+    "profit": 6.6,
+    "affordability": 15.0,
+    "resale_layout": 15.0,
+    "value_vs_market": 2.1,
+    "condition": 10.0,
+    "price": 2.6,
+    "lot_garage": 1.5,
+    "hoa": 3.0,
+    "days_on_market": 0
+   },
+   "pros": [
+    "Seller may offer financing",
+    "Offer $302k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates",
+    "Payment ~$2,107/mo: comfortable for your budget",
+    "3+ bed / 2 bath: the layout most buyers want when you sell"
+   ],
+   "cons": [
+    "$296/sqft is above the ~$262 Santaquin median",
+    "No garage"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 282960,
+   "arv": 363100,
+   "rehab_cost": 27000,
+   "selling_costs": 21786,
+   "buy_hold_costs": 9597,
+   "flip_profit": -15183,
+   "flip_roi_pct": -4.3,
+   "live_in_years": 3,
+   "live_in_value": 402575,
+   "live_in_gain": 21924,
+   "live_in_roi_pct": 25,
+   "max_offer": 302000,
+   "buy_closing": 9597,
+   "sale_costs": 24154,
+   "target_profit": 40000,
+   "monthly_payment": 2107,
+   "payment_level": "comfortable",
+   "down_pct": 0.165,
+   "pmi_monthly": 49,
+   "cash_needed": 89380,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 319900
     }
    ],
    "price_drop": 0
@@ -1914,7 +1915,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1995,7 +1996,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2071,7 +2072,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2228,9 +2229,9 @@
    "pmi_monthly": 189,
    "cash_needed": 116310,
    "cash_ok": false,
-   "status": "active",
+   "status": "pending",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -2468,7 +2469,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2626,7 +2627,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2705,7 +2706,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2788,7 +2789,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2868,7 +2869,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2950,7 +2951,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3033,7 +3034,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3122,7 +3123,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3201,7 +3202,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -3282,7 +3283,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -3364,7 +3365,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3449,7 +3450,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -3849,7 +3850,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -3930,7 +3931,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4011,7 +4012,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -4255,7 +4256,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4335,7 +4336,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -4417,7 +4418,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -4574,7 +4575,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-12-06",
@@ -4977,7 +4978,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -5220,7 +5221,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_history": [
     {
      "date": "2026-11-07",
