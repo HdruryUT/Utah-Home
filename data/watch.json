@@ -38,7 +38,7 @@
  "/ut/santaquin/798-s-brubaker-way/pid_74480983/": {
   "address": "798 S Brubaker Way",
   "city": "Santaquin",
-  "price": 410000,
+  "price": 399900,
   "first_seen": "2026-11-07"
  },
  "/ut/american-fork/665-n-250-w/pid_74444290/": {
@@ -946,5 +946,17 @@
   "city": "Eagle Mountain",
   "price": 431997,
   "first_seen": "2026-12-15"
+ },
+ "/ut/spanish-fork/241-w-300-s/pid_74421896/": {
+  "address": "241 W 300 S",
+  "city": "Spanish Fork",
+  "price": 400000,
+  "first_seen": "2026-12-16"
+ },
+ "/ut/springville/1233-e-center-st/pid_74439764/": {
+  "address": "1233 E Center St",
+  "city": "Springville",
+  "price": 400000,
+  "first_seen": "2026-12-16"
  }
 }

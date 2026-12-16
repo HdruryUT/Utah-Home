@@ -55,7 +55,7 @@
     "year_built": 1909
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -128,7 +128,7 @@
     "year_built": 1961
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -233,7 +233,7 @@
     "year_built": 1941
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -256,7 +256,7 @@
     "mls": "2192463",
     "photo": "https://images-listings.century21.com/SL/21/92/46/3/_P/2192463_P00.jpg?format=webp&quality=70&width=800",
     "photo_count": 7,
-    "price": 394000,
+    "price": 379000,
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1980,
@@ -265,7 +265,7 @@
     "year_built": 1992
    },
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -274,6 +274,10 @@
     {
      "date": "2026-12-03",
      "price": 394000
+    },
+    {
+     "date": "2026-12-16",
+     "price": 379000
     }
    ],
    "status": "active"
@@ -310,14 +314,14 @@
     "beds": 3,
     "cb_url": "https://www.coldwellbankerhomes.com/ut/springville/146-n-100-w/pid_74599225/",
     "city": "Springville",
-    "days_on_market": 36,
+    "days_on_market": 41,
     "description": "Single-family home in an established Springville neighborhood near downtown. 3 bedrooms, 1 bathroom, updated carpet, paint and bathroom, attached garage, carport, newer roof. Square footage is a courtesy estimate from Utah County.",
     "garage": true,
     "lot_acres": 0.14,
     "mls": "2194539",
     "photo": "https://images-listings.century21.com/SL/21/94/53/9/_P/2194539_P00.jpg?format=webp&quality=70&width=800",
     "photo_count": 26,
-    "price": 387500,
+    "price": 379900,
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1346,
@@ -326,11 +330,15 @@
     "year_built": 1938
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 387500
+    },
+    {
+     "date": "2026-12-16",
+     "price": 379900
     }
    ],
    "status": "active"
@@ -434,7 +442,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -630,7 +638,7 @@
     "year_built": 2007
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -739,7 +747,7 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -809,7 +817,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -841,7 +849,7 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -934,19 +942,19 @@
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1680,
-    "status": "pending",
+    "status": "active",
     "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/244-e-center-st/pid_73348577/",
     "year_built": 1939
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-09",
      "price": 380000
     }
    ],
-   "status": "pending"
+   "status": "active"
   },
   "257-s-200-w-payson": {
    "data": {
@@ -1389,7 +1397,7 @@
     "beds": 3,
     "cb_url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/380-e-200-s/pid_74579620/",
     "city": "Spanish Fork",
-    "days_on_market": 15,
+    "days_on_market": 42,
     "description": "Rambler near historic downtown Spanish Fork with separate basement entrance suited to a mother-in-law apartment, oversized two-car garage with workshop, cold storage room, seller financing listed as available.",
     "garage": true,
     "hoa_monthly": 0,
@@ -1397,7 +1405,7 @@
     "mls": "2194322",
     "photo": "https://images-listings.century21.com/SL/21/94/32/2/_P/2194322_P00.jpg?format=webp&quality=70&width=800",
     "photo_count": 28,
-    "price": 375000,
+    "price": 360000,
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1844,
@@ -1406,7 +1414,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1415,6 +1423,10 @@
     {
      "date": "2026-11-19",
      "price": 375000
+    },
+    {
+     "date": "2026-12-16",
+     "price": 360000
     }
    ],
    "status": "active"
@@ -1441,7 +1453,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -1506,7 +1518,7 @@
     "year_built": 1967
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1799,7 +1811,7 @@
     "year_built": 1916
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2007,7 +2019,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -2100,7 +2112,7 @@
     "year_built": 1931
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2163,7 +2175,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -2259,7 +2271,7 @@
     "year_built": 1903
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2394,7 +2406,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2491,7 +2503,7 @@
     "year_built": 1949
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2524,7 +2536,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2556,7 +2568,7 @@
     "year_built": 1950
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2794,7 +2806,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -2890,7 +2902,7 @@
     "year_built": 1950
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -2900,5 +2912,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0723,
@@ -217,7 +217,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -464,7 +464,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -472,6 +472,186 @@
     }
    ],
    "price_drop": 0
+  },
+  {
+   "id": "380-e-200-s-spanish-fork",
+   "address": "380 E 200 S",
+   "city": "Spanish Fork",
+   "region": "South",
+   "price": 360000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1844,
+   "price_per_sqft": 195,
+   "lot_acres": 0.13,
+   "year_built": 1951,
+   "garage": true,
+   "hoa_monthly": 0,
+   "days_on_market": 42,
+   "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/380-e-200-s/pid_74579620/",
+   "photo": "https://images-listings.century21.com/SL/21/94/32/2/_P/2194322_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 28,
+   "description": "Rambler near historic downtown Spanish Fork with separate basement entrance suited to a mother-in-law apartment, oversized two-car garage with workshop, cold storage room, seller financing listed as available.",
+   "mls": "2194322",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 73,
+   "score_breakdown": {
+    "profit": 18.9,
+    "affordability": 10.5,
+    "resale_layout": 15.0,
+    "value_vs_market": 9.7,
+    "condition": 10.0,
+    "price": 1.2,
+    "lot_garage": 4.0,
+    "hoa": 3.0,
+    "days_on_market": 1.0
+   },
+   "pros": [
+    "$195/sqft vs ~$223 Spanish Fork median (12% below)",
+    "Roomy: 1,844 sqft",
+    "Has a garage",
+    "Price dropped $25k",
+    "Seller may offer financing",
+    "Basement could become a rental or mother-in-law unit",
+    "Strong profit potential: ~$63k after fixing up and selling in 3 yrs",
+    "Clears ~$40k profit even at asking price",
+    "Dated but livable: room to add value with cosmetic updates",
+    "Trim the fix-up by ~$4k to reach 10% down and lower PMI",
+    "3+ bed / 2 bath: the layout most buyers want when you sell"
+   ],
+   "cons": [
+    "Built 1951: check for lead paint, the electrical, and the sewer line",
+    "Payment ~$2,622/mo: doable but tight"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 411212,
+   "arv": 460557,
+   "rehab_cost": 46100,
+   "selling_costs": 27633,
+   "buy_hold_costs": 10800,
+   "flip_profit": 16024,
+   "flip_roi_pct": 3.8,
+   "live_in_years": 3,
+   "live_in_value": 510628,
+   "live_in_gain": 63090,
+   "live_in_roi_pct": 71,
+   "max_offer": 382000,
+   "buy_closing": 10800,
+   "sale_costs": 30638,
+   "target_profit": 40000,
+   "monthly_payment": 2622,
+   "payment_level": "tight",
+   "down_pct": 0.09,
+   "pmi_monthly": 136,
+   "cash_needed": 89300,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-11-07",
+   "last_seen": "2026-12-16",
+   "price_history": [
+    {
+     "date": "2026-11-07",
+     "price": 385000
+    },
+    {
+     "date": "2026-11-19",
+     "price": 375000
+    },
+    {
+     "date": "2026-12-16",
+     "price": 360000
+    }
+   ],
+   "price_drop": 25000
+  },
+  {
+   "id": "136-e-900-n-spanish-fork",
+   "address": "136 E 900 N",
+   "city": "Spanish Fork",
+   "region": "South",
+   "price": 379000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1980,
+   "price_per_sqft": 191,
+   "lot_acres": 0.1,
+   "year_built": 1992,
+   "garage": true,
+   "hoa_monthly": 0,
+   "days_on_market": 39,
+   "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/136-e-900-n/pid_74390622/",
+   "photo": "https://images-listings.century21.com/SL/21/92/46/3/_P/2192463_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 7,
+   "description": "Rambler/ranch listed as a starter home in a desirable location; carport.",
+   "mls": "2192463",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 69,
+   "score_breakdown": {
+    "profit": 18.5,
+    "affordability": 8.4,
+    "resale_layout": 15.0,
+    "value_vs_market": 9.5,
+    "condition": 10.0,
+    "price": 0.6,
+    "lot_garage": 2.5,
+    "hoa": 3.0,
+    "days_on_market": 1.0
+   },
+   "pros": [
+    "$191/sqft vs ~$217 Spanish Fork median (12% below)",
+    "Roomy: 1,980 sqft",
+    "Has a garage",
+    "Price dropped $16k",
+    "Strong profit potential: ~$62k after fixing up and selling in 3 yrs",
+    "Clears ~$40k profit even at asking price",
+    "Dated but livable: room to add value with cosmetic updates",
+    "3+ bed / 2 bath: the layout most buyers want when you sell"
+   ],
+   "cons": [
+    "Payment ~$2,795/mo: likely more than you'd want to carry"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 429660,
+   "arv": 481219,
+   "rehab_cost": 49500,
+   "selling_costs": 28873,
+   "buy_hold_costs": 11370,
+   "flip_profit": 12476,
+   "flip_roi_pct": 2.8,
+   "live_in_years": 3,
+   "live_in_value": 533536,
+   "live_in_gain": 61654,
+   "live_in_roi_pct": 69,
+   "max_offer": 400000,
+   "buy_closing": 11370,
+   "sale_costs": 32012,
+   "target_profit": 40000,
+   "monthly_payment": 2795,
+   "payment_level": "high",
+   "down_pct": 0.075,
+   "pmi_monthly": 146,
+   "cash_needed": 89295,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-16",
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "price": 395000
+    },
+    {
+     "date": "2026-12-03",
+     "price": 394000
+    },
+    {
+     "date": "2026-12-16",
+     "price": 379000
+    }
+   ],
+   "price_drop": 16000
   },
   {
    "id": "47-e-100-s-goshen",
@@ -544,7 +724,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -552,92 +732,6 @@
     }
    ],
    "price_drop": 0
-  },
-  {
-   "id": "380-e-200-s-spanish-fork",
-   "address": "380 E 200 S",
-   "city": "Spanish Fork",
-   "region": "South",
-   "price": 375000,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1844,
-   "price_per_sqft": 203,
-   "lot_acres": 0.13,
-   "year_built": 1951,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": 15,
-   "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/380-e-200-s/pid_74579620/",
-   "photo": "https://images-listings.century21.com/SL/21/94/32/2/_P/2194322_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 28,
-   "description": "Rambler near historic downtown Spanish Fork with separate basement entrance suited to a mother-in-law apartment, oversized two-car garage with workshop, cold storage room, seller financing listed as available.",
-   "mls": "2194322",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 65,
-   "score_breakdown": {
-    "profit": 14.3,
-    "affordability": 9.1,
-    "resale_layout": 15.0,
-    "value_vs_market": 8.6,
-    "condition": 10.0,
-    "price": 0.7,
-    "lot_garage": 4.0,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "Roomy: 1,844 sqft",
-    "Has a garage",
-    "Price dropped $10k",
-    "Seller may offer financing",
-    "Basement could become a rental or mother-in-law unit",
-    "Clears ~$40k profit even at asking price",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Trim the fix-up by ~$6k to reach 10% down and lower PMI",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "Built 1951: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,739/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 411212,
-   "arv": 460557,
-   "rehab_cost": 46100,
-   "selling_costs": 27633,
-   "buy_hold_costs": 11250,
-   "flip_profit": 574,
-   "flip_roi_pct": 0.1,
-   "live_in_years": 3,
-   "live_in_value": 510628,
-   "live_in_gain": 47640,
-   "live_in_roi_pct": 53,
-   "max_offer": 382000,
-   "buy_closing": 11250,
-   "sale_costs": 30638,
-   "target_profit": 40000,
-   "monthly_payment": 2739,
-   "payment_level": "tight",
-   "down_pct": 0.085,
-   "pmi_monthly": 143,
-   "cash_needed": 89225,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 385000
-    },
-    {
-     "date": "2026-11-19",
-     "price": 375000
-    }
-   ],
-   "price_drop": 10000
   },
   {
    "id": "368-s-1000-w-payson",
@@ -785,7 +879,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -866,7 +960,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -874,89 +968,6 @@
     }
    ],
    "price_drop": 0
-  },
-  {
-   "id": "136-e-900-n-spanish-fork",
-   "address": "136 E 900 N",
-   "city": "Spanish Fork",
-   "region": "South",
-   "price": 394000,
-   "beds": 4,
-   "baths": 2,
-   "sqft": 1980,
-   "price_per_sqft": 199,
-   "lot_acres": 0.1,
-   "year_built": 1992,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": 39,
-   "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/136-e-900-n/pid_74390622/",
-   "photo": "https://images-listings.century21.com/SL/21/92/46/3/_P/2192463_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 7,
-   "description": "Rambler/ranch listed as a starter home in a desirable location; carport.",
-   "mls": "2192463",
-   "source": "Coldwell Banker",
-   "stretch": true,
-   "fit_score": 61,
-   "score_breakdown": {
-    "profit": 13.9,
-    "affordability": 7.0,
-    "resale_layout": 15.0,
-    "value_vs_market": 8.5,
-    "condition": 10.0,
-    "price": 0.0,
-    "lot_garage": 2.5,
-    "hoa": 3.0,
-    "days_on_market": 1.0
-   },
-   "pros": [
-    "Roomy: 1,980 sqft",
-    "Has a garage",
-    "Price dropped $1k",
-    "Clears ~$40k profit even at asking price",
-    "Dated but livable: room to add value with cosmetic updates",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "Stretch: $14k over your $380k target",
-    "Payment ~$2,915/mo: likely more than you'd want to carry"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 429660,
-   "arv": 481219,
-   "rehab_cost": 49500,
-   "selling_costs": 28873,
-   "buy_hold_costs": 11820,
-   "flip_profit": -2974,
-   "flip_roi_pct": -0.7,
-   "live_in_years": 3,
-   "live_in_value": 533536,
-   "live_in_gain": 46204,
-   "live_in_roi_pct": 52,
-   "max_offer": 400000,
-   "buy_closing": 11820,
-   "sale_costs": 32012,
-   "target_profit": 40000,
-   "monthly_payment": 2915,
-   "payment_level": "high",
-   "down_pct": 0.07,
-   "pmi_monthly": 153,
-   "cash_needed": 88900,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-14",
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "price": 395000
-    },
-    {
-     "date": "2026-12-03",
-     "price": 394000
-    }
-   ],
-   "price_drop": 1000
   },
   {
    "id": "1205-hillcrest-dr-springville",
@@ -1031,7 +1042,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1274,7 +1285,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1524,6 +1535,84 @@
    "price_drop": 0
   },
   {
+   "id": "315-n-100-w-santaquin",
+   "address": "315 N 100 W",
+   "city": "Santaquin",
+   "region": "South",
+   "price": 319900,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1080,
+   "price_per_sqft": 296,
+   "lot_acres": 0.19,
+   "year_built": 1996,
+   "garage": false,
+   "hoa_monthly": 0,
+   "days_on_market": 6,
+   "url": "https://www.century21.com/homes/detail/ut/santaquin/315-n-100-w/lid-P00800000HLhoXwcgq9XAMJ1O7IkwmDyWLcFLelR",
+   "photo": "https://images-listings.century21.com/SL/22/04/45/1/_P/2204451_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 12,
+   "description": "Manufactured single-level 3-bedroom, 2-bath home on a 0.19-acre corner lot. Newer water heater, furnace and roof. Needs updates, priced for renovation. Seller financing available.",
+   "mls": "2204451",
+   "source": "Century21",
+   "stretch": false,
+   "fit_score": 56,
+   "score_breakdown": {
+    "profit": 6.6,
+    "affordability": 15.0,
+    "resale_layout": 15.0,
+    "value_vs_market": 2.1,
+    "condition": 10.0,
+    "price": 2.6,
+    "lot_garage": 1.5,
+    "hoa": 3.0,
+    "days_on_market": 0
+   },
+   "pros": [
+    "Seller may offer financing",
+    "Offer $302k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates",
+    "Payment ~$2,107/mo: comfortable for your budget",
+    "3+ bed / 2 bath: the layout most buyers want when you sell"
+   ],
+   "cons": [
+    "$296/sqft is above the ~$262 Santaquin median",
+    "No garage"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 282960,
+   "arv": 363100,
+   "rehab_cost": 27000,
+   "selling_costs": 21786,
+   "buy_hold_costs": 9597,
+   "flip_profit": -15183,
+   "flip_roi_pct": -4.3,
+   "live_in_years": 3,
+   "live_in_value": 402575,
+   "live_in_gain": 21924,
+   "live_in_roi_pct": 25,
+   "max_offer": 302000,
+   "buy_closing": 9597,
+   "sale_costs": 24154,
+   "target_profit": 40000,
+   "monthly_payment": 2107,
+   "payment_level": "comfortable",
+   "down_pct": 0.165,
+   "pmi_monthly": 49,
+   "cash_needed": 89380,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 319900
+    }
+   ],
+   "price_drop": 0
+  },
+  {
    "id": "565-n-100-w-spanish-fork",
    "address": "565 N 100 W",
    "city": "Spanish Fork",
@@ -1603,84 +1692,6 @@
    "price_drop": 0
   },
   {
-   "id": "315-n-100-w-santaquin",
-   "address": "315 N 100 W",
-   "city": "Santaquin",
-   "region": "South",
-   "price": 319900,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1080,
-   "price_per_sqft": 296,
-   "lot_acres": 0.19,
-   "year_built": 1996,
-   "garage": false,
-   "hoa_monthly": 0,
-   "days_on_market": 6,
-   "url": "https://www.century21.com/homes/detail/ut/santaquin/315-n-100-w/lid-P00800000HLhoXwcgq9XAMJ1O7IkwmDyWLcFLelR",
-   "photo": "https://images-listings.century21.com/SL/22/04/45/1/_P/2204451_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 12,
-   "description": "Manufactured single-level 3-bedroom, 2-bath home on a 0.19-acre corner lot. Newer water heater, furnace and roof. Needs updates, priced for renovation. Seller financing available.",
-   "mls": "2204451",
-   "source": "Century21",
-   "stretch": false,
-   "fit_score": 56,
-   "score_breakdown": {
-    "profit": 6.6,
-    "affordability": 15.0,
-    "resale_layout": 15.0,
-    "value_vs_market": 2.1,
-    "condition": 10.0,
-    "price": 2.6,
-    "lot_garage": 1.5,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "Seller may offer financing",
-    "Offer $302k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Payment ~$2,107/mo: comfortable for your budget",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "$296/sqft is above the ~$262 Santaquin median",
-    "No garage"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 282960,
-   "arv": 363100,
-   "rehab_cost": 27000,
-   "selling_costs": 21786,
-   "buy_hold_costs": 9597,
-   "flip_profit": -15183,
-   "flip_roi_pct": -4.3,
-   "live_in_years": 3,
-   "live_in_value": 402575,
-   "live_in_gain": 21924,
-   "live_in_roi_pct": 25,
-   "max_offer": 302000,
-   "buy_closing": 9597,
-   "sale_costs": 24154,
-   "target_profit": 40000,
-   "monthly_payment": 2107,
-   "payment_level": "comfortable",
-   "down_pct": 0.165,
-   "pmi_monthly": 49,
-   "cash_needed": 89380,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 319900
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "190-w-600-n-lehi",
    "address": "190 W 600 N",
    "city": "Lehi",
@@ -1751,7 +1762,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2320,6 +2331,89 @@
    "price_drop": 0
   },
   {
+   "id": "146-n-100-w-springville",
+   "address": "146 N 100 W",
+   "city": "Springville",
+   "region": "South",
+   "price": 379900,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1346,
+   "price_per_sqft": 282,
+   "lot_acres": 0.14,
+   "year_built": 1938,
+   "garage": true,
+   "hoa_monthly": 0,
+   "days_on_market": 41,
+   "url": "https://www.coldwellbankerhomes.com/ut/springville/146-n-100-w/pid_74599225/",
+   "photo": "https://images-listings.century21.com/SL/21/94/53/9/_P/2194539_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 26,
+   "description": "Single-family home in an established Springville neighborhood near downtown. 3 bedrooms, 1 bathroom, updated carpet, paint and bathroom, attached garage, carport, newer roof. Square footage is a courtesy estimate from Utah County.",
+   "mls": "2194539",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 50,
+   "score_breakdown": {
+    "profit": 8.1,
+    "affordability": 10.1,
+    "resale_layout": 11.2,
+    "value_vs_market": 1.6,
+    "condition": 10.0,
+    "price": 0.5,
+    "lot_garage": 4.0,
+    "hoa": 3.0,
+    "days_on_market": 1.0
+   },
+   "pros": [
+    "Has a garage",
+    "Price dropped $8k",
+    "Offer $367k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates"
+   ],
+   "cons": [
+    "$282/sqft is above the ~$246 Springville median",
+    "Only 1 bathroom: adding a second is a common value-add",
+    "Built 1938: check for lead paint, the electrical, and the sewer line",
+    "Payment ~$2,658/mo: doable but tight"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 331116,
+   "arv": 433740,
+   "rehab_cost": 33650,
+   "selling_costs": 26024,
+   "buy_hold_costs": 11397,
+   "flip_profit": -17231,
+   "flip_roi_pct": -4.1,
+   "live_in_years": 3,
+   "live_in_value": 480895,
+   "live_in_gain": 27095,
+   "live_in_roi_pct": 31,
+   "max_offer": 367000,
+   "buy_closing": 11397,
+   "sale_costs": 28854,
+   "target_profit": 40000,
+   "monthly_payment": 2658,
+   "payment_level": "tight",
+   "down_pct": 0.115,
+   "pmi_monthly": 106,
+   "cash_needed": 88736,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-11-07",
+   "last_seen": "2026-12-16",
+   "price_history": [
+    {
+     "date": "2026-11-07",
+     "price": 387500
+    },
+    {
+     "date": "2026-12-16",
+     "price": 379900
+    }
+   ],
+   "price_drop": 7600
+  },
+  {
    "id": "244-e-center-st-spanish-fork",
    "address": "244 E Center St",
    "city": "Spanish Fork",
@@ -2388,9 +2482,9 @@
    "pmi_monthly": 143,
    "cash_needed": 89500,
    "cash_ok": true,
-   "status": "pending",
+   "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2469,7 +2563,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2720,85 +2814,6 @@
    "price_drop": 4999
   },
   {
-   "id": "146-n-100-w-springville",
-   "address": "146 N 100 W",
-   "city": "Springville",
-   "region": "South",
-   "price": 387500,
-   "beds": 3,
-   "baths": 1,
-   "sqft": 1346,
-   "price_per_sqft": 288,
-   "lot_acres": 0.14,
-   "year_built": 1938,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": 36,
-   "url": "https://www.coldwellbankerhomes.com/ut/springville/146-n-100-w/pid_74599225/",
-   "photo": "https://images-listings.century21.com/SL/21/94/53/9/_P/2194539_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 26,
-   "description": "Single-family home in an established Springville neighborhood near downtown. 3 bedrooms, 1 bathroom, updated carpet, paint and bathroom, attached garage, carport, newer roof. Square footage is a courtesy estimate from Utah County.",
-   "mls": "2194539",
-   "source": "Coldwell Banker",
-   "stretch": true,
-   "fit_score": 48,
-   "score_breakdown": {
-    "profit": 8.2,
-    "affordability": 9.5,
-    "resale_layout": 11.2,
-    "value_vs_market": 0.9,
-    "condition": 10.0,
-    "price": 0.3,
-    "lot_garage": 4.0,
-    "hoa": 3.0,
-    "days_on_market": 1.0
-   },
-   "pros": [
-    "Has a garage",
-    "Offer $375k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates"
-   ],
-   "cons": [
-    "Stretch: $8k over your $380k target",
-    "$288/sqft is above the ~$246 Springville median",
-    "Only 1 bathroom: adding a second is a common value-add",
-    "Built 1938: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,709/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 331116,
-   "arv": 441340,
-   "rehab_cost": 33650,
-   "selling_costs": 26480,
-   "buy_hold_costs": 11625,
-   "flip_profit": -17915,
-   "flip_roi_pct": -4.1,
-   "live_in_years": 3,
-   "live_in_value": 489322,
-   "live_in_gain": 27187,
-   "live_in_roi_pct": 30,
-   "max_offer": 375000,
-   "buy_closing": 11625,
-   "sale_costs": 29359,
-   "target_profit": 40000,
-   "monthly_payment": 2709,
-   "payment_level": "tight",
-   "down_pct": 0.115,
-   "pmi_monthly": 109,
-   "cash_needed": 89838,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 387500
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "1064-e-400-s-springville",
    "address": "1064 E 400 S",
    "city": "Springville",
@@ -2869,7 +2884,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3202,7 +3217,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -3611,7 +3626,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -3850,7 +3865,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -4012,7 +4027,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -4180,7 +4195,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4336,7 +4351,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -4418,7 +4433,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -4893,7 +4908,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -5059,7 +5074,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -5140,7 +5155,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -5221,7 +5236,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_history": [
     {
      "date": "2026-11-07",
