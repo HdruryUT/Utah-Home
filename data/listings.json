@@ -168,7 +168,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -233,7 +233,7 @@
     "year_built": 1941
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -265,7 +265,7 @@
     "year_built": 1992
    },
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -383,14 +383,14 @@
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/15-n-jordan-river-way-373/pid_71929982/"
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-11",
      "price": 369990
     }
    ],
-   "status": "pending"
+   "status": "gone"
   },
   "1563-s-600-e-springville": {
    "data": {
@@ -458,14 +458,15 @@
     "beds": 2,
     "cb_url": "https://www.coldwellbankerhomes.com/ut/lehi/1660-n-500-w/pid_72686440/",
     "city": "Lehi",
-    "days_on_market": 109,
-    "description": "Historic Lehi brick bungalow. Nearly everything new: heating and AC, fixtures, stainless appliances, cabinets, quartz counters, bathrooms, LVP flooring; newer roof, electrical, sprinklers and sod. No HOA rules. Seller financing with $100K down.",
+    "days_on_market": 146,
+    "description": "Single Family 1947 brick bungalow, no HOA. New HVAC, appliances, cabinets, quartz counters, LVP flooring, newer roof. Seller financing offered with $75K down.",
+    "garage": false,
     "hoa_monthly": 0,
     "lot_acres": 0.07,
     "mls": "2174071",
     "photo": "https://images-listings.century21.com/SL/21/74/07/1/_P/2174071_P00.jpg?format=webp&quality=70&width=800",
-    "photo_count": 14,
-    "price": 299900,
+    "photo_count": 15,
+    "price": 319900,
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 702,
@@ -474,11 +475,15 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-10",
      "price": 299900
+    },
+    {
+     "date": "2026-12-17",
+     "price": 319900
     }
    ],
    "status": "active"
@@ -572,7 +577,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -882,7 +887,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -1081,29 +1086,34 @@
     "address": "287 N 200 W",
     "baths": 1,
     "beds": 3,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/287-n-200-w/pid_74340653/",
     "city": "Spanish Fork",
-    "days_on_market": 18,
-    "description": "1906 home on a 0.34-acre corner lot. Sold as-is, ready for a full renovation. Room for gardening or possible future development.",
+    "days_on_market": 58,
+    "description": "Single Family rambler/ranch, 1906 brick home on 0.34-acre corner lot. Investor or renovator opportunity; needs full renovation and is sold as-is.",
     "garage": false,
     "hoa_monthly": 0,
     "lot_acres": 0.34,
     "mls": "2191821",
     "photo": "https://images-listings.century21.com/SL/21/91/82/1/_P/2191821_P00.jpg?format=webp&quality=70&width=800",
     "photo_count": 17,
-    "price": 389900,
+    "price": 379900,
     "property_type": "single_family",
-    "source": "Century21",
+    "source": "Coldwell Banker",
     "sqft": 1321,
     "status": "active",
-    "url": "https://www.century21.com/homes/detail/ut/spanish-fork/287-w-200-n/lid-P00800000HJ6f3t3hS2vcVxaJ7xd1agilTmK1Ss6",
+    "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/287-n-200-w/pid_74340653/",
     "year_built": 1906
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 389900
+    },
+    {
+     "date": "2026-12-17",
+     "price": 379900
     }
    ],
    "status": "active"
@@ -1211,9 +1221,10 @@
     "address": "311 W 1610 S",
     "baths": 1,
     "beds": 3,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/provo/311-w-1610-s/pid_74107609/",
     "city": "Provo",
-    "days_on_market": 33,
-    "description": "Open-concept 3 bed on a quiet cul-de-sac near freeways, shopping, parks and schools.",
+    "days_on_market": 72,
+    "description": "Single Family 2-story home in Provo with 3 bedrooms, 1 bath, open concept, quiet cul-de-sac near freeways, shopping, parks and schools.",
     "garage": false,
     "hoa_monthly": 0,
     "lot_acres": 0.19,
@@ -1222,14 +1233,14 @@
     "photo_count": 36,
     "price": 370000,
     "property_type": "single_family",
-    "source": "Century21",
+    "source": "Coldwell Banker",
     "sqft": 1181,
     "status": "active",
-    "url": "https://www.century21.com/homes/detail/ut/provo/311-w-1610-s/lid-P00800000HILk5gd7DkcCIhaaV5kvY5aAP7Lh9c2",
+    "url": "https://www.coldwellbankerhomes.com/ut/provo/311-w-1610-s/pid_74107609/",
     "year_built": 1986
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1485,7 +1496,7 @@
     "year_built": 1923
    },
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -1518,7 +1529,7 @@
     "year_built": 1967
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1606,7 +1617,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/41-n-jordan-river-way-365/pid_72177617/"
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1693,7 +1704,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1776,7 +1787,7 @@
     "year_built": 1894
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1844,7 +1855,7 @@
     "year_built": 1944
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1872,7 +1883,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/49-n-jordan-river-way-363/pid_72176268/"
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1990,6 +2001,38 @@
    "price_history": [
     {
      "date": "2026-11-07",
+     "price": 379900
+    }
+   ],
+   "status": "active"
+  },
+  "55-n-900-w-provo": {
+   "data": {
+    "address": "55 N 900 W",
+    "baths": 1,
+    "beds": 4,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/provo/55-n-900-w/pid_75129106/",
+    "city": "Provo",
+    "description": "Single Family bungalow/cottage in Provo with 4 bedrooms, 1 bath, 892 sq ft; 2 bedrooms main level, 2 upstairs. Near Center Street, FrontRunner and I-15.",
+    "garage": false,
+    "hoa_monthly": 0,
+    "lot_acres": 0.1,
+    "mls": "2208530",
+    "photo": "https://images-listings.century21.com/SL/22/08/53/0/_P/2208530_P00.jpg?format=webp&quality=70&width=800",
+    "photo_count": 12,
+    "price": 379900,
+    "property_type": "single_family",
+    "source": "Coldwell Banker",
+    "sqft": 892,
+    "status": "active",
+    "url": "https://www.coldwellbankerhomes.com/ut/provo/55-n-900-w/pid_75129106/",
+    "year_built": 1918
+   },
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "price_history": [
+    {
+     "date": "2026-12-17",
      "price": 379900
     }
    ],
@@ -2239,7 +2282,7 @@
     "year_built": 1916
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2304,7 +2347,7 @@
     "year_built": 1954
    },
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-12-06",
@@ -2337,7 +2380,7 @@
     "year_built": 1913
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -2373,7 +2416,7 @@
     "year_built": 2008
    },
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -2465,19 +2508,19 @@
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 2416,
-    "status": "active",
+    "status": "pending",
     "url": "https://www.coldwellbankerhomes.com/ut/eagle-mountain/7629-n-short-st/pid_75065069/",
     "year_built": 2001
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-12-11",
      "price": 375000
     }
    ],
-   "status": "active"
+   "status": "pending"
   },
   "821-w-1280-n-provo": {
    "data": {
@@ -2667,7 +2710,7 @@
     "year_built": 1908
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2912,5 +2955,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0723,
@@ -217,7 +217,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -297,9 +297,9 @@
    "pmi_monthly": 102,
    "cash_needed": 89785,
    "cash_ok": true,
-   "status": "active",
+   "status": "pending",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -379,7 +379,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -636,7 +636,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -1285,7 +1285,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1446,7 +1446,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1849,7 +1849,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -2162,7 +2162,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2321,7 +2321,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2494,6 +2494,90 @@
    "price_drop": 0
   },
   {
+   "id": "311-w-1610-s-provo",
+   "address": "311 W 1610 S",
+   "city": "Provo",
+   "region": "Central",
+   "price": 370000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1181,
+   "price_per_sqft": 313,
+   "lot_acres": 0.19,
+   "year_built": 1986,
+   "garage": false,
+   "hoa_monthly": 0,
+   "days_on_market": 72,
+   "url": "https://www.coldwellbankerhomes.com/ut/provo/311-w-1610-s/pid_74107609/",
+   "photo": "https://images-listings.century21.com/SL/21/89/23/7/_P/2189237_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 36,
+   "description": "Single Family 2-story home in Provo with 3 bedrooms, 1 bath, open concept, quiet cul-de-sac near freeways, shopping, parks and schools.",
+   "mls": "2189237",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 50,
+   "score_breakdown": {
+    "profit": 7.3,
+    "affordability": 11.4,
+    "resale_layout": 11.2,
+    "value_vs_market": 2.3,
+    "condition": 10.0,
+    "price": 0.9,
+    "lot_garage": 1.5,
+    "hoa": 3.0,
+    "days_on_market": 2.0
+   },
+   "pros": [
+    "On market 72 days: room to negotiate",
+    "Price dropped $5k",
+    "Offer $355k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates",
+    "Trim the fix-up by ~$7k to reach 15% down and lower PMI"
+   ],
+   "cons": [
+    "$313/sqft is above the ~$279 Provo median",
+    "Only 1 bathroom: adding a second is a common value-add",
+    "No garage",
+    "Payment ~$2,552/mo: doable but tight"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 329499,
+   "arv": 417240,
+   "rehab_cost": 29525,
+   "selling_costs": 25034,
+   "buy_hold_costs": 11100,
+   "flip_profit": -18419,
+   "flip_roi_pct": -4.5,
+   "live_in_years": 3,
+   "live_in_value": 462601,
+   "live_in_gain": 24220,
+   "live_in_roi_pct": 27,
+   "max_offer": 355000,
+   "buy_closing": 11100,
+   "sale_costs": 27756,
+   "target_profit": 40000,
+   "monthly_payment": 2552,
+   "payment_level": "tight",
+   "down_pct": 0.13,
+   "pmi_monthly": 102,
+   "cash_needed": 88725,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-11-07",
+   "last_seen": "2026-12-17",
+   "price_history": [
+    {
+     "date": "2026-11-07",
+     "price": 374999
+    },
+    {
+     "date": "2026-11-20",
+     "price": 370000
+    }
+   ],
+   "price_drop": 4999
+  },
+  {
    "id": "821-w-1280-n-provo",
    "address": "821 W 1280 N",
    "city": "Provo",
@@ -2642,7 +2726,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2729,89 +2813,6 @@
     }
    ],
    "price_drop": 0
-  },
-  {
-   "id": "311-w-1610-s-provo",
-   "address": "311 W 1610 S",
-   "city": "Provo",
-   "region": "Central",
-   "price": 370000,
-   "beds": 3,
-   "baths": 1,
-   "sqft": 1181,
-   "price_per_sqft": 313,
-   "lot_acres": 0.19,
-   "year_built": 1986,
-   "garage": false,
-   "hoa_monthly": 0,
-   "days_on_market": 33,
-   "url": "https://www.century21.com/homes/detail/ut/provo/311-w-1610-s/lid-P00800000HILk5gd7DkcCIhaaV5kvY5aAP7Lh9c2",
-   "photo": "https://images-listings.century21.com/SL/21/89/23/7/_P/2189237_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 36,
-   "description": "Open-concept 3 bed on a quiet cul-de-sac near freeways, shopping, parks and schools.",
-   "mls": "2189237",
-   "source": "Century21",
-   "stretch": false,
-   "fit_score": 49,
-   "score_breakdown": {
-    "profit": 7.3,
-    "affordability": 11.4,
-    "resale_layout": 11.2,
-    "value_vs_market": 2.3,
-    "condition": 10.0,
-    "price": 0.9,
-    "lot_garage": 1.5,
-    "hoa": 3.0,
-    "days_on_market": 1.0
-   },
-   "pros": [
-    "Price dropped $5k",
-    "Offer $355k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Trim the fix-up by ~$7k to reach 15% down and lower PMI"
-   ],
-   "cons": [
-    "$313/sqft is above the ~$279 Provo median",
-    "Only 1 bathroom: adding a second is a common value-add",
-    "No garage",
-    "Payment ~$2,552/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 329499,
-   "arv": 417240,
-   "rehab_cost": 29525,
-   "selling_costs": 25034,
-   "buy_hold_costs": 11100,
-   "flip_profit": -18419,
-   "flip_roi_pct": -4.5,
-   "live_in_years": 3,
-   "live_in_value": 462601,
-   "live_in_gain": 24220,
-   "live_in_roi_pct": 27,
-   "max_offer": 355000,
-   "buy_closing": 11100,
-   "sale_costs": 27756,
-   "target_profit": 40000,
-   "monthly_payment": 2552,
-   "payment_level": "tight",
-   "down_pct": 0.13,
-   "pmi_monthly": 102,
-   "cash_needed": 88725,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 374999
-    },
-    {
-     "date": "2026-11-20",
-     "price": 370000
-    }
-   ],
-   "price_drop": 4999
   },
   {
    "id": "1064-e-400-s-springville",
@@ -3138,7 +3139,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3298,7 +3299,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -3380,7 +3381,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3470,88 +3471,6 @@
     {
      "date": "2026-11-15",
      "price": 389000
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "1660-n-500-w-lehi",
-   "address": "1660 N 500 W",
-   "city": "Lehi",
-   "region": "North",
-   "price": 299900,
-   "beds": 2,
-   "baths": 1,
-   "sqft": 702,
-   "price_per_sqft": 427,
-   "lot_acres": 0.07,
-   "year_built": 1947,
-   "garage": null,
-   "hoa_monthly": 0,
-   "days_on_market": 109,
-   "url": "https://www.coldwellbankerhomes.com/ut/lehi/1660-n-500-w/pid_72686440/",
-   "photo": "https://images-listings.century21.com/SL/21/74/07/1/_P/2174071_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 14,
-   "description": "Historic Lehi brick bungalow. Nearly everything new: heating and AC, fixtures, stainless appliances, cabinets, quartz counters, bathrooms, LVP flooring; newer roof, electrical, sprinklers and sod. No HOA rules. Seller financing with $100K down.",
-   "mls": "2174071",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 43,
-   "score_breakdown": {
-    "profit": 4.6,
-    "affordability": 15.0,
-    "resale_layout": 5.2,
-    "value_vs_market": 0.0,
-    "condition": 10.0,
-    "price": 3.3,
-    "lot_garage": 0,
-    "hoa": 3.0,
-    "days_on_market": 2.0
-   },
-   "pros": [
-    "On market 109 days: room to negotiate",
-    "Seller may offer financing",
-    "Offer $276k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Payment ~$1,865/mo: comfortable for your budget"
-   ],
-   "cons": [
-    "$427/sqft is above the ~$337 Lehi median",
-    "Small: 702 sqft",
-    "Small lot: 0.07 ac",
-    "Built 1947: check for lead paint, the electrical, and the sewer line",
-    "Thin profit: only ~$15k after fixing up and selling in 3 yrs",
-    "2 bed / 1 bath: fewer buyers when you sell"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 236574,
-   "arv": 327980,
-   "rehab_cost": 17550,
-   "selling_costs": 19679,
-   "buy_hold_costs": 8997,
-   "flip_profit": -18146,
-   "flip_roi_pct": -5.6,
-   "live_in_years": 3,
-   "live_in_value": 363637,
-   "live_in_gain": 15372,
-   "live_in_roi_pct": 18,
-   "max_offer": 276000,
-   "buy_closing": 8997,
-   "sale_costs": 21818,
-   "target_profit": 40000,
-   "monthly_payment": 1865,
-   "payment_level": "comfortable",
-   "down_pct": 0.2,
-   "pmi_monthly": 0,
-   "cash_needed": 86527,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-12-14",
-   "price_history": [
-    {
-     "date": "2026-11-10",
-     "price": 299900
     }
    ],
    "price_drop": 0
@@ -3707,7 +3626,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -3870,6 +3789,87 @@
     {
      "date": "2026-12-11",
      "price": 389000
+    }
+   ],
+   "price_drop": 0
+  },
+  {
+   "id": "55-n-900-w-provo",
+   "address": "55 N 900 W",
+   "city": "Provo",
+   "region": "Central",
+   "price": 379900,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 892,
+   "price_per_sqft": 426,
+   "lot_acres": 0.1,
+   "year_built": 1918,
+   "garage": false,
+   "hoa_monthly": 0,
+   "days_on_market": null,
+   "url": "https://www.coldwellbankerhomes.com/ut/provo/55-n-900-w/pid_75129106/",
+   "photo": "https://images-listings.century21.com/SL/22/08/53/0/_P/2208530_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 12,
+   "description": "Single Family bungalow/cottage in Provo with 4 bedrooms, 1 bath, 892 sq ft; 2 bedrooms main level, 2 upstairs. Near Center Street, FrontRunner and I-15.",
+   "mls": "2208530",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 43,
+   "score_breakdown": {
+    "profit": 5.9,
+    "affordability": 11.1,
+    "resale_layout": 12.8,
+    "value_vs_market": 0.0,
+    "condition": 10.0,
+    "price": 0.5,
+    "lot_garage": 0,
+    "hoa": 3.0,
+    "days_on_market": 0
+   },
+   "pros": [
+    "Offer $360k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates",
+    "Trim the fix-up by ~$2k to reach 15% down and lower PMI"
+   ],
+   "cons": [
+    "$426/sqft is above the ~$312 Provo median",
+    "Small: 892 sqft",
+    "Only 1 bathroom: adding a second is a common value-add",
+    "No garage",
+    "Built 1918: check for lead paint, the electrical, and the sewer line",
+    "Thin profit: only ~$20k after fixing up and selling in 3 yrs",
+    "Payment ~$2,577/mo: doable but tight"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 278304,
+   "arv": 415580,
+   "rehab_cost": 22300,
+   "selling_costs": 24935,
+   "buy_hold_costs": 11397,
+   "flip_profit": -22952,
+   "flip_roi_pct": -5.5,
+   "live_in_years": 3,
+   "live_in_value": 460761,
+   "live_in_gain": 19518,
+   "live_in_roi_pct": 22,
+   "max_offer": 360000,
+   "buy_closing": 11397,
+   "sale_costs": 27646,
+   "target_profit": 40000,
+   "monthly_payment": 2577,
+   "payment_level": "tight",
+   "down_pct": 0.145,
+   "pmi_monthly": 103,
+   "cash_needed": 88782,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 379900
     }
    ],
    "price_drop": 0
@@ -4110,7 +4110,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -4443,6 +4443,92 @@
    "price_drop": 0
   },
   {
+   "id": "287-n-200-w-spanish-fork",
+   "address": "287 N 200 W",
+   "city": "Spanish Fork",
+   "region": "South",
+   "price": 379900,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1321,
+   "price_per_sqft": 288,
+   "lot_acres": 0.34,
+   "year_built": 1906,
+   "garage": false,
+   "hoa_monthly": 0,
+   "days_on_market": 58,
+   "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/287-n-200-w/pid_74340653/",
+   "photo": "https://images-listings.century21.com/SL/21/91/82/1/_P/2191821_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 17,
+   "description": "Single Family rambler/ranch, 1906 brick home on 0.34-acre corner lot. Investor or renovator opportunity; needs full renovation and is sold as-is.",
+   "mls": "2191821",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 39,
+   "score_breakdown": {
+    "profit": 13.7,
+    "affordability": 0.3,
+    "resale_layout": 11.2,
+    "value_vs_market": 2.2,
+    "condition": 3.5,
+    "price": 0.5,
+    "lot_garage": 2.5,
+    "hoa": 3.0,
+    "days_on_market": 2.0
+   },
+   "pros": [
+    "Big lot: 0.34 ac",
+    "On market 58 days: room to negotiate",
+    "Price dropped $10k",
+    "Clears ~$40k profit even at asking price"
+   ],
+   "cons": [
+    "$288/sqft is above the ~$255 Spanish Fork median",
+    "Only 1 bathroom: adding a second is a common value-add",
+    "No garage",
+    "Built 1906: check for lead paint, the electrical, and the sewer line",
+    "Heavy fixer: may be hard to live in or finance while you work on it",
+    "Payment ~$2,971/mo: likely more than you'd want to carry",
+    "Needs ~$95k cash to buy and fix: more than your cash budget"
+   ],
+   "rehab_tier": "heavy",
+   "market_value": 336855,
+   "arv": 488882,
+   "rehab_cost": 72655,
+   "selling_costs": 29333,
+   "buy_hold_costs": 11397,
+   "flip_profit": -4402,
+   "flip_roi_pct": -0.9,
+   "live_in_years": 3,
+   "live_in_value": 542032,
+   "live_in_gain": 45558,
+   "live_in_roi_pct": 48,
+   "max_offer": 385000,
+   "buy_closing": 11397,
+   "sale_costs": 32522,
+   "target_profit": 40000,
+   "monthly_payment": 2971,
+   "payment_level": "high",
+   "down_pct": 0.03,
+   "pmi_monthly": 200,
+   "cash_needed": 95449,
+   "cash_ok": false,
+   "status": "active",
+   "first_seen": "2026-11-07",
+   "last_seen": "2026-12-17",
+   "price_history": [
+    {
+     "date": "2026-11-07",
+     "price": 389900
+    },
+    {
+     "date": "2026-12-17",
+     "price": 379900
+    }
+   ],
+   "price_drop": 10000
+  },
+  {
    "id": "41-n-jordan-river-way-365-saratoga-springs",
    "address": "41 N Jordan River Way #365",
    "city": "Saratoga Springs",
@@ -4510,7 +4596,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -4590,88 +4676,11 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-12-06",
      "price": 375000
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "15-n-jordan-river-way-373-saratoga-springs",
-   "address": "15 N Jordan River Way #373",
-   "city": "Saratoga Springs",
-   "region": "North",
-   "price": 369990,
-   "beds": 2,
-   "baths": null,
-   "sqft": 1031,
-   "price_per_sqft": 359,
-   "lot_acres": null,
-   "year_built": null,
-   "garage": null,
-   "hoa_monthly": 0,
-   "days_on_market": null,
-   "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/15-n-jordan-river-way-373/pid_71929982/",
-   "photo": null,
-   "photo_count": null,
-   "description": "Under Contract.",
-   "mls": null,
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 37,
-   "score_breakdown": {
-    "profit": 6.5,
-    "affordability": 11.7,
-    "resale_layout": 5.2,
-    "value_vs_market": 0.0,
-    "condition": 10.0,
-    "price": 0.9,
-    "lot_garage": 0,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "Offer $352k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Trim the fix-up by ~$4k to reach 15% down and lower PMI"
-   ],
-   "cons": [
-    "$359/sqft is above the ~$280 Saratoga Springs median",
-    "Payment ~$2,526/mo: doable but tight",
-    "2 bed / 1 bath: fewer buyers when you sell"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 288680,
-   "arv": 411230,
-   "rehab_cost": 25775,
-   "selling_costs": 24674,
-   "buy_hold_costs": 11100,
-   "flip_profit": -20308,
-   "flip_roi_pct": -5.0,
-   "live_in_years": 3,
-   "live_in_value": 455938,
-   "live_in_gain": 21717,
-   "live_in_roi_pct": 24,
-   "max_offer": 352000,
-   "buy_closing": 11100,
-   "sale_costs": 27356,
-   "target_profit": 40000,
-   "monthly_payment": 2526,
-   "payment_level": "tight",
-   "down_pct": 0.14,
-   "pmi_monthly": 101,
-   "cash_needed": 88673,
-   "cash_ok": true,
-   "status": "pending",
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
-   "price_history": [
-    {
-     "date": "2026-11-11",
-     "price": 369990
     }
    ],
    "price_drop": 0
@@ -4744,92 +4753,11 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "price_history": [
     {
      "date": "2026-11-11",
      "price": 374990
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "287-n-200-w-spanish-fork",
-   "address": "287 N 200 W",
-   "city": "Spanish Fork",
-   "region": "South",
-   "price": 389900,
-   "beds": 3,
-   "baths": 1,
-   "sqft": 1321,
-   "price_per_sqft": 295,
-   "lot_acres": 0.34,
-   "year_built": 1906,
-   "garage": false,
-   "hoa_monthly": 0,
-   "days_on_market": 18,
-   "url": "https://www.century21.com/homes/detail/ut/spanish-fork/287-w-200-n/lid-P00800000HJ6f3t3hS2vcVxaJ7xd1agilTmK1Ss6",
-   "photo": "https://images-listings.century21.com/SL/21/91/82/1/_P/2191821_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 17,
-   "description": "1906 home on a 0.34-acre corner lot. Sold as-is, ready for a full renovation. Room for gardening or possible future development.",
-   "mls": "2191821",
-   "source": "Century21",
-   "stretch": true,
-   "fit_score": 35,
-   "score_breakdown": {
-    "profit": 13.7,
-    "affordability": 0.0,
-    "resale_layout": 11.2,
-    "value_vs_market": 1.3,
-    "condition": 3.5,
-    "price": 0.2,
-    "lot_garage": 2.5,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "Big lot: 0.34 ac",
-    "Clears ~$40k profit even at asking price"
-   ],
-   "cons": [
-    "Stretch: $10k over your $380k target",
-    "$295/sqft is above the ~$255 Spanish Fork median",
-    "Only 1 bathroom: adding a second is a common value-add",
-    "No garage",
-    "Built 1906: check for lead paint, the electrical, and the sewer line",
-    "Heavy fixer: may be hard to live in or finance while you work on it",
-    "Payment ~$3,046/mo: likely more than you'd want to carry",
-    "Needs ~$96k cash to buy and fix: more than your cash budget"
-   ],
-   "rehab_tier": "heavy",
-   "market_value": 336855,
-   "arv": 498882,
-   "rehab_cost": 72655,
-   "selling_costs": 29933,
-   "buy_hold_costs": 11697,
-   "flip_profit": -5302,
-   "flip_roi_pct": -1.1,
-   "live_in_years": 3,
-   "live_in_value": 553119,
-   "live_in_gain": 45680,
-   "live_in_roi_pct": 48,
-   "max_offer": 395000,
-   "buy_closing": 11697,
-   "sale_costs": 33187,
-   "target_profit": 40000,
-   "monthly_payment": 3046,
-   "payment_level": "high",
-   "down_pct": 0.03,
-   "pmi_monthly": 205,
-   "cash_needed": 96049,
-   "cash_ok": false,
-   "status": "active",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-11",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 389900
     }
    ],
    "price_drop": 0
@@ -4920,6 +4848,92 @@
     }
    ],
    "price_drop": 10000
+  },
+  {
+   "id": "1660-n-500-w-lehi",
+   "address": "1660 N 500 W",
+   "city": "Lehi",
+   "region": "North",
+   "price": 319900,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 702,
+   "price_per_sqft": 456,
+   "lot_acres": 0.07,
+   "year_built": 1947,
+   "garage": false,
+   "hoa_monthly": 0,
+   "days_on_market": 146,
+   "url": "https://www.coldwellbankerhomes.com/ut/lehi/1660-n-500-w/pid_72686440/",
+   "photo": "https://images-listings.century21.com/SL/21/74/07/1/_P/2174071_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 15,
+   "description": "Single Family 1947 brick bungalow, no HOA. New HVAC, appliances, cabinets, quartz counters, LVP flooring, newer roof. Seller financing offered with $75K down.",
+   "mls": "2174071",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 34,
+   "score_breakdown": {
+    "profit": 1.3,
+    "affordability": 15.0,
+    "resale_layout": 5.2,
+    "value_vs_market": 0.0,
+    "condition": 4.5,
+    "price": 2.6,
+    "lot_garage": 0,
+    "hoa": 3.0,
+    "days_on_market": 2.0
+   },
+   "pros": [
+    "On market 146 days: room to negotiate",
+    "Seller may offer financing",
+    "Payment ~$1,982/mo: comfortable for your budget"
+   ],
+   "cons": [
+    "$456/sqft is above the ~$337 Lehi median",
+    "Small: 702 sqft",
+    "Small lot: 0.07 ac",
+    "No garage",
+    "Built 1947: check for lead paint, the electrical, and the sewer line",
+    "Thin profit: only ~$4k after fixing up and selling in 3 yrs",
+    "Already updated: little left for you to add value",
+    "2 bed / 1 bath: fewer buyers when you sell"
+   ],
+   "rehab_tier": "light",
+   "market_value": 236574,
+   "arv": 326920,
+   "rehab_cost": 7020,
+   "selling_costs": 19615,
+   "buy_hold_costs": 9597,
+   "flip_profit": -29212,
+   "flip_roi_pct": -8.7,
+   "live_in_years": 3,
+   "live_in_value": 362462,
+   "live_in_gain": 4197,
+   "live_in_roi_pct": 5,
+   "max_offer": 285000,
+   "buy_closing": 9597,
+   "sale_costs": 21748,
+   "target_profit": 40000,
+   "monthly_payment": 1982,
+   "payment_level": "comfortable",
+   "down_pct": 0.2,
+   "pmi_monthly": 0,
+   "cash_needed": 80597,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-11-10",
+   "last_seen": "2026-12-17",
+   "price_history": [
+    {
+     "date": "2026-11-10",
+     "price": 299900
+    },
+    {
+     "date": "2026-12-17",
+     "price": 319900
+    }
+   ],
+   "price_drop": 0
   },
   {
    "id": "130-n-provo-river-rd-241-saratoga-springs",
