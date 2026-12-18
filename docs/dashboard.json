@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0723,
@@ -135,7 +135,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -801,7 +801,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1126,7 +1126,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1205,7 +1205,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1365,7 +1365,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1525,7 +1525,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1682,7 +1682,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -1762,7 +1762,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1849,7 +1849,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -2007,7 +2007,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2240,9 +2240,9 @@
    "pmi_monthly": 189,
    "cash_needed": 116310,
    "cash_ok": false,
-   "status": "pending",
+   "status": "active",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -2484,7 +2484,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2736,6 +2736,91 @@
    "price_drop": 0
   },
   {
+   "id": "978-e-40-n-springville",
+   "address": "978 E 40 N",
+   "city": "Springville",
+   "region": "South",
+   "price": 350000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 936,
+   "price_per_sqft": 374,
+   "lot_acres": 0.15,
+   "year_built": 1958,
+   "garage": false,
+   "hoa_monthly": 0,
+   "days_on_market": 65,
+   "url": "https://www.coldwellbankerhomes.com/ut/springville/978-e-40-n/pid_73643854/",
+   "photo": "https://images-listings.century21.com/SL/21/84/41/0/_P/2184410_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 21,
+   "description": "Single-level all-brick 3-bedroom home with updated kitchen and large island. Backyard pergola, new storage shed, carport. Square footage is a county-records estimate.",
+   "mls": "2184410",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 50,
+   "score_breakdown": {
+    "profit": 6.0,
+    "affordability": 14.3,
+    "resale_layout": 11.2,
+    "value_vs_market": 0.0,
+    "condition": 10.0,
+    "price": 1.6,
+    "lot_garage": 1.5,
+    "hoa": 3.0,
+    "days_on_market": 2.0
+   },
+   "pros": [
+    "On market 65 days: room to negotiate",
+    "Price dropped $39k",
+    "Offer $330k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates"
+   ],
+   "cons": [
+    "$374/sqft is above the ~$284 Springville median",
+    "Only 1 bathroom: adding a second is a common value-add",
+    "No garage",
+    "Built 1958: check for lead paint, the electrical, and the sewer line",
+    "Thin profit: only ~$20k after fixing up and selling in 3 yrs",
+    "Payment ~$2,306/mo: doable but tight"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 265824,
+   "arv": 387440,
+   "rehab_cost": 23400,
+   "selling_costs": 23246,
+   "buy_hold_costs": 10500,
+   "flip_profit": -19706,
+   "flip_roi_pct": -5.1,
+   "live_in_years": 3,
+   "live_in_value": 429562,
+   "live_in_gain": 19888,
+   "live_in_roi_pct": 22,
+   "max_offer": 330000,
+   "buy_closing": 10500,
+   "sale_costs": 25774,
+   "target_profit": 40000,
+   "monthly_payment": 2306,
+   "payment_level": "tight",
+   "down_pct": 0.16,
+   "pmi_monthly": 54,
+   "cash_needed": 89900,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-11-15",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    {
+     "date": "2026-11-15",
+     "price": 389000
+    },
+    {
+     "date": "2026-12-18",
+     "price": 350000
+    }
+   ],
+   "price_drop": 39000
+  },
+  {
    "id": "175-n-700-e-springville",
    "address": "175 N 700 E",
    "city": "Springville",
@@ -2805,7 +2890,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2967,7 +3052,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3050,7 +3135,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3395,87 +3480,6 @@
    "price_drop": 5000
   },
   {
-   "id": "978-e-40-n-springville",
-   "address": "978 E 40 N",
-   "city": "Springville",
-   "region": "South",
-   "price": 389000,
-   "beds": 3,
-   "baths": 1,
-   "sqft": 936,
-   "price_per_sqft": 416,
-   "lot_acres": 0.15,
-   "year_built": 1958,
-   "garage": false,
-   "hoa_monthly": 0,
-   "days_on_market": 65,
-   "url": "https://www.coldwellbankerhomes.com/ut/springville/978-e-40-n/pid_73643854/",
-   "photo": "https://images-listings.century21.com/SL/21/84/41/0/_P/2184410_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 21,
-   "description": "Single-level all-brick 3-bedroom home with updated kitchen and large island. Backyard pergola, new storage shed, carport. Square footage is a county-records estimate.",
-   "mls": "2184410",
-   "source": "Coldwell Banker",
-   "stretch": true,
-   "fit_score": 44,
-   "score_breakdown": {
-    "profit": 6.1,
-    "affordability": 10.2,
-    "resale_layout": 11.2,
-    "value_vs_market": 0.0,
-    "condition": 10.0,
-    "price": 0.2,
-    "lot_garage": 1.5,
-    "hoa": 3.0,
-    "days_on_market": 2.0
-   },
-   "pros": [
-    "On market 65 days: room to negotiate",
-    "Offer $370k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Trim the fix-up by ~$4k to reach 15% down and lower PMI"
-   ],
-   "cons": [
-    "Stretch: $9k over your $380k target",
-    "$416/sqft is above the ~$284 Springville median",
-    "Only 1 bathroom: adding a second is a common value-add",
-    "No garage",
-    "Built 1958: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,649/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 265824,
-   "arv": 426440,
-   "rehab_cost": 23400,
-   "selling_costs": 25586,
-   "buy_hold_costs": 11670,
-   "flip_profit": -23216,
-   "flip_roi_pct": -5.5,
-   "live_in_years": 3,
-   "live_in_value": 472802,
-   "live_in_gain": 20364,
-   "live_in_roi_pct": 23,
-   "max_offer": 370000,
-   "buy_closing": 11670,
-   "sale_costs": 28368,
-   "target_profit": 40000,
-   "monthly_payment": 2649,
-   "payment_level": "tight",
-   "down_pct": 0.14,
-   "pmi_monthly": 106,
-   "cash_needed": 89530,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-15",
-   "last_seen": "2026-12-15",
-   "price_history": [
-    {
-     "date": "2026-11-15",
-     "price": 389000
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "2035-e-weeping-willow-way-eagle-mountain",
    "address": "2035 E Weeping Willow Way",
    "city": "Eagle Mountain",
@@ -3545,7 +3549,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -3713,6 +3717,87 @@
    "price_drop": 0
   },
   {
+   "id": "55-n-900-w-provo",
+   "address": "55 N 900 W",
+   "city": "Provo",
+   "region": "Central",
+   "price": 379900,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 892,
+   "price_per_sqft": 426,
+   "lot_acres": 0.1,
+   "year_built": 1918,
+   "garage": false,
+   "hoa_monthly": 0,
+   "days_on_market": null,
+   "url": "https://www.coldwellbankerhomes.com/ut/provo/55-n-900-w/pid_75129106/",
+   "photo": "https://images-listings.century21.com/SL/22/08/53/0/_P/2208530_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 12,
+   "description": "Single Family bungalow/cottage in Provo with 4 bedrooms, 1 bath, 892 sq ft; 2 bedrooms main level, 2 upstairs. Near Center Street, FrontRunner and I-15.",
+   "mls": "2208530",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 43,
+   "score_breakdown": {
+    "profit": 5.9,
+    "affordability": 11.1,
+    "resale_layout": 12.8,
+    "value_vs_market": 0.0,
+    "condition": 10.0,
+    "price": 0.5,
+    "lot_garage": 0,
+    "hoa": 3.0,
+    "days_on_market": 0
+   },
+   "pros": [
+    "Offer $360k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates",
+    "Trim the fix-up by ~$2k to reach 15% down and lower PMI"
+   ],
+   "cons": [
+    "$426/sqft is above the ~$312 Provo median",
+    "Small: 892 sqft",
+    "Only 1 bathroom: adding a second is a common value-add",
+    "No garage",
+    "Built 1918: check for lead paint, the electrical, and the sewer line",
+    "Thin profit: only ~$20k after fixing up and selling in 3 yrs",
+    "Payment ~$2,577/mo: doable but tight"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 278304,
+   "arv": 415580,
+   "rehab_cost": 22300,
+   "selling_costs": 24935,
+   "buy_hold_costs": 11397,
+   "flip_profit": -22952,
+   "flip_roi_pct": -5.5,
+   "live_in_years": 3,
+   "live_in_value": 460761,
+   "live_in_gain": 19518,
+   "live_in_roi_pct": 22,
+   "max_offer": 360000,
+   "buy_closing": 11397,
+   "sale_costs": 27646,
+   "target_profit": 40000,
+   "monthly_payment": 2577,
+   "payment_level": "tight",
+   "down_pct": 0.145,
+   "pmi_monthly": 103,
+   "cash_needed": 88782,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "price": 379900
+    }
+   ],
+   "price_drop": 0
+  },
+  {
    "id": "837-w-500-n-orem",
    "address": "837 W 500 N",
    "city": "Orem",
@@ -3794,87 +3879,6 @@
    "price_drop": 0
   },
   {
-   "id": "55-n-900-w-provo",
-   "address": "55 N 900 W",
-   "city": "Provo",
-   "region": "Central",
-   "price": 379900,
-   "beds": 4,
-   "baths": 1,
-   "sqft": 892,
-   "price_per_sqft": 426,
-   "lot_acres": 0.1,
-   "year_built": 1918,
-   "garage": false,
-   "hoa_monthly": 0,
-   "days_on_market": null,
-   "url": "https://www.coldwellbankerhomes.com/ut/provo/55-n-900-w/pid_75129106/",
-   "photo": "https://images-listings.century21.com/SL/22/08/53/0/_P/2208530_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 12,
-   "description": "Single Family bungalow/cottage in Provo with 4 bedrooms, 1 bath, 892 sq ft; 2 bedrooms main level, 2 upstairs. Near Center Street, FrontRunner and I-15.",
-   "mls": "2208530",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 43,
-   "score_breakdown": {
-    "profit": 5.9,
-    "affordability": 11.1,
-    "resale_layout": 12.8,
-    "value_vs_market": 0.0,
-    "condition": 10.0,
-    "price": 0.5,
-    "lot_garage": 0,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "Offer $360k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Trim the fix-up by ~$2k to reach 15% down and lower PMI"
-   ],
-   "cons": [
-    "$426/sqft is above the ~$312 Provo median",
-    "Small: 892 sqft",
-    "Only 1 bathroom: adding a second is a common value-add",
-    "No garage",
-    "Built 1918: check for lead paint, the electrical, and the sewer line",
-    "Thin profit: only ~$20k after fixing up and selling in 3 yrs",
-    "Payment ~$2,577/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 278304,
-   "arv": 415580,
-   "rehab_cost": 22300,
-   "selling_costs": 24935,
-   "buy_hold_costs": 11397,
-   "flip_profit": -22952,
-   "flip_roi_pct": -5.5,
-   "live_in_years": 3,
-   "live_in_value": 460761,
-   "live_in_gain": 19518,
-   "live_in_roi_pct": 22,
-   "max_offer": 360000,
-   "buy_closing": 11397,
-   "sale_costs": 27646,
-   "target_profit": 40000,
-   "monthly_payment": 2577,
-   "payment_level": "tight",
-   "down_pct": 0.145,
-   "pmi_monthly": 103,
-   "cash_needed": 88782,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "price": 379900
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "544-s-500-e-payson",
    "address": "544 S 500 E",
    "city": "Payson",
@@ -3946,7 +3950,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4836,7 +4840,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -5007,7 +5011,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -5088,7 +5092,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-10",

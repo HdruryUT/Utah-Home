@@ -23,7 +23,7 @@
     "year_built": 1999
    },
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -201,7 +201,7 @@
     "year_built": 2026
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -544,7 +544,7 @@
     "year_built": 1957
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -610,7 +610,7 @@
     "year_built": 1914
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -752,7 +752,7 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -822,7 +822,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -952,7 +952,7 @@
     "year_built": 1939
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1016,7 +1016,7 @@
     "year_built": 1909
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1277,7 +1277,7 @@
     "year_built": 1913
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1366,7 +1366,7 @@
     "year_built": 1998
    },
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1392,7 +1392,7 @@
     "url": "https://www.century21.com/homes/detail/ut/payson/368-s-1000-w/lid-P00800000H7NbbykKe3MFZOnS2zqXyYafLZQQB2V"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1997,7 +1997,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2029,7 +2029,7 @@
     "year_built": 1918
    },
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -2062,7 +2062,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -2123,7 +2123,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -2218,7 +2218,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -2244,19 +2244,19 @@
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1722,
-    "status": "pending",
+    "status": "active",
     "url": "https://www.coldwellbankerhomes.com/ut/provo/618-e-500-n/pid_74981976/",
     "year_built": 1919
    },
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-12-04",
      "price": 360000
     }
    ],
-   "status": "pending"
+   "status": "active"
   },
   "627-e-800-n-spanish-fork": {
    "data": {
@@ -2416,7 +2416,7 @@
     "year_built": 2008
    },
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -2673,7 +2673,7 @@
     "year_built": 1940
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2743,7 +2743,7 @@
     "year_built": 1918
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2881,7 +2881,7 @@
     "year_built": 1974
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2905,7 +2905,7 @@
     "mls": "2184410",
     "photo": "https://images-listings.century21.com/SL/21/84/41/0/_P/2184410_P00.jpg?format=webp&quality=70&width=800",
     "photo_count": 21,
-    "price": 389000,
+    "price": 350000,
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 936,
@@ -2914,11 +2914,15 @@
     "year_built": 1958
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-18",
    "price_history": [
     {
      "date": "2026-11-15",
      "price": 389000
+    },
+    {
+     "date": "2026-12-18",
+     "price": 350000
     }
    ],
    "status": "active"
@@ -2955,5 +2959,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }
