@@ -87,7 +87,7 @@
     "year_built": 1956
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -128,7 +128,7 @@
     "year_built": 1961
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -330,7 +330,7 @@
     "year_built": 1938
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -410,7 +410,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/springville/1563-s-600-e/pid_72346076/"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -442,7 +442,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -475,7 +475,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -512,7 +512,7 @@
     "year_built": 2021
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -544,7 +544,7 @@
     "year_built": 1957
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -610,7 +610,7 @@
     "year_built": 1914
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -643,7 +643,7 @@
     "year_built": 2007
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -789,7 +789,7 @@
     "year_built": 1942
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -822,7 +822,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -854,7 +854,7 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -887,7 +887,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -1174,7 +1174,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1207,7 +1207,7 @@
     "year_built": 1937
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1425,7 +1425,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1459,19 +1459,19 @@
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1036,
-    "status": "active",
+    "status": "pending",
     "url": "https://www.coldwellbankerhomes.com/ut/pleasant-grove/380-e-300-s/pid_74706971/",
     "year_built": 1951
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-12",
      "price": 325000
     }
    ],
-   "status": "active"
+   "status": "pending"
   },
   "387-e-200-s-payson": {
    "data": {
@@ -1593,7 +1593,7 @@
     "year_built": 2001
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -1617,7 +1617,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/41-n-jordan-river-way-365/pid_72177617/"
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1648,7 +1648,7 @@
     "year_built": 1896
    },
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -1704,7 +1704,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1883,7 +1883,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/49-n-jordan-river-way-363/pid_72176268/"
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1914,7 +1914,7 @@
     "year_built": 1904
    },
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -1964,7 +1964,7 @@
     "url": "https://www.century21.com/homes/detail/ut/provo/542-e-3400/lid-P00800000HDqSzlOU08PfHrOKUGxTqIlP0X8Zjwq"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2185,7 +2185,7 @@
     "year_built": 1882
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2282,7 +2282,7 @@
     "year_built": 1916
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2380,7 +2380,7 @@
     "year_built": 1913
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -2449,7 +2449,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2546,7 +2546,7 @@
     "year_built": 1949
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2579,7 +2579,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2611,7 +2611,7 @@
     "year_built": 1950
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2673,7 +2673,7 @@
     "year_built": 1940
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2710,7 +2710,7 @@
     "year_built": 1908
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2784,7 +2784,7 @@
     "year_built": 1949
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2817,7 +2817,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2849,7 +2849,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -2949,7 +2949,7 @@
     "year_built": 1950
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-19",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -2959,5 +2959,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }

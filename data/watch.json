@@ -958,5 +958,11 @@
   "city": "Springville",
   "price": 400000,
   "first_seen": "2026-12-16"
+ },
+ "/ut/eagle-mountain/3381-n-goldfinch-dr-5008/pid_75148259/": {
+  "address": "3381 N Goldfinch Dr #5008",
+  "city": "Eagle Mountain",
+  "price": 449900,
+  "first_seen": "2026-12-19"
  }
 }
