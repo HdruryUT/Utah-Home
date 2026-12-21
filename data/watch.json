@@ -71,18 +71,6 @@
   "price": 417900,
   "first_seen": "2026-11-08"
  },
- "/ut/lehi/153-e-600-n/pid_74092069/": {
-  "address": "153 E 600 N",
-  "city": "Lehi",
-  "price": 405000,
-  "first_seen": "2026-11-08"
- },
- "/ut/pleasant-grove/125-n-100-w/pid_74092062/": {
-  "address": "125 N 100 W",
-  "city": "Pleasant Grove",
-  "price": 400000,
-  "first_seen": "2026-11-08"
- },
  "/ut/eagle-mountain/7269-n-escalante-dr/pid_74183461/": {
   "address": "7269 N Escalante Dr",
   "city": "Eagle Mountain",
@@ -123,12 +111,6 @@
   "address": "2163 Dakota Ave",
   "city": "Provo",
   "price": 399990,
-  "first_seen": "2026-11-09"
- },
- "/ut/eagle-mountain/1100-e-bell-buoy-way-lot-1408/pid_73795394/": {
-  "address": "1100 E Bell Buoy Way Lot #1408",
-  "city": "Eagle Mountain",
-  "price": 399388,
   "first_seen": "2026-11-09"
  },
  "/ut/provo/1106-w-450-n/pid_73323168/": {
@@ -215,12 +197,6 @@
   "price": 399999,
   "first_seen": "2026-11-10"
  },
- "/ut/santaquin/109-w-930-n/pid_72686439/": {
-  "address": "109 W 930 N",
-  "city": "Santaquin",
-  "price": 399900,
-  "first_seen": "2026-11-10"
- },
  "/ut/spanish-fork/1566-s-2000-e/pid_72758049/": {
   "address": "1566 S 2000 E",
   "city": "Spanish Fork",
@@ -237,12 +213,6 @@
   "address": "173 E 100 N",
   "city": "American Fork",
   "price": 399000,
-  "first_seen": "2026-11-11"
- },
- "/ut/orem/127-w-1200-n/pid_71955649/": {
-  "address": "127 W 1200 N",
-  "city": "Orem",
-  "price": 399801,
   "first_seen": "2026-11-11"
  },
  "/ut/eagle-mountain/3574-n-oak-blvd-329/pid_72511459/": {
@@ -292,12 +262,6 @@
   "city": "Saratoga Springs",
   "price": 404640,
   "first_seen": "2026-11-13"
- },
- "/ut/orem/1605-s-800-e/pid_74751645/": {
-  "address": "1605 S 800 E",
-  "city": "Orem",
-  "price": 385000,
-  "first_seen": "2026-11-14"
  },
  "/ut/payson/443-e-100-n/pid_74763548/": {
   "address": "443 E 100 N",
@@ -401,18 +365,6 @@
   "price": 399990,
   "first_seen": "2026-11-17"
  },
- "/ut/saratoga-springs/23-n-jordan-river-way/pid_71931576/": {
-  "address": "23 N Jordan River Way",
-  "city": "Saratoga Springs",
-  "price": 409990,
-  "first_seen": "2026-11-17"
- },
- "/ut/eagle-mountain/2152-e-weeping-willow-way-n/pid_72157951/": {
-  "address": "2152 E Weeping Willow Way N",
-  "city": "Eagle Mountain",
-  "price": 410000,
-  "first_seen": "2026-11-17"
- },
  "/ut/eagle-mountain/3918-e-parkers-pl/pid_72391779/": {
   "address": "3918 E Parkers Pl",
   "city": "Eagle Mountain",
@@ -429,12 +381,6 @@
   "address": "3629 N Annabell Street Lot #1404",
   "city": "Eagle Mountain",
   "price": 398778,
-  "first_seen": "2026-11-18"
- },
- "/ut/payson/742-w-400-s/pid_69680488/": {
-  "address": "742 W 400 S",
-  "city": "Payson",
-  "price": 409000,
   "first_seen": "2026-11-18"
  },
  "/ut/eagle-mountain/3403-n-goldfinch-dr-5006/pid_74800418/": {
@@ -755,12 +701,6 @@
   "price": 450000,
   "first_seen": "2026-12-05"
  },
- "/ut/orem/855-w-1100-n/pid_75004959/": {
-  "address": "855 W 1100 N",
-  "city": "Orem",
-  "price": 399900,
-  "first_seen": "2026-12-06"
- },
  "/ut/pleasant-grove/447-e-100-s/pid_75011500/": {
   "address": "447 E 100 S",
   "city": "Pleasant Grove",
@@ -851,12 +791,6 @@
   "price": 399990,
   "first_seen": "2026-12-09"
  },
- "/ut/provo/472-s-2050-w/pid_74831836/": {
-  "address": "472 S 2050 W",
-  "city": "Provo",
-  "price": 399900,
-  "first_seen": "2026-12-10"
- },
  "/ut/eagle-mountain/3893-e-chilton-rd/pid_75074749/": {
   "address": "3893 E Chilton Rd",
   "city": "Eagle Mountain",
@@ -946,18 +880,6 @@
   "city": "Eagle Mountain",
   "price": 431997,
   "first_seen": "2026-12-15"
- },
- "/ut/spanish-fork/241-w-300-s/pid_74421896/": {
-  "address": "241 W 300 S",
-  "city": "Spanish Fork",
-  "price": 400000,
-  "first_seen": "2026-12-16"
- },
- "/ut/springville/1233-e-center-st/pid_74439764/": {
-  "address": "1233 E Center St",
-  "city": "Springville",
-  "price": 400000,
-  "first_seen": "2026-12-16"
  },
  "/ut/eagle-mountain/3381-n-goldfinch-dr-5008/pid_75148259/": {
   "address": "3381 N Goldfinch Dr #5008",

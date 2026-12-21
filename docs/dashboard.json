@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0723,
@@ -464,7 +464,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -548,7 +548,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1042,7 +1042,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1126,7 +1126,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1205,7 +1205,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1523,9 +1523,9 @@
    "pmi_monthly": 108,
    "cash_needed": 89882,
    "cash_ok": true,
-   "status": "pending",
+   "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1762,7 +1762,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1849,7 +1849,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -1931,87 +1931,6 @@
     {
      "date": "2026-11-07",
      "price": 369900
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "262-w-400-s-springville",
-   "address": "262 W 400 S",
-   "city": "Springville",
-   "region": "South",
-   "price": 299500,
-   "beds": 3,
-   "baths": 1,
-   "sqft": 1138,
-   "price_per_sqft": 263,
-   "lot_acres": 0.38,
-   "year_built": 1909,
-   "garage": null,
-   "hoa_monthly": 0,
-   "days_on_market": 132,
-   "url": "https://www.century21.com/homes/detail/ut/springville/262-w-400-s/lid-P00800000HDCev7CAGjBBzT4LoeoBNlsRbKPQr0T",
-   "photo": "https://images-listings.century21.com/SL/21/68/38/8/_P/2168388_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 18,
-   "description": "Back on market. 1909 home needs updates, sold as-is, may not qualify for FHA. 0.38-acre lot with room to expand, shed, RV parking.",
-   "mls": "2168388",
-   "source": "Century21",
-   "stretch": false,
-   "fit_score": 54,
-   "score_breakdown": {
-    "profit": 11.7,
-    "affordability": 14.8,
-    "resale_layout": 11.2,
-    "value_vs_market": 6.0,
-    "condition": 3.5,
-    "price": 3.3,
-    "lot_garage": 2.5,
-    "hoa": 3.0,
-    "days_on_market": 2.0,
-    "dealbreakers": -4
-   },
-   "pros": [
-    "Big lot: 0.38 ac",
-    "On market 132 days: room to negotiate",
-    "RV parking",
-    "Offer $298k or less to clear ~$40k profit"
-   ],
-   "cons": [
-    "Only 1 bathroom: adding a second is a common value-add",
-    "Built 1909: check for lead paint, the electrical, and the sewer line",
-    "Heavy fixer: may be hard to live in or finance while you work on it",
-    "May not qualify for FHA financing",
-    "Payment ~$2,265/mo: doable but tight"
-   ],
-   "rehab_tier": "heavy",
-   "market_value": 299294,
-   "arv": 393385,
-   "rehab_cost": 62590,
-   "selling_costs": 23603,
-   "buy_hold_costs": 8985,
-   "flip_profit": -1293,
-   "flip_roi_pct": -0.3,
-   "live_in_years": 3,
-   "live_in_value": 436153,
-   "live_in_gain": 38909,
-   "live_in_roi_pct": 43,
-   "max_offer": 298000,
-   "buy_closing": 8985,
-   "sale_costs": 26169,
-   "target_profit": 40000,
-   "monthly_payment": 2265,
-   "payment_level": "tight",
-   "down_pct": 0.06,
-   "pmi_monthly": 117,
-   "cash_needed": 89545,
-   "cash_ok": true,
-   "status": "pending",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 299500
     }
    ],
    "price_drop": 0
@@ -2400,7 +2319,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2484,7 +2403,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2647,7 +2566,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2807,7 +2726,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -2970,7 +2889,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3135,7 +3054,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3303,7 +3222,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -3630,7 +3549,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -3788,7 +3707,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -3869,7 +3788,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -3950,7 +3869,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4031,7 +3950,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -4437,7 +4356,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -4767,6 +4686,89 @@
    "price_drop": 0
   },
   {
+   "id": "153-e-600-n-lehi",
+   "address": "153 E 600 N",
+   "city": "Lehi",
+   "region": "North",
+   "price": 395000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 875,
+   "price_per_sqft": 451,
+   "lot_acres": 0.13,
+   "year_built": 1970,
+   "garage": false,
+   "hoa_monthly": 0,
+   "days_on_market": 78,
+   "url": "https://www.coldwellbankerhomes.com/ut/lehi/153-e-600-n/pid_74092069/",
+   "photo": "https://images-listings.century21.com/SL/21/89/19/1/_P/2189191_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 35,
+   "description": "Single Family rambler/ranch, 2 bed 1 bath, 875 sq ft on 0.13 acre. Renovated bathroom, updated kitchen, large backyard, three powered sheds, carport, no HOA.",
+   "mls": "2189191",
+   "source": "Coldwell Banker",
+   "stretch": true,
+   "fit_score": 37,
+   "score_breakdown": {
+    "profit": 5.8,
+    "affordability": 9.7,
+    "resale_layout": 5.2,
+    "value_vs_market": 0.0,
+    "condition": 10.0,
+    "price": 0.0,
+    "lot_garage": 1.5,
+    "hoa": 3.0,
+    "days_on_market": 2.0
+   },
+   "pros": [
+    "On market 78 days: room to negotiate",
+    "Offer $375k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates",
+    "Trim the fix-up by ~$4k to reach 15% down and lower PMI"
+   ],
+   "cons": [
+    "Stretch: $15k over your $380k target",
+    "$451/sqft is above the ~$309 Lehi median",
+    "Small: 875 sqft",
+    "No garage",
+    "Built 1970: check for lead paint, the electrical, and the sewer line",
+    "Thin profit: only ~$19k after fixing up and selling in 3 yrs",
+    "Payment ~$2,688/mo: doable but tight",
+    "2 bed / 1 bath: fewer buyers when you sell"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 270375,
+   "arv": 430000,
+   "rehab_cost": 21875,
+   "selling_costs": 25800,
+   "buy_hold_costs": 11850,
+   "flip_profit": -24525,
+   "flip_roi_pct": -5.7,
+   "live_in_years": 3,
+   "live_in_value": 476749,
+   "live_in_gain": 19419,
+   "live_in_roi_pct": 22,
+   "max_offer": 375000,
+   "buy_closing": 11850,
+   "sale_costs": 28605,
+   "target_profit": 40000,
+   "monthly_payment": 2688,
+   "payment_level": "tight",
+   "down_pct": 0.14,
+   "pmi_monthly": 108,
+   "cash_needed": 89025,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 395000
+    }
+   ],
+   "price_drop": 0
+  },
+  {
    "id": "55-n-jordon-river-way-saratoga-springs",
    "address": "55 N Jordon River Way",
    "city": "Saratoga Springs",
@@ -4840,7 +4842,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -5092,7 +5094,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -5173,7 +5175,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -5254,7 +5256,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-21",
    "price_history": [
     {
      "date": "2026-11-07",
