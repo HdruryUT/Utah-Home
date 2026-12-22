@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0723,
@@ -379,7 +379,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -636,7 +636,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -724,7 +724,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -960,7 +960,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1285,7 +1285,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1365,7 +1365,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2081,7 +2081,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2240,7 +2240,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2483,7 +2483,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2645,7 +2645,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2809,7 +2809,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2971,7 +2971,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3143,7 +3143,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3303,7 +3303,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -3385,7 +3385,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3468,7 +3468,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -4033,7 +4033,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -4118,7 +4118,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4274,7 +4274,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -4438,7 +4438,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4519,7 +4519,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -4599,88 +4599,11 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-12-06",
      "price": 375000
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "49-n-jordan-river-way-363-saratoga-springs",
-   "address": "49 N Jordan River Way #363",
-   "city": "Saratoga Springs",
-   "region": "North",
-   "price": 374990,
-   "beds": 2,
-   "baths": null,
-   "sqft": 1031,
-   "price_per_sqft": 364,
-   "lot_acres": null,
-   "year_built": null,
-   "garage": null,
-   "hoa_monthly": 0,
-   "days_on_market": null,
-   "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/49-n-jordan-river-way-363/pid_72176268/",
-   "photo": null,
-   "photo_count": null,
-   "description": "Under Contract.",
-   "mls": null,
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 37,
-   "score_breakdown": {
-    "profit": 6.5,
-    "affordability": 11.3,
-    "resale_layout": 5.2,
-    "value_vs_market": 0.0,
-    "condition": 10.0,
-    "price": 0.7,
-    "lot_garage": 0,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "Offer $357k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Trim the fix-up by ~$4k to reach 15% down and lower PMI"
-   ],
-   "cons": [
-    "$364/sqft is above the ~$280 Saratoga Springs median",
-    "Payment ~$2,558/mo: doable but tight",
-    "2 bed / 1 bath: fewer buyers when you sell"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 288680,
-   "arv": 416230,
-   "rehab_cost": 25775,
-   "selling_costs": 24974,
-   "buy_hold_costs": 11250,
-   "flip_profit": -20758,
-   "flip_roi_pct": -5.0,
-   "live_in_years": 3,
-   "live_in_value": 461482,
-   "live_in_gain": 21778,
-   "live_in_roi_pct": 24,
-   "max_offer": 357000,
-   "buy_closing": 11250,
-   "sale_costs": 27689,
-   "target_profit": 40000,
-   "monthly_payment": 2558,
-   "payment_level": "tight",
-   "down_pct": 0.14,
-   "pmi_monthly": 102,
-   "cash_needed": 89523,
-   "cash_ok": true,
-   "status": "pending",
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-19",
-   "price_history": [
-    {
-     "date": "2026-11-11",
-     "price": 374990
     }
    ],
    "price_drop": 0
@@ -4759,11 +4682,167 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-12-21",
      "price": 395000
+    }
+   ],
+   "price_drop": 0
+  },
+  {
+   "id": "49-n-jordan-river-way-363-saratoga-springs",
+   "address": "49 N Jordan River Way #363",
+   "city": "Saratoga Springs",
+   "region": "North",
+   "price": 374990,
+   "beds": 2,
+   "baths": null,
+   "sqft": 1031,
+   "price_per_sqft": 364,
+   "lot_acres": null,
+   "year_built": null,
+   "garage": null,
+   "hoa_monthly": 0,
+   "days_on_market": null,
+   "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/49-n-jordan-river-way-363/pid_72176268/",
+   "photo": null,
+   "photo_count": null,
+   "description": "Under Contract.",
+   "mls": null,
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 37,
+   "score_breakdown": {
+    "profit": 6.5,
+    "affordability": 11.3,
+    "resale_layout": 5.2,
+    "value_vs_market": 0.0,
+    "condition": 10.0,
+    "price": 0.7,
+    "lot_garage": 0,
+    "hoa": 3.0,
+    "days_on_market": 0
+   },
+   "pros": [
+    "Offer $357k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates",
+    "Trim the fix-up by ~$4k to reach 15% down and lower PMI"
+   ],
+   "cons": [
+    "$364/sqft is above the ~$280 Saratoga Springs median",
+    "Payment ~$2,558/mo: doable but tight",
+    "2 bed / 1 bath: fewer buyers when you sell"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 288680,
+   "arv": 416230,
+   "rehab_cost": 25775,
+   "selling_costs": 24974,
+   "buy_hold_costs": 11250,
+   "flip_profit": -20758,
+   "flip_roi_pct": -5.0,
+   "live_in_years": 3,
+   "live_in_value": 461482,
+   "live_in_gain": 21778,
+   "live_in_roi_pct": 24,
+   "max_offer": 357000,
+   "buy_closing": 11250,
+   "sale_costs": 27689,
+   "target_profit": 40000,
+   "monthly_payment": 2558,
+   "payment_level": "tight",
+   "down_pct": 0.14,
+   "pmi_monthly": 102,
+   "cash_needed": 89523,
+   "cash_ok": true,
+   "status": "pending",
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-12-22",
+   "price_history": [
+    {
+     "date": "2026-11-11",
+     "price": 374990
+    }
+   ],
+   "price_drop": 0
+  },
+  {
+   "id": "577-w-465-s-spanish-fork",
+   "address": "577 W 465 S",
+   "city": "Spanish Fork",
+   "region": "South",
+   "price": 384900,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1008,
+   "price_per_sqft": 382,
+   "lot_acres": 0.18,
+   "year_built": 2000,
+   "garage": true,
+   "hoa_monthly": 0,
+   "days_on_market": 0,
+   "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/577-w-465-s/pid_75176952/",
+   "photo": "https://images-listings.century21.com/SL/22/03/83/8/_P/2203838_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 0,
+   "description": "Single Family rambler/ranch, single-level home on a quiet Spanish Fork street with 3 bedrooms, 1 bath, 2-car garage. Recent HVAC and water heater upgrades; sprinkler system with secondary water.",
+   "mls": "2203838",
+   "source": "Coldwell Banker",
+   "stretch": true,
+   "fit_score": 37,
+   "score_breakdown": {
+    "profit": 1.5,
+    "affordability": 12.2,
+    "resale_layout": 11.2,
+    "value_vs_market": 0.0,
+    "condition": 4.5,
+    "price": 0.3,
+    "lot_garage": 4.0,
+    "hoa": 3.0,
+    "days_on_market": 0
+   },
+   "pros": [
+    "Has a garage",
+    "Offer $351k or less to clear ~$40k profit"
+   ],
+   "cons": [
+    "Stretch: $5k over your $380k target",
+    "$382/sqft is above the ~$284 Spanish Fork median",
+    "Only 1 bathroom: adding a second is a common value-add",
+    "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
+    "Already updated: little left for you to add value",
+    "Payment ~$2,484/mo: doable but tight"
+   ],
+   "rehab_tier": "light",
+   "market_value": 286272,
+   "arv": 394980,
+   "rehab_cost": 10080,
+   "selling_costs": 23699,
+   "buy_hold_costs": 11547,
+   "flip_profit": -35246,
+   "flip_roi_pct": -8.7,
+   "live_in_years": 3,
+   "live_in_value": 437921,
+   "live_in_gain": 5119,
+   "live_in_roi_pct": 6,
+   "max_offer": 351000,
+   "buy_closing": 11547,
+   "sale_costs": 26275,
+   "target_profit": 40000,
+   "monthly_payment": 2484,
+   "payment_level": "tight",
+   "down_pct": 0.175,
+   "pmi_monthly": 58,
+   "cash_needed": 88984,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 384900
     }
    ],
    "price_drop": 0
@@ -4928,7 +5007,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "price_history": [
     {
      "date": "2026-11-10",

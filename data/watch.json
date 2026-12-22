@@ -886,5 +886,11 @@
   "city": "Eagle Mountain",
   "price": 449900,
   "first_seen": "2026-12-19"
+ },
+ "/ut/springville/450-s-100-e/pid_74378766/": {
+  "address": "450 S 100 E",
+  "city": "Springville",
+  "price": 450000,
+  "first_seen": "2026-12-22"
  }
 }
