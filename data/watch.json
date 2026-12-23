@@ -892,5 +892,17 @@
   "city": "Springville",
   "price": 450000,
   "first_seen": "2026-12-22"
+ },
+ "/ut/santaquin/332-stone-dr/pid_73790952/": {
+  "address": "332 Stone Dr",
+  "city": "Santaquin",
+  "price": 425000,
+  "first_seen": "2026-12-23"
+ },
+ "/ut/orem/734-e-840-n/pid_73481577/": {
+  "address": "734 E 840 N",
+  "city": "Orem",
+  "price": 429000,
+  "first_seen": "2026-12-23"
  }
 }
