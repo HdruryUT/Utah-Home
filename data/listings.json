@@ -128,7 +128,7 @@
     "year_built": 1961
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -330,7 +330,7 @@
     "year_built": 1938
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -475,7 +475,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -577,7 +577,7 @@
     "year_built": 1957
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -643,7 +643,7 @@
     "year_built": 1914
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -855,7 +855,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -887,7 +887,7 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -920,7 +920,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -1458,7 +1458,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1497,7 +1497,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -1650,7 +1650,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/41-n-jordan-river-way-365/pid_72177617/"
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1737,7 +1737,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1904,26 +1904,36 @@
   "49-n-jordan-river-way-363-saratoga-springs": {
    "data": {
     "address": "49 N Jordan River Way #363",
+    "baths": 2.5,
     "beds": 2,
     "cb_url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/49-n-jordan-river-way-363/pid_72176268/",
     "city": "Saratoga Springs",
-    "description": "Under Contract.",
-    "price": 374990,
+    "days_on_market": 181,
+    "description": "Two-story energy-efficient home in the Wander community, about 1,033 sq ft, 2 bedrooms, up to 2.5 baths, modern kitchen with island, oversized 2-car garage, front porch and private balcony. Listing notes 4.75% fixed FHA financing with seller preferred lender.",
+    "garage": true,
+    "hoa_monthly": 144,
+    "mls": "2167745",
+    "price": 379990,
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1031,
-    "status": "pending",
-    "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/49-n-jordan-river-way-363/pid_72176268/"
+    "status": "active",
+    "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/49-n-jordan-river-way-363/pid_72176268/",
+    "year_built": 2026
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-11",
      "price": 374990
+    },
+    {
+     "date": "2026-12-24",
+     "price": 379990
     }
    ],
-   "status": "pending"
+   "status": "active"
   },
   "492-s-700-w-provo": {
    "data": {
@@ -2062,7 +2072,7 @@
     "year_built": 1918
    },
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -2095,7 +2105,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -2224,7 +2234,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -2287,7 +2297,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -2351,11 +2361,42 @@
     "year_built": 1916
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-11",
      "price": 369900
+    }
+   ],
+   "status": "active"
+  },
+  "681-w-100-n-provo": {
+   "data": {
+    "address": "681 W 100 N",
+    "baths": 2,
+    "beds": 3,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/provo/681-w-100-n/pid_75192387/",
+    "city": "Provo",
+    "description": "Single Family bungalow/cottage in central Provo, 3 bed, 1.5 bath, updates and upgraded appliances, carport (2 spaces). Dual-property opportunity: to be sold with the adjacent 92 N 700 W property. Near I-15, downtown, BYU.",
+    "garage": false,
+    "lot_acres": 0.08,
+    "mls": "2209309",
+    "photo": "https://images-listings.century21.com/SL/22/09/30/9/_P/2209309_P00.jpg?format=webp&quality=70&width=800",
+    "photo_count": 4,
+    "price": 395000,
+    "property_type": "single_family",
+    "source": "Coldwell Banker",
+    "sqft": 1124,
+    "status": "active",
+    "url": "https://www.coldwellbankerhomes.com/ut/provo/681-w-100-n/pid_75192387/",
+    "year_built": 1933
+   },
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 395000
     }
    ],
    "status": "active"
@@ -2449,7 +2490,7 @@
     "year_built": 1913
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -2518,7 +2559,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2615,7 +2656,7 @@
     "year_built": 1949
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2648,7 +2689,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2680,14 +2721,14 @@
     "year_built": 1950
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-12-11",
      "price": 389000
     }
    ],
-   "status": "active"
+   "status": "gone"
   },
   "855-w-1100-n-orem": {
    "data": {
@@ -2742,7 +2783,7 @@
     "year_built": 1940
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2779,7 +2820,7 @@
     "year_built": 1908
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2787,6 +2828,36 @@
     }
    ],
    "status": "pending"
+  },
+  "92-n-700-w-provo": {
+   "data": {
+    "address": "92 N 700 W",
+    "baths": 1,
+    "beds": 2,
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/provo/92-n-700-w/pid_75191699/",
+    "city": "Provo",
+    "description": "Single Family bungalow/cottage in central Provo, 2 bed, 1 bath rental with updated kitchen, new appliances, refreshed flooring. Dual-property opportunity: to be sold alongside the adjacent 681 W 100 N property. Buyer to verify all information.",
+    "lot_acres": 0.08,
+    "mls": "2209304",
+    "photo": "https://images-listings.century21.com/SL/22/09/30/4/_P/2209304_P00.jpg?format=webp&quality=70&width=800",
+    "photo_count": 6,
+    "price": 350000,
+    "property_type": "single_family",
+    "source": "Coldwell Banker",
+    "sqft": 755,
+    "status": "active",
+    "url": "https://www.coldwellbankerhomes.com/ut/provo/92-n-700-w/pid_75191699/",
+    "year_built": 1926
+   },
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 350000
+    }
+   ],
+   "status": "active"
   },
   "950-w-500-n-provo": {
    "data": {
@@ -3018,7 +3089,7 @@
     "year_built": 1950
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -3028,5 +3099,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }

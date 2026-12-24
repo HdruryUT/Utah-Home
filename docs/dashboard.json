@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0723,
@@ -464,7 +464,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -548,7 +548,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1048,7 +1048,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1371,7 +1371,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2087,7 +2087,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2246,7 +2246,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2325,7 +2325,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2572,7 +2572,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2651,7 +2651,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2815,7 +2815,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2977,7 +2977,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3228,7 +3228,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -3405,6 +3405,86 @@
    "price_drop": 5000
   },
   {
+   "id": "681-w-100-n-provo",
+   "address": "681 W 100 N",
+   "city": "Provo",
+   "region": "Central",
+   "price": 395000,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1124,
+   "price_per_sqft": 351,
+   "lot_acres": 0.08,
+   "year_built": 1933,
+   "garage": false,
+   "hoa_monthly": 0,
+   "days_on_market": null,
+   "url": "https://www.coldwellbankerhomes.com/ut/provo/681-w-100-n/pid_75192387/",
+   "photo": "https://images-listings.century21.com/SL/22/09/30/9/_P/2209309_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 4,
+   "description": "Single Family bungalow/cottage in central Provo, 3 bed, 1.5 bath, updates and upgraded appliances, carport (2 spaces). Dual-property opportunity: to be sold with the adjacent 92 N 700 W property. Near I-15, downtown, BYU.",
+   "mls": "2209309",
+   "source": "Coldwell Banker",
+   "stretch": true,
+   "fit_score": 44,
+   "score_breakdown": {
+    "profit": 7.1,
+    "affordability": 9.2,
+    "resale_layout": 15.0,
+    "value_vs_market": 0.0,
+    "condition": 10.0,
+    "price": 0.0,
+    "lot_garage": 0,
+    "hoa": 3.0,
+    "days_on_market": 0
+   },
+   "pros": [
+    "Offer $379k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates",
+    "3+ bed / 2 bath: the layout most buyers want when you sell"
+   ],
+   "cons": [
+    "Stretch: $15k over your $380k target",
+    "$351/sqft is above the ~$285 Provo median",
+    "Small lot: 0.08 ac",
+    "No garage",
+    "Built 1933: check for lead paint, the electrical, and the sewer line",
+    "Payment ~$2,731/mo: doable but tight"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 320340,
+   "arv": 439960,
+   "rehab_cost": 28100,
+   "selling_costs": 26398,
+   "buy_hold_costs": 11850,
+   "flip_profit": -21388,
+   "flip_roi_pct": -4.9,
+   "live_in_years": 3,
+   "live_in_value": 487792,
+   "live_in_gain": 23574,
+   "live_in_roi_pct": 26,
+   "max_offer": 379000,
+   "buy_closing": 11850,
+   "sale_costs": 29268,
+   "target_profit": 40000,
+   "monthly_payment": 2731,
+   "payment_level": "tight",
+   "down_pct": 0.125,
+   "pmi_monthly": 109,
+   "cash_needed": 89325,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 395000
+    }
+   ],
+   "price_drop": 0
+  },
+  {
    "id": "2035-e-weeping-willow-way-eagle-mountain",
    "address": "2035 E Weeping Willow Way",
    "city": "Eagle Mountain",
@@ -3474,7 +3554,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -3555,7 +3635,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -3713,92 +3793,11 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-12-17",
      "price": 379900
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "837-w-500-n-orem",
-   "address": "837 W 500 N",
-   "city": "Orem",
-   "region": "Central",
-   "price": 389000,
-   "beds": 3,
-   "baths": 1,
-   "sqft": 1045,
-   "price_per_sqft": 372,
-   "lot_acres": 0.18,
-   "year_built": 1950,
-   "garage": false,
-   "hoa_monthly": 0,
-   "days_on_market": 34,
-   "url": "https://www.coldwellbankerhomes.com/ut/orem/837-w-500-n/pid_74644208/",
-   "photo": "https://images-listings.century21.com/SL/21/95/04/3/_P/2195043_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 30,
-   "description": "Freshly painted 3-bed, 1-bath Orem home on a quiet street with fenced backyard. Kitchen updated a few years ago. Roof about 5 years old, HVAC replaced 2024, owned solar transfers to buyer.",
-   "mls": "2195043",
-   "source": "Coldwell Banker",
-   "stretch": true,
-   "fit_score": 43,
-   "score_breakdown": {
-    "profit": 6.7,
-    "affordability": 9.9,
-    "resale_layout": 11.2,
-    "value_vs_market": 0.0,
-    "condition": 10.0,
-    "price": 0.2,
-    "lot_garage": 1.5,
-    "hoa": 3.0,
-    "days_on_market": 1.0
-   },
-   "pros": [
-    "Solar panels",
-    "Offer $372k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Trim the fix-up by ~$8k to reach 15% down and lower PMI"
-   ],
-   "cons": [
-    "Stretch: $9k over your $380k target",
-    "$372/sqft is above the ~$278 Orem median",
-    "Only 1 bathroom: adding a second is a common value-add",
-    "No garage",
-    "Built 1950: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,677/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 290510,
-   "arv": 430800,
-   "rehab_cost": 26125,
-   "selling_costs": 25848,
-   "buy_hold_costs": 11670,
-   "flip_profit": -21843,
-   "flip_roi_pct": -5.1,
-   "live_in_years": 3,
-   "live_in_value": 477636,
-   "live_in_gain": 22183,
-   "live_in_roi_pct": 25,
-   "max_offer": 372000,
-   "buy_closing": 11670,
-   "sale_costs": 28658,
-   "target_profit": 40000,
-   "monthly_payment": 2677,
-   "payment_level": "tight",
-   "down_pct": 0.13,
-   "pmi_monthly": 107,
-   "cash_needed": 88365,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-21",
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "price": 389000
     }
    ],
    "price_drop": 0
@@ -3956,7 +3955,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -4039,7 +4038,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -4362,7 +4361,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -4525,7 +4524,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -4615,6 +4614,86 @@
    "price_drop": 0
   },
   {
+   "id": "92-n-700-w-provo",
+   "address": "92 N 700 W",
+   "city": "Provo",
+   "region": "Central",
+   "price": 350000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 755,
+   "price_per_sqft": 464,
+   "lot_acres": 0.08,
+   "year_built": 1926,
+   "garage": null,
+   "hoa_monthly": 0,
+   "days_on_market": null,
+   "url": "https://www.coldwellbankerhomes.com/ut/provo/92-n-700-w/pid_75191699/",
+   "photo": "https://images-listings.century21.com/SL/22/09/30/4/_P/2209304_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 6,
+   "description": "Single Family bungalow/cottage in central Provo, 2 bed, 1 bath rental with updated kitchen, new appliances, refreshed flooring. Dual-property opportunity: to be sold alongside the adjacent 681 W 100 N property. Buyer to verify all information.",
+   "mls": "2209304",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 39,
+   "score_breakdown": {
+    "profit": 5.1,
+    "affordability": 14.6,
+    "resale_layout": 5.2,
+    "value_vs_market": 0.0,
+    "condition": 10.0,
+    "price": 1.6,
+    "lot_garage": 0,
+    "hoa": 3.0,
+    "days_on_market": 0
+   },
+   "pros": [
+    "Offer $328k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates"
+   ],
+   "cons": [
+    "$464/sqft is above the ~$334 Provo median",
+    "Small: 755 sqft",
+    "Small lot: 0.08 ac",
+    "Built 1926: check for lead paint, the electrical, and the sewer line",
+    "Thin profit: only ~$17k after fixing up and selling in 3 yrs",
+    "Payment ~$2,282/mo: doable but tight",
+    "2 bed / 1 bath: fewer buyers when you sell"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 252170,
+   "arv": 380200,
+   "rehab_cost": 18875,
+   "selling_costs": 22812,
+   "buy_hold_costs": 10500,
+   "flip_profit": -21987,
+   "flip_roi_pct": -5.8,
+   "live_in_years": 3,
+   "live_in_value": 421535,
+   "live_in_gain": 16867,
+   "live_in_roi_pct": 19,
+   "max_offer": 328000,
+   "buy_closing": 10500,
+   "sale_costs": 25292,
+   "target_profit": 40000,
+   "monthly_payment": 2282,
+   "payment_level": "tight",
+   "down_pct": 0.17,
+   "pmi_monthly": 53,
+   "cash_needed": 88875,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 350000
+    }
+   ],
+   "price_drop": 0
+  },
+  {
    "id": "153-e-600-n-lehi",
    "address": "153 E 600 N",
    "city": "Lehi",
@@ -4698,83 +4777,6 @@
    "price_drop": 0
   },
   {
-   "id": "49-n-jordan-river-way-363-saratoga-springs",
-   "address": "49 N Jordan River Way #363",
-   "city": "Saratoga Springs",
-   "region": "North",
-   "price": 374990,
-   "beds": 2,
-   "baths": null,
-   "sqft": 1031,
-   "price_per_sqft": 364,
-   "lot_acres": null,
-   "year_built": null,
-   "garage": null,
-   "hoa_monthly": 0,
-   "days_on_market": null,
-   "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/49-n-jordan-river-way-363/pid_72176268/",
-   "photo": null,
-   "photo_count": null,
-   "description": "Under Contract.",
-   "mls": null,
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 37,
-   "score_breakdown": {
-    "profit": 6.5,
-    "affordability": 11.3,
-    "resale_layout": 5.2,
-    "value_vs_market": 0.0,
-    "condition": 10.0,
-    "price": 0.7,
-    "lot_garage": 0,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "Offer $357k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Trim the fix-up by ~$4k to reach 15% down and lower PMI"
-   ],
-   "cons": [
-    "$364/sqft is above the ~$280 Saratoga Springs median",
-    "Payment ~$2,558/mo: doable but tight",
-    "2 bed / 1 bath: fewer buyers when you sell"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 288680,
-   "arv": 416230,
-   "rehab_cost": 25775,
-   "selling_costs": 24974,
-   "buy_hold_costs": 11250,
-   "flip_profit": -20758,
-   "flip_roi_pct": -5.0,
-   "live_in_years": 3,
-   "live_in_value": 461482,
-   "live_in_gain": 21778,
-   "live_in_roi_pct": 24,
-   "max_offer": 357000,
-   "buy_closing": 11250,
-   "sale_costs": 27689,
-   "target_profit": 40000,
-   "monthly_payment": 2558,
-   "payment_level": "tight",
-   "down_pct": 0.14,
-   "pmi_monthly": 102,
-   "cash_needed": 89523,
-   "cash_ok": true,
-   "status": "pending",
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-22",
-   "price_history": [
-    {
-     "date": "2026-11-11",
-     "price": 374990
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "577-w-465-s-spanish-fork",
    "address": "577 W 465 S",
    "city": "Spanish Fork",
@@ -4844,7 +4846,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -4927,7 +4929,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -5179,11 +5181,94 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-10",
      "price": 364990
+    }
+   ],
+   "price_drop": 0
+  },
+  {
+   "id": "49-n-jordan-river-way-363-saratoga-springs",
+   "address": "49 N Jordan River Way #363",
+   "city": "Saratoga Springs",
+   "region": "North",
+   "price": 379990,
+   "beds": 2,
+   "baths": 2.5,
+   "sqft": 1031,
+   "price_per_sqft": 369,
+   "lot_acres": null,
+   "year_built": 2026,
+   "garage": true,
+   "hoa_monthly": 144,
+   "days_on_market": 181,
+   "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/49-n-jordan-river-way-363/pid_72176268/",
+   "photo": null,
+   "photo_count": null,
+   "description": "Two-story energy-efficient home in the Wander community, about 1,033 sq ft, 2 bedrooms, up to 2.5 baths, modern kitchen with island, oversized 2-car garage, front porch and private balcony. Listing notes 4.75% fixed FHA financing with seller preferred lender.",
+   "mls": "2167745",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 31,
+   "score_breakdown": {
+    "profit": 1.5,
+    "affordability": 10.8,
+    "resale_layout": 9.0,
+    "value_vs_market": 0.0,
+    "condition": 4.5,
+    "price": 0.5,
+    "lot_garage": 2.5,
+    "hoa": 0,
+    "days_on_market": 2.0
+   },
+   "pros": [
+    "Has a garage",
+    "Newer build (2026)",
+    "On market 181 days: room to negotiate",
+    "Offer $346k or less to clear ~$40k profit"
+   ],
+   "cons": [
+    "$369/sqft is above the ~$280 Saratoga Springs median",
+    "HOA $144/mo",
+    "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
+    "Payment ~$2,598/mo: doable but tight"
+   ],
+   "rehab_tier": "light",
+   "market_value": 288680,
+   "arv": 390300,
+   "rehab_cost": 10310,
+   "selling_costs": 23418,
+   "buy_hold_costs": 11400,
+   "flip_profit": -34818,
+   "flip_roi_pct": -8.7,
+   "live_in_years": 3,
+   "live_in_value": 432733,
+   "live_in_gain": 5069,
+   "live_in_roi_pct": 6,
+   "max_offer": 346000,
+   "buy_closing": 11400,
+   "sale_costs": 25964,
+   "target_profit": 40000,
+   "monthly_payment": 2598,
+   "payment_level": "tight",
+   "down_pct": 0.175,
+   "pmi_monthly": 57,
+   "cash_needed": 88208,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-12-24",
+   "price_history": [
+    {
+     "date": "2026-11-11",
+     "price": 374990
+    },
+    {
+     "date": "2026-12-24",
+     "price": 379990
     }
    ],
    "price_drop": 0
@@ -5260,7 +5345,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -5341,7 +5426,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "price_history": [
     {
      "date": "2026-11-07",

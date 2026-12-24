@@ -314,7 +314,7 @@
  "/ut/eagle-mountain/868-e-eden-st-1685/pid_72807149/": {
   "address": "868 E Eden St #1685",
   "city": "Eagle Mountain",
-  "price": 418990,
+  "price": 399990,
   "first_seen": "2026-11-16"
  },
  "/ut/eagle-mountain/4117-e-ofallons-way/pid_74788392/": {
@@ -614,7 +614,7 @@
  "/ut/eagle-mountain/932-e-eden-st-1693/pid_72417227/": {
   "address": "932 E Eden St #1693",
   "city": "Eagle Mountain",
-  "price": 419490,
+  "price": 399990,
   "first_seen": "2026-12-14"
  },
  "/ut/saratoga-springs/81-n-jordan-river-way/pid_74609853/": {
@@ -904,5 +904,41 @@
   "city": "Orem",
   "price": 429000,
   "first_seen": "2026-12-23"
+ },
+ "/ut/eagle-mountain/927-e-eden-st-6102/pid_75191363/": {
+  "address": "927 E Eden St #6102",
+  "city": "Eagle Mountain",
+  "price": 446360,
+  "first_seen": "2026-12-24"
+ },
+ "/ut/eagle-mountain/3849-n-christopher-street-lot-128/pid_75182624/": {
+  "address": "3849 N Christopher Street Lot #128",
+  "city": "Eagle Mountain",
+  "price": 448724,
+  "first_seen": "2026-12-24"
+ },
+ "/ut/saratoga-springs/3071-s-willow-dr/pid_75189945/": {
+  "address": "3071 S Willow Dr",
+  "city": "Saratoga Springs",
+  "price": 449900,
+  "first_seen": "2026-12-24"
+ },
+ "/ut/santaquin/109-w-930-n/pid_72686439/": {
+  "address": "109 W 930 N",
+  "city": "Santaquin",
+  "price": 399900,
+  "first_seen": "2026-12-24"
+ },
+ "/ut/saratoga-springs/37-jordan-river-way-366/pid_72201488/": {
+  "address": "37 Jordan River Way #366",
+  "city": "Saratoga Springs",
+  "price": 399990,
+  "first_seen": "2026-12-24"
+ },
+ "/ut/orem/127-w-1200-n/pid_71955649/": {
+  "address": "127 W 1200 N",
+  "city": "Orem",
+  "price": 399801,
+  "first_seen": "2026-12-24"
  }
 }
