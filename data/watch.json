@@ -940,5 +940,23 @@
   "city": "Orem",
   "price": 399801,
   "first_seen": "2026-12-24"
+ },
+ "/ut/spanish-fork/788-n-600-e/pid_75195997/": {
+  "address": "788 N 600 E",
+  "city": "Spanish Fork",
+  "price": 430000,
+  "first_seen": "2026-12-25"
+ },
+ "/ut/orem/855-w-1100-n/pid_75004959/": {
+  "address": "855 W 1100 N",
+  "city": "Orem",
+  "price": 399900,
+  "first_seen": "2026-12-25"
+ },
+ "/ut/payson/742-w-400-s/pid_69680488/": {
+  "address": "742 W 400 S",
+  "city": "Payson",
+  "price": 409000,
+  "first_seen": "2026-12-25"
  }
 }

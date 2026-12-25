@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0723,
@@ -135,7 +135,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-09",
@@ -299,7 +299,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -307,90 +307,6 @@
     }
    ],
    "price_drop": 0
-  },
-  {
-   "id": "456-e-400-s-provo",
-   "address": "456 E 400 S",
-   "city": "Provo",
-   "region": "Central",
-   "price": 283000,
-   "beds": 2,
-   "baths": 1,
-   "sqft": 1218,
-   "price_per_sqft": 232,
-   "lot_acres": 0.14,
-   "year_built": 1894,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": 39,
-   "url": "https://www.coldwellbankerhomes.com/ut/provo/456-e-400-s/pid_74211275/",
-   "photo": "https://images-listings.century21.com/SL/21/90/53/6/_P/2190536_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 24,
-   "description": "1894 single-story Provo home marketed for restoration; original hardwood floors, 11-foot ceilings, new asphalt roof, carport, near FrontRunner and BYU.",
-   "mls": "2190536",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 74,
-   "score_breakdown": {
-    "profit": 21.1,
-    "affordability": 15.0,
-    "resale_layout": 5.2,
-    "value_vs_market": 10.7,
-    "condition": 10.0,
-    "price": 3.9,
-    "lot_garage": 4.0,
-    "hoa": 3.0,
-    "days_on_market": 1.0
-   },
-   "pros": [
-    "$232/sqft vs ~$276 Provo median (16% below)",
-    "Has a garage",
-    "Price dropped $22k",
-    "Strong profit potential: ~$70k after fixing up and selling in 3 yrs",
-    "Clears ~$40k profit even at asking price",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Payment ~$1,848/mo: comfortable for your budget"
-   ],
-   "cons": [
-    "Built 1894: check for lead paint, the electrical, and the sewer line",
-    "2 bed / 1 bath: fewer buyers when you sell"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 336168,
-   "arv": 376508,
-   "rehab_cost": 30450,
-   "selling_costs": 22590,
-   "buy_hold_costs": 8490,
-   "flip_profit": 31978,
-   "flip_roi_pct": 9.9,
-   "live_in_years": 3,
-   "live_in_value": 417441,
-   "live_in_gain": 70455,
-   "live_in_roi_pct": 78,
-   "max_offer": 313000,
-   "buy_closing": 8490,
-   "sale_costs": 25046,
-   "target_profit": 40000,
-   "monthly_payment": 1848,
-   "payment_level": "comfortable",
-   "down_pct": 0.18,
-   "pmi_monthly": 43,
-   "cash_needed": 89880,
-   "cash_ok": true,
-   "status": "pending",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 305000
-    },
-    {
-     "date": "2026-11-19",
-     "price": 283000
-    }
-   ],
-   "price_drop": 22000
   },
   {
    "id": "208-n-600-e-spanish-fork",
@@ -636,7 +552,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -801,7 +717,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1291,7 +1207,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1688,7 +1604,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -1860,83 +1776,6 @@
     {
      "date": "2026-12-13",
      "price": 389900
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "18534-wilson-ave-eagle-mountain",
-   "address": "18534 Wilson Ave",
-   "city": "Eagle Mountain",
-   "region": "North",
-   "price": 369900,
-   "beds": 3,
-   "baths": 3,
-   "sqft": 1824,
-   "price_per_sqft": 203,
-   "lot_acres": null,
-   "year_built": null,
-   "garage": null,
-   "hoa_monthly": 0,
-   "days_on_market": null,
-   "url": "https://www.century21.com/homes/detail/ut/eagle-mountain/18534-wilson-ave/lid-P00800000HIxycfhqgTzkVVM2E5zctrN4k6QFNSU",
-   "photo": "https://images-listings.century21.com/SL/21/91/68/2/_P/2191682_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 30,
-   "description": null,
-   "mls": "2191682",
-   "source": "Century21",
-   "stretch": false,
-   "fit_score": 54,
-   "score_breakdown": {
-    "profit": 10.5,
-    "affordability": 9.7,
-    "resale_layout": 15.0,
-    "value_vs_market": 5.3,
-    "condition": 10.0,
-    "price": 0.9,
-    "lot_garage": 0,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "Roomy: 1,824 sqft",
-    "Offer $365k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Trim the fix-up by ~$4k to reach 10% down and lower PMI",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "Payment ~$2,690/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 361152,
-   "arv": 442860,
-   "rehab_cost": 45600,
-   "selling_costs": 26572,
-   "buy_hold_costs": 11097,
-   "flip_profit": -10309,
-   "flip_roi_pct": -2.4,
-   "live_in_years": 3,
-   "live_in_value": 491007,
-   "live_in_gain": 34949,
-   "live_in_roi_pct": 39,
-   "max_offer": 365000,
-   "buy_closing": 11097,
-   "sale_costs": 29460,
-   "target_profit": 40000,
-   "monthly_payment": 2690,
-   "payment_level": "tight",
-   "down_pct": 0.09,
-   "pmi_monthly": 140,
-   "cash_needed": 89988,
-   "cash_ok": true,
-   "status": "pending",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-15",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 369900
     }
    ],
    "price_drop": 0
@@ -2167,7 +2006,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -2489,7 +2328,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3149,7 +2988,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3309,7 +3148,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -3391,7 +3230,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3475,7 +3314,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -3793,7 +3632,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -4123,7 +3962,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4279,7 +4118,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -4443,7 +4282,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4604,7 +4443,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-06",
@@ -4684,7 +4523,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -4767,7 +4606,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -4846,7 +4685,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -4943,92 +4782,6 @@
    "price_drop": 10000
   },
   {
-   "id": "1660-n-500-w-lehi",
-   "address": "1660 N 500 W",
-   "city": "Lehi",
-   "region": "North",
-   "price": 319900,
-   "beds": 2,
-   "baths": 1,
-   "sqft": 702,
-   "price_per_sqft": 456,
-   "lot_acres": 0.07,
-   "year_built": 1947,
-   "garage": false,
-   "hoa_monthly": 0,
-   "days_on_market": 146,
-   "url": "https://www.coldwellbankerhomes.com/ut/lehi/1660-n-500-w/pid_72686440/",
-   "photo": "https://images-listings.century21.com/SL/21/74/07/1/_P/2174071_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 15,
-   "description": "Single Family 1947 brick bungalow, no HOA. New HVAC, appliances, cabinets, quartz counters, LVP flooring, newer roof. Seller financing offered with $75K down.",
-   "mls": "2174071",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 34,
-   "score_breakdown": {
-    "profit": 1.3,
-    "affordability": 15.0,
-    "resale_layout": 5.2,
-    "value_vs_market": 0.0,
-    "condition": 4.5,
-    "price": 2.6,
-    "lot_garage": 0,
-    "hoa": 3.0,
-    "days_on_market": 2.0
-   },
-   "pros": [
-    "On market 146 days: room to negotiate",
-    "Seller may offer financing",
-    "Payment ~$1,982/mo: comfortable for your budget"
-   ],
-   "cons": [
-    "$456/sqft is above the ~$337 Lehi median",
-    "Small: 702 sqft",
-    "Small lot: 0.07 ac",
-    "No garage",
-    "Built 1947: check for lead paint, the electrical, and the sewer line",
-    "Thin profit: only ~$4k after fixing up and selling in 3 yrs",
-    "Already updated: little left for you to add value",
-    "2 bed / 1 bath: fewer buyers when you sell"
-   ],
-   "rehab_tier": "light",
-   "market_value": 236574,
-   "arv": 326920,
-   "rehab_cost": 7020,
-   "selling_costs": 19615,
-   "buy_hold_costs": 9597,
-   "flip_profit": -29212,
-   "flip_roi_pct": -8.7,
-   "live_in_years": 3,
-   "live_in_value": 362462,
-   "live_in_gain": 4197,
-   "live_in_roi_pct": 5,
-   "max_offer": 285000,
-   "buy_closing": 9597,
-   "sale_costs": 21748,
-   "target_profit": 40000,
-   "monthly_payment": 1982,
-   "payment_level": "comfortable",
-   "down_pct": 0.2,
-   "pmi_monthly": 0,
-   "cash_needed": 80597,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-12-22",
-   "price_history": [
-    {
-     "date": "2026-11-10",
-     "price": 299900
-    },
-    {
-     "date": "2026-12-17",
-     "price": 319900
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "130-n-provo-river-rd-241-saratoga-springs",
    "address": "130 N Provo River Rd #241",
    "city": "Saratoga Springs",
@@ -5100,7 +4853,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-12",
