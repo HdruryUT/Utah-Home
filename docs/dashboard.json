@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "plan": {
   "closing_cost_pct": 0.03,
-  "mortgage_rate": 0.0723,
-  "mortgage_rate_as_of": "2026-12-10",
+  "mortgage_rate": 0.0721,
+  "mortgage_rate_as_of": "2026-12-24",
   "min_down_pct": 0.03,
   "max_down_pct": 0.2,
   "pmi_tiers": [
@@ -90,7 +90,7 @@
    "fit_score": 87,
    "score_breakdown": {
     "profit": 30.0,
-    "affordability": 11.6,
+    "affordability": 11.7,
     "resale_layout": 15.0,
     "value_vs_market": 13.8,
     "condition": 10.0,
@@ -109,7 +109,7 @@
    ],
    "cons": [
     "No garage",
-    "Payment ~$2,532/mo: doable but tight"
+    "Payment ~$2,527/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 458790,
@@ -127,7 +127,7 @@
    "buy_closing": 10200,
    "sale_costs": 34183,
    "target_profit": 40000,
-   "monthly_payment": 2532,
+   "monthly_payment": 2527,
    "payment_level": "tight",
    "down_pct": 0.07,
    "pmi_monthly": 132,
@@ -191,7 +191,7 @@
    "cons": [
     "Only 1 bathroom: adding a second is a common value-add",
     "Built 1941: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,461/mo: doable but tight"
+    "Payment ~$2,457/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 401336,
@@ -209,7 +209,7 @@
    "buy_closing": 10350,
    "sale_costs": 29902,
    "target_profit": 40000,
-   "monthly_payment": 2461,
+   "monthly_payment": 2457,
    "payment_level": "tight",
    "down_pct": 0.1,
    "pmi_monthly": 98,
@@ -251,7 +251,7 @@
    "fit_score": 75,
    "score_breakdown": {
     "profit": 26.6,
-    "affordability": 11.4,
+    "affordability": 11.5,
     "resale_layout": 15.0,
     "value_vs_market": 9.7,
     "condition": 4.5,
@@ -273,7 +273,7 @@
    ],
    "cons": [
     "Already updated: little left for you to add value",
-    "Payment ~$2,545/mo: doable but tight"
+    "Payment ~$2,540/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 427632,
@@ -291,7 +291,7 @@
    "buy_closing": 11250,
    "sale_costs": 31861,
    "target_profit": 40000,
-   "monthly_payment": 2545,
+   "monthly_payment": 2540,
    "payment_level": "tight",
    "down_pct": 0.145,
    "pmi_monthly": 102,
@@ -333,7 +333,7 @@
    "fit_score": 73,
    "score_breakdown": {
     "profit": 26.2,
-    "affordability": 12.8,
+    "affordability": 12.9,
     "resale_layout": 11.2,
     "value_vs_market": 9.4,
     "condition": 4.5,
@@ -354,7 +354,7 @@
     "Only 1 bathroom: adding a second is a common value-add",
     "Built 1934: check for lead paint, the electrical, and the sewer line",
     "Already updated: little left for you to add value",
-    "Payment ~$2,431/mo: doable but tight"
+    "Payment ~$2,427/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 417560,
@@ -372,7 +372,7 @@
    "buy_closing": 11097,
    "sale_costs": 31111,
    "target_profit": 40000,
-   "monthly_payment": 2431,
+   "monthly_payment": 2427,
    "payment_level": "tight",
    "down_pct": 0.16,
    "pmi_monthly": 57,
@@ -380,7 +380,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -414,7 +414,7 @@
    "fit_score": 73,
    "score_breakdown": {
     "profit": 18.9,
-    "affordability": 10.5,
+    "affordability": 10.6,
     "resale_layout": 15.0,
     "value_vs_market": 9.7,
     "condition": 10.0,
@@ -438,7 +438,7 @@
    ],
    "cons": [
     "Built 1951: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,622/mo: doable but tight"
+    "Payment ~$2,617/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 411212,
@@ -456,7 +456,7 @@
    "buy_closing": 10800,
    "sale_costs": 30638,
    "target_profit": 40000,
-   "monthly_payment": 2622,
+   "monthly_payment": 2617,
    "payment_level": "tight",
    "down_pct": 0.09,
    "pmi_monthly": 136,
@@ -464,7 +464,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -506,7 +506,7 @@
    "fit_score": 69,
    "score_breakdown": {
     "profit": 18.5,
-    "affordability": 8.4,
+    "affordability": 8.5,
     "resale_layout": 15.0,
     "value_vs_market": 9.5,
     "condition": 10.0,
@@ -526,7 +526,7 @@
     "3+ bed / 2 bath: the layout most buyers want when you sell"
    ],
    "cons": [
-    "Payment ~$2,795/mo: likely more than you'd want to carry"
+    "Payment ~$2,790/mo: likely more than you'd want to carry"
    ],
    "rehab_tier": "medium",
    "market_value": 429660,
@@ -544,7 +544,7 @@
    "buy_closing": 11370,
    "sale_costs": 32012,
    "target_profit": 40000,
-   "monthly_payment": 2795,
+   "monthly_payment": 2790,
    "payment_level": "high",
    "down_pct": 0.075,
    "pmi_monthly": 146,
@@ -609,7 +609,7 @@
     "Big lot: 0.50 ac",
     "Offer $274k or less to clear ~$40k profit",
     "Dated but livable: room to add value with cosmetic updates",
-    "Payment ~$1,917/mo: comfortable for your budget",
+    "Payment ~$1,914/mo: comfortable for your budget",
     "Trim the fix-up by ~$4k to reach 15% down and lower PMI"
    ],
    "cons": [
@@ -632,7 +632,7 @@
    "buy_closing": 8250,
    "sale_costs": 23421,
    "target_profit": 40000,
-   "monthly_payment": 1917,
+   "monthly_payment": 1914,
    "payment_level": "comfortable",
    "down_pct": 0.135,
    "pmi_monthly": 75,
@@ -691,7 +691,7 @@
     "3+ bed / 2 bath: the layout most buyers want when you sell"
    ],
    "cons": [
-    "Payment ~$2,676/mo: doable but tight"
+    "Payment ~$2,671/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 408804,
@@ -709,7 +709,7 @@
    "buy_closing": 10920,
    "sale_costs": 30458,
    "target_profit": 40000,
-   "monthly_payment": 2676,
+   "monthly_payment": 2671,
    "payment_level": "tight",
    "down_pct": 0.08,
    "pmi_monthly": 140,
@@ -765,7 +765,7 @@
     "On market 91 days: room to negotiate",
     "Price dropped $15k",
     "Clears ~$40k profit even at asking price",
-    "Payment ~$2,100/mo: comfortable for your budget"
+    "Payment ~$2,096/mo: comfortable for your budget"
    ],
    "cons": [
     "Only 1 bathroom: adding a second is a common value-add",
@@ -789,7 +789,7 @@
    "buy_closing": 8250,
    "sale_costs": 24934,
    "target_profit": 40000,
-   "monthly_payment": 2100,
+   "monthly_payment": 2096,
    "payment_level": "comfortable",
    "down_pct": 0.055,
    "pmi_monthly": 108,
@@ -856,7 +856,7 @@
    "cons": [
     "Only 1 bathroom: adding a second is a common value-add",
     "Built 1903: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,690/mo: doable but tight"
+    "Payment ~$2,686/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 405000,
@@ -874,7 +874,7 @@
    "buy_closing": 11097,
    "sale_costs": 30175,
    "target_profit": 40000,
-   "monthly_payment": 2690,
+   "monthly_payment": 2686,
    "payment_level": "tight",
    "down_pct": 0.09,
    "pmi_monthly": 140,
@@ -937,7 +937,7 @@
     "Stretch: $5k over your $380k target",
     "Built 1961: check for lead paint, the electrical, and the sewer line",
     "Heavy fixer: may be hard to live in or finance while you work on it",
-    "Payment ~$3,009/mo: likely more than you'd want to carry",
+    "Payment ~$3,004/mo: likely more than you'd want to carry",
     "Needs ~$213k cash to buy and fix: more than your cash budget"
    ],
    "rehab_tier": "heavy",
@@ -956,7 +956,7 @@
    "buy_closing": 11550,
    "sale_costs": 40978,
    "target_profit": 40000,
-   "monthly_payment": 3009,
+   "monthly_payment": 3004,
    "payment_level": "high",
    "down_pct": 0.03,
    "pmi_monthly": 202,
@@ -964,7 +964,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1019,7 +1019,7 @@
     "Has a garage",
     "On market 84 days: room to negotiate",
     "Offer $263k or less to clear ~$40k profit",
-    "Payment ~$1,989/mo: comfortable for your budget"
+    "Payment ~$1,986/mo: comfortable for your budget"
    ],
    "cons": [
     "Heavy fixer: may be hard to live in or finance while you work on it"
@@ -1040,7 +1040,7 @@
    "buy_closing": 7950,
    "sale_costs": 23759,
    "target_profit": 40000,
-   "monthly_payment": 1989,
+   "monthly_payment": 1986,
    "payment_level": "comfortable",
    "down_pct": 0.075,
    "pmi_monthly": 102,
@@ -1048,7 +1048,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1082,7 +1082,7 @@
    "fit_score": 59,
    "score_breakdown": {
     "profit": 14.3,
-    "affordability": 7.6,
+    "affordability": 7.7,
     "resale_layout": 11.2,
     "value_vs_market": 8.8,
     "condition": 10.0,
@@ -1101,7 +1101,7 @@
     "Stretch: $5k over your $380k target",
     "Only 1 bathroom: adding a second is a common value-add",
     "Built 1974: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,865/mo: likely more than you'd want to carry"
+    "Payment ~$2,860/mo: likely more than you'd want to carry"
    ],
    "rehab_tier": "medium",
    "market_value": 425340,
@@ -1119,7 +1119,7 @@
    "buy_closing": 11550,
    "sale_costs": 31690,
    "target_profit": 40000,
-   "monthly_payment": 2865,
+   "monthly_payment": 2860,
    "payment_level": "high",
    "down_pct": 0.065,
    "pmi_monthly": 150,
@@ -1127,7 +1127,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1161,7 +1161,7 @@
    "fit_score": 58,
    "score_breakdown": {
     "profit": 17.6,
-    "affordability": 3.9,
+    "affordability": 4.0,
     "resale_layout": 15.0,
     "value_vs_market": 9.4,
     "condition": 3.5,
@@ -1180,7 +1180,7 @@
    "cons": [
     "Built 1967: check for lead paint, the electrical, and the sewer line",
     "Heavy fixer: may be hard to live in or finance while you work on it",
-    "Payment ~$2,671/mo: doable but tight",
+    "Payment ~$2,667/mo: doable but tight",
     "Needs ~$117k cash to buy and fix: more than your cash budget"
    ],
    "rehab_tier": "heavy",
@@ -1199,7 +1199,7 @@
    "buy_closing": 10200,
    "sale_costs": 32277,
    "target_profit": 40000,
-   "monthly_payment": 2671,
+   "monthly_payment": 2667,
    "payment_level": "tight",
    "down_pct": 0.03,
    "pmi_monthly": 179,
@@ -1241,7 +1241,7 @@
    "fit_score": 58,
    "score_breakdown": {
     "profit": 9.8,
-    "affordability": 9.8,
+    "affordability": 9.9,
     "resale_layout": 15.0,
     "value_vs_market": 6.4,
     "condition": 10.0,
@@ -1261,7 +1261,7 @@
    ],
    "cons": [
     "Built 1940: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,678/mo: doable but tight"
+    "Payment ~$2,673/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 375180,
@@ -1279,7 +1279,7 @@
    "buy_closing": 11100,
    "sale_costs": 29110,
    "target_profit": 40000,
-   "monthly_payment": 2678,
+   "monthly_payment": 2673,
    "payment_level": "tight",
    "down_pct": 0.095,
    "pmi_monthly": 140,
@@ -1342,7 +1342,7 @@
    "cons": [
     "HOA $76/mo",
     "Already updated: little left for you to add value",
-    "Payment ~$2,451/mo: doable but tight"
+    "Payment ~$2,447/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 371280,
@@ -1360,7 +1360,7 @@
    "buy_closing": 10950,
    "sale_costs": 27663,
    "target_profit": 40000,
-   "monthly_payment": 2451,
+   "monthly_payment": 2447,
    "payment_level": "tight",
    "down_pct": 0.17,
    "pmi_monthly": 56,
@@ -1376,6 +1376,90 @@
     }
    ],
    "price_drop": 0
+  },
+  {
+   "id": "190-w-600-n-lehi",
+   "address": "190 W 600 N",
+   "city": "Lehi",
+   "region": "North",
+   "price": 349900,
+   "beds": 4,
+   "baths": 1,
+   "sqft": 1221,
+   "price_per_sqft": 287,
+   "lot_acres": 0.15,
+   "year_built": 1934,
+   "garage": false,
+   "hoa_monthly": 0,
+   "days_on_market": 86,
+   "url": "https://www.coldwellbankerhomes.com/ut/lehi/190-w-600-n/pid_73615098/",
+   "photo": "https://images-listings.century21.com/SL/21/84/19/0/_P/2184190_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 29,
+   "description": "Price reduced to $349,900 on a vacant, vintage home in central Lehi, offered as a renovation or investment opportunity. Corner lot with mature trees, covered front porch, original built-in kitchen cabinets, basement with laundry and storage. A lot line adjustment is pending. Marketed as 3 bedrooms, county records show 4.",
+   "mls": "2184190",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 56,
+   "score_breakdown": {
+    "profit": 7.4,
+    "affordability": 13.2,
+    "resale_layout": 12.8,
+    "value_vs_market": 4.2,
+    "condition": 10.0,
+    "price": 1.6,
+    "lot_garage": 1.5,
+    "hoa": 3.0,
+    "days_on_market": 2.0
+   },
+   "pros": [
+    "On market 86 days: room to negotiate",
+    "Price dropped $25k",
+    "Offer $335k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates",
+    "Trim the fix-up by ~$5k to reach 15% down and lower PMI"
+   ],
+   "cons": [
+    "Only 1 bathroom: adding a second is a common value-add",
+    "No garage",
+    "Built 1934: check for lead paint, the electrical, and the sewer line",
+    "Payment ~$2,403/mo: doable but tight"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 329670,
+   "arv": 398740,
+   "rehab_cost": 30525,
+   "selling_costs": 23924,
+   "buy_hold_costs": 10497,
+   "flip_profit": -16106,
+   "flip_roi_pct": -4.1,
+   "live_in_years": 3,
+   "live_in_value": 442090,
+   "live_in_gain": 24643,
+   "live_in_roi_pct": 28,
+   "max_offer": 335000,
+   "buy_closing": 10497,
+   "sale_costs": 26525,
+   "target_profit": 40000,
+   "monthly_payment": 2403,
+   "payment_level": "tight",
+   "down_pct": 0.135,
+   "pmi_monthly": 96,
+   "cash_needed": 88258,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-11-09",
+   "last_seen": "2026-12-26",
+   "price_history": [
+    {
+     "date": "2026-11-09",
+     "price": 375000
+    },
+    {
+     "date": "2026-12-05",
+     "price": 349900
+    }
+   ],
+   "price_drop": 25100
   },
   {
    "id": "314-n-100-w-payson",
@@ -1421,7 +1505,7 @@
    "cons": [
     "No garage",
     "Built 1913: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,682/mo: doable but tight"
+    "Payment ~$2,678/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 355580,
@@ -1439,7 +1523,7 @@
    "buy_closing": 11385,
    "sale_costs": 29359,
    "target_profit": 40000,
-   "monthly_payment": 2682,
+   "monthly_payment": 2678,
    "payment_level": "tight",
    "down_pct": 0.105,
    "pmi_monthly": 108,
@@ -1447,7 +1531,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1494,7 +1578,7 @@
     "Seller may offer financing",
     "Offer $302k or less to clear ~$40k profit",
     "Dated but livable: room to add value with cosmetic updates",
-    "Payment ~$2,107/mo: comfortable for your budget",
+    "Payment ~$2,103/mo: comfortable for your budget",
     "3+ bed / 2 bath: the layout most buyers want when you sell"
    ],
    "cons": [
@@ -1517,7 +1601,7 @@
    "buy_closing": 9597,
    "sale_costs": 24154,
    "target_profit": 40000,
-   "monthly_payment": 2107,
+   "monthly_payment": 2103,
    "payment_level": "comfortable",
    "down_pct": 0.165,
    "pmi_monthly": 49,
@@ -1559,7 +1643,7 @@
    "fit_score": 56,
    "score_breakdown": {
     "profit": 13.5,
-    "affordability": 11.5,
+    "affordability": 11.6,
     "resale_layout": 15.0,
     "value_vs_market": 6.6,
     "condition": 4.5,
@@ -1578,7 +1662,7 @@
     "No garage",
     "Built 1951: check for lead paint, the electrical, and the sewer line",
     "Already updated: little left for you to add value",
-    "Payment ~$2,539/mo: doable but tight"
+    "Payment ~$2,534/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 392964,
@@ -1596,7 +1680,7 @@
    "buy_closing": 11550,
    "sale_costs": 29278,
    "target_profit": 40000,
-   "monthly_payment": 2539,
+   "monthly_payment": 2534,
    "payment_level": "tight",
    "down_pct": 0.155,
    "pmi_monthly": 60,
@@ -1612,90 +1696,6 @@
     }
    ],
    "price_drop": 0
-  },
-  {
-   "id": "190-w-600-n-lehi",
-   "address": "190 W 600 N",
-   "city": "Lehi",
-   "region": "North",
-   "price": 349900,
-   "beds": 4,
-   "baths": 1,
-   "sqft": 1221,
-   "price_per_sqft": 287,
-   "lot_acres": 0.15,
-   "year_built": 1934,
-   "garage": false,
-   "hoa_monthly": 0,
-   "days_on_market": 86,
-   "url": "https://www.coldwellbankerhomes.com/ut/lehi/190-w-600-n/pid_73615098/",
-   "photo": "https://images-listings.century21.com/SL/21/84/19/0/_P/2184190_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 29,
-   "description": "Price reduced to $349,900 on a vacant, vintage home in central Lehi, offered as a renovation or investment opportunity. Corner lot with mature trees, covered front porch, original built-in kitchen cabinets, basement with laundry and storage. A lot line adjustment is pending. Marketed as 3 bedrooms, county records show 4.",
-   "mls": "2184190",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 55,
-   "score_breakdown": {
-    "profit": 7.4,
-    "affordability": 13.1,
-    "resale_layout": 12.8,
-    "value_vs_market": 4.2,
-    "condition": 10.0,
-    "price": 1.6,
-    "lot_garage": 1.5,
-    "hoa": 3.0,
-    "days_on_market": 2.0
-   },
-   "pros": [
-    "On market 86 days: room to negotiate",
-    "Price dropped $25k",
-    "Offer $335k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Trim the fix-up by ~$5k to reach 15% down and lower PMI"
-   ],
-   "cons": [
-    "Only 1 bathroom: adding a second is a common value-add",
-    "No garage",
-    "Built 1934: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,407/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 329670,
-   "arv": 398740,
-   "rehab_cost": 30525,
-   "selling_costs": 23924,
-   "buy_hold_costs": 10497,
-   "flip_profit": -16106,
-   "flip_roi_pct": -4.1,
-   "live_in_years": 3,
-   "live_in_value": 442090,
-   "live_in_gain": 24643,
-   "live_in_roi_pct": 28,
-   "max_offer": 335000,
-   "buy_closing": 10497,
-   "sale_costs": 26525,
-   "target_profit": 40000,
-   "monthly_payment": 2407,
-   "payment_level": "tight",
-   "down_pct": 0.135,
-   "pmi_monthly": 96,
-   "cash_needed": 88258,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-09",
-   "last_seen": "2026-12-23",
-   "price_history": [
-    {
-     "date": "2026-11-09",
-     "price": 375000
-    },
-    {
-     "date": "2026-12-05",
-     "price": 349900
-    }
-   ],
-   "price_drop": 25100
   },
   {
    "id": "7065-n-cherokee-st-eagle-mountain",
@@ -1722,7 +1722,7 @@
    "fit_score": 55,
    "score_breakdown": {
     "profit": 12.5,
-    "affordability": 6.8,
+    "affordability": 6.9,
     "resale_layout": 15.0,
     "value_vs_market": 7.2,
     "condition": 10.0,
@@ -1745,7 +1745,7 @@
    "cons": [
     "Stretch: $10k over your $380k target",
     "Short sale: needs bank approval, which can take months",
-    "Payment ~$2,928/mo: likely more than you'd want to carry"
+    "Payment ~$2,923/mo: likely more than you'd want to carry"
    ],
    "rehab_tier": "medium",
    "market_value": 405711,
@@ -1763,7 +1763,7 @@
    "buy_closing": 11697,
    "sale_costs": 31837,
    "target_profit": 40000,
-   "monthly_payment": 2928,
+   "monthly_payment": 2923,
    "payment_level": "high",
    "down_pct": 0.055,
    "pmi_monthly": 154,
@@ -1771,7 +1771,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -1817,10 +1817,10 @@
    "pros": [
     "Offer $319k or less to clear ~$40k profit",
     "Dated but livable: room to add value with cosmetic updates",
+    "Payment ~$2,249/mo: comfortable for your budget",
     "Trim the fix-up by ~$2k to reach 15% down and lower PMI"
    ],
    "cons": [
-    "Payment ~$2,253/mo: doable but tight",
     "2 bed / 1 bath: fewer buyers when you sell"
    ],
    "rehab_tier": "medium",
@@ -1839,8 +1839,8 @@
    "buy_closing": 9897,
    "sale_costs": 25555,
    "target_profit": 40000,
-   "monthly_payment": 2253,
-   "payment_level": "tight",
+   "monthly_payment": 2249,
+   "payment_level": "comfortable",
    "down_pct": 0.145,
    "pmi_monthly": 89,
    "cash_needed": 89258,
@@ -1894,7 +1894,7 @@
     "Has a garage",
     "Offer $278k or less to clear ~$40k profit",
     "Dated but livable: room to add value with cosmetic updates",
-    "Payment ~$1,915/mo: comfortable for your budget",
+    "Payment ~$1,912/mo: comfortable for your budget",
     "Trim the fix-up by ~$3k to reach 20% down and drop PMI entirely"
    ],
    "cons": [
@@ -1918,7 +1918,7 @@
    "buy_closing": 8925,
    "sale_costs": 22369,
    "target_profit": 40000,
-   "monthly_payment": 1915,
+   "monthly_payment": 1912,
    "payment_level": "comfortable",
    "down_pct": 0.19,
    "pmi_monthly": 44,
@@ -1960,7 +1960,7 @@
    "fit_score": 51,
    "score_breakdown": {
     "profit": 17.3,
-    "affordability": 2.1,
+    "affordability": 2.2,
     "resale_layout": 12.8,
     "value_vs_market": 9.9,
     "condition": 3.5,
@@ -1979,7 +1979,7 @@
     "No garage",
     "Built 1919: check for lead paint, the electrical, and the sewer line",
     "Heavy fixer: may be hard to live in or finance while you work on it",
-    "Payment ~$2,821/mo: likely more than you'd want to carry",
+    "Payment ~$2,817/mo: likely more than you'd want to carry",
     "Needs ~$116k cash to buy and fix: more than your cash budget"
    ],
    "rehab_tier": "heavy",
@@ -1998,7 +1998,7 @@
    "buy_closing": 10800,
    "sale_costs": 33399,
    "target_profit": 40000,
-   "monthly_payment": 2821,
+   "monthly_payment": 2817,
    "payment_level": "high",
    "down_pct": 0.03,
    "pmi_monthly": 189,
@@ -2040,7 +2040,7 @@
    "fit_score": 51,
    "score_breakdown": {
     "profit": 8.0,
-    "affordability": 11.0,
+    "affordability": 11.1,
     "resale_layout": 11.2,
     "value_vs_market": 3.0,
     "condition": 10.0,
@@ -2059,7 +2059,7 @@
     "Only 1 bathroom: adding a second is a common value-add",
     "No garage",
     "Built 1916: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,578/mo: doable but tight"
+    "Payment ~$2,573/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 336600,
@@ -2077,7 +2077,7 @@
    "buy_closing": 11097,
    "sale_costs": 28119,
    "target_profit": 40000,
-   "monthly_payment": 2578,
+   "monthly_payment": 2573,
    "payment_level": "tight",
    "down_pct": 0.12,
    "pmi_monthly": 103,
@@ -2138,7 +2138,7 @@
     "$282/sqft is above the ~$246 Springville median",
     "Only 1 bathroom: adding a second is a common value-add",
     "Built 1938: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,658/mo: doable but tight"
+    "Payment ~$2,653/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 331116,
@@ -2156,7 +2156,7 @@
    "buy_closing": 11397,
    "sale_costs": 28854,
    "target_profit": 40000,
-   "monthly_payment": 2658,
+   "monthly_payment": 2653,
    "payment_level": "tight",
    "down_pct": 0.115,
    "pmi_monthly": 106,
@@ -2164,7 +2164,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2202,7 +2202,7 @@
    "fit_score": 50,
    "score_breakdown": {
     "profit": 9.8,
-    "affordability": 9.0,
+    "affordability": 9.1,
     "resale_layout": 5.2,
     "value_vs_market": 6.6,
     "condition": 10.0,
@@ -2221,7 +2221,7 @@
    ],
    "cons": [
     "Built 1939: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,747/mo: doable but tight",
+    "Payment ~$2,742/mo: doable but tight",
     "2 bed / 1 bath: fewer buyers when you sell"
    ],
    "rehab_tier": "medium",
@@ -2240,7 +2240,7 @@
    "buy_closing": 11400,
    "sale_costs": 29749,
    "target_profit": 40000,
-   "monthly_payment": 2747,
+   "monthly_payment": 2742,
    "payment_level": "tight",
    "down_pct": 0.095,
    "pmi_monthly": 143,
@@ -2248,7 +2248,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2302,7 +2302,7 @@
     "$313/sqft is above the ~$279 Provo median",
     "Only 1 bathroom: adding a second is a common value-add",
     "No garage",
-    "Payment ~$2,552/mo: doable but tight"
+    "Payment ~$2,548/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 329499,
@@ -2320,7 +2320,7 @@
    "buy_closing": 11100,
    "sale_costs": 27756,
    "target_profit": 40000,
-   "monthly_payment": 2552,
+   "monthly_payment": 2548,
    "payment_level": "tight",
    "down_pct": 0.13,
    "pmi_monthly": 102,
@@ -2366,7 +2366,7 @@
    "fit_score": 50,
    "score_breakdown": {
     "profit": 7.1,
-    "affordability": 9.6,
+    "affordability": 9.7,
     "resale_layout": 15.0,
     "value_vs_market": 0.0,
     "condition": 10.0,
@@ -2385,7 +2385,7 @@
     "Stretch: $10k over your $380k target",
     "$346/sqft is above the ~$284 Provo median",
     "Built 1949: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,697/mo: doable but tight"
+    "Payment ~$2,692/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 320352,
@@ -2403,7 +2403,7 @@
    "buy_closing": 11697,
    "sale_costs": 28939,
    "target_profit": 40000,
-   "monthly_payment": 2697,
+   "monthly_payment": 2692,
    "payment_level": "tight",
    "down_pct": 0.125,
    "pmi_monthly": 108,
@@ -2411,7 +2411,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2464,7 +2464,7 @@
     "Only 1 bathroom: adding a second is a common value-add",
     "No garage",
     "Built 1908: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,318/mo: doable but tight"
+    "Payment ~$2,314/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 285000,
@@ -2482,7 +2482,7 @@
    "buy_closing": 10497,
    "sale_costs": 25937,
    "target_profit": 40000,
-   "monthly_payment": 2318,
+   "monthly_payment": 2314,
    "payment_level": "tight",
    "down_pct": 0.155,
    "pmi_monthly": 54,
@@ -2524,7 +2524,7 @@
    "fit_score": 50,
    "score_breakdown": {
     "profit": 6.0,
-    "affordability": 14.3,
+    "affordability": 14.4,
     "resale_layout": 11.2,
     "value_vs_market": 0.0,
     "condition": 10.0,
@@ -2545,7 +2545,7 @@
     "No garage",
     "Built 1958: check for lead paint, the electrical, and the sewer line",
     "Thin profit: only ~$20k after fixing up and selling in 3 yrs",
-    "Payment ~$2,306/mo: doable but tight"
+    "Payment ~$2,302/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 265824,
@@ -2563,7 +2563,7 @@
    "buy_closing": 10500,
    "sale_costs": 25774,
    "target_profit": 40000,
-   "monthly_payment": 2306,
+   "monthly_payment": 2302,
    "payment_level": "tight",
    "down_pct": 0.16,
    "pmi_monthly": 54,
@@ -2571,7 +2571,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -2609,7 +2609,7 @@
    "fit_score": 49,
    "score_breakdown": {
     "profit": 7.3,
-    "affordability": 9.6,
+    "affordability": 9.7,
     "resale_layout": 15.0,
     "value_vs_market": 0.0,
     "condition": 10.0,
@@ -2628,7 +2628,7 @@
     "Stretch: $10k over your $380k target",
     "$335/sqft is above the ~$260 Springville median",
     "Built 1957: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,697/mo: doable but tight"
+    "Payment ~$2,692/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 302900,
@@ -2646,7 +2646,7 @@
    "buy_closing": 11697,
    "sale_costs": 29037,
    "target_profit": 40000,
-   "monthly_payment": 2697,
+   "monthly_payment": 2692,
    "payment_level": "tight",
    "down_pct": 0.125,
    "pmi_monthly": 108,
@@ -2688,7 +2688,7 @@
    "fit_score": 47,
    "score_breakdown": {
     "profit": 8.7,
-    "affordability": 8.9,
+    "affordability": 9.0,
     "resale_layout": 11.2,
     "value_vs_market": 2.1,
     "condition": 10.0,
@@ -2708,7 +2708,7 @@
     "Only 1 bathroom: adding a second is a common value-add",
     "No garage",
     "Built 1909: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,753/mo: doable but tight"
+    "Payment ~$2,748/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 345116,
@@ -2726,7 +2726,7 @@
    "buy_closing": 11700,
    "sale_costs": 29786,
    "target_profit": 40000,
-   "monthly_payment": 2753,
+   "monthly_payment": 2748,
    "payment_level": "tight",
    "down_pct": 0.105,
    "pmi_monthly": 111,
@@ -2734,7 +2734,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2768,7 +2768,7 @@
    "fit_score": 46,
    "score_breakdown": {
     "profit": 7.6,
-    "affordability": 9.4,
+    "affordability": 9.5,
     "resale_layout": 11.2,
     "value_vs_market": 0.0,
     "condition": 10.0,
@@ -2790,7 +2790,7 @@
     "Only 1 bathroom: adding a second is a common value-add",
     "No garage",
     "Built 1914: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,711/mo: doable but tight"
+    "Payment ~$2,706/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 316566,
@@ -2808,7 +2808,7 @@
    "buy_closing": 11697,
    "sale_costs": 29202,
    "target_profit": 40000,
-   "monthly_payment": 2711,
+   "monthly_payment": 2706,
    "payment_level": "tight",
    "down_pct": 0.12,
    "pmi_monthly": 109,
@@ -2864,7 +2864,7 @@
     "Price dropped $10k",
     "Offer $287k or less to clear ~$40k profit",
     "Dated but livable: room to add value with cosmetic updates",
-    "Payment ~$1,980/mo: comfortable for your budget",
+    "Payment ~$1,977/mo: comfortable for your budget",
     "Trim the fix-up by ~$2k to reach 20% down and drop PMI entirely"
    ],
    "cons": [
@@ -2891,7 +2891,7 @@
    "buy_closing": 9300,
    "sale_costs": 22626,
    "target_profit": 40000,
-   "monthly_payment": 1980,
+   "monthly_payment": 1977,
    "payment_level": "comfortable",
    "down_pct": 0.195,
    "pmi_monthly": 46,
@@ -2899,7 +2899,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2954,7 +2954,7 @@
     "Has a garage",
     "Offer $318k or less to clear ~$40k profit",
     "Dated but livable: room to add value with cosmetic updates",
-    "Payment ~$2,208/mo: comfortable for your budget"
+    "Payment ~$2,204/mo: comfortable for your budget"
    ],
    "cons": [
     "$425/sqft is above the ~$299 Payson median",
@@ -2980,7 +2980,7 @@
    "buy_closing": 10197,
    "sale_costs": 24740,
    "target_profit": 40000,
-   "monthly_payment": 2208,
+   "monthly_payment": 2204,
    "payment_level": "comfortable",
    "down_pct": 0.175,
    "pmi_monthly": 51,
@@ -3040,7 +3040,7 @@
     "$314/sqft is above the ~$273 Pleasant Grove median",
     "Built 1951: check for lead paint, the electrical, and the sewer line",
     "Heavy fixer: may be hard to live in or finance while you work on it",
-    "Payment ~$2,425/mo: doable but tight",
+    "Payment ~$2,421/mo: doable but tight",
     "2 bed / 1 bath: fewer buyers when you sell"
    ],
    "rehab_tier": "heavy",
@@ -3059,7 +3059,7 @@
    "buy_closing": 9750,
    "sale_costs": 27306,
    "target_profit": 40000,
-   "monthly_payment": 2425,
+   "monthly_payment": 2421,
    "payment_level": "tight",
    "down_pct": 0.07,
    "pmi_monthly": 126,
@@ -3067,7 +3067,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -3113,7 +3113,7 @@
    "pros": [
     "Solar panels",
     "Offer $306k or less to clear ~$40k profit",
-    "Payment ~$2,161/mo: comfortable for your budget",
+    "Payment ~$2,157/mo: comfortable for your budget",
     "Trim the fix-up by ~$2k to reach 20% down and drop PMI entirely"
    ],
    "cons": [
@@ -3140,7 +3140,7 @@
    "buy_closing": 10200,
    "sale_costs": 23409,
    "target_profit": 40000,
-   "monthly_payment": 2161,
+   "monthly_payment": 2157,
    "payment_level": "comfortable",
    "down_pct": 0.195,
    "pmi_monthly": 50,
@@ -3182,7 +3182,7 @@
    "fit_score": 44,
    "score_breakdown": {
     "profit": 6.8,
-    "affordability": 11.5,
+    "affordability": 11.6,
     "resale_layout": 5.2,
     "value_vs_market": 0.0,
     "condition": 10.0,
@@ -3203,7 +3203,7 @@
    "cons": [
     "$340/sqft is above the ~$268 Springville median",
     "Built 1944: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,539/mo: doable but tight",
+    "Payment ~$2,534/mo: doable but tight",
     "2 bed / 1 bath: fewer buyers when you sell"
    ],
    "rehab_tier": "medium",
@@ -3222,7 +3222,7 @@
    "buy_closing": 11100,
    "sale_costs": 27509,
    "target_profit": 40000,
-   "monthly_payment": 2539,
+   "monthly_payment": 2534,
    "payment_level": "tight",
    "down_pct": 0.135,
    "pmi_monthly": 101,
@@ -3268,7 +3268,7 @@
    "fit_score": 44,
    "score_breakdown": {
     "profit": 7.1,
-    "affordability": 9.2,
+    "affordability": 9.3,
     "resale_layout": 15.0,
     "value_vs_market": 0.0,
     "condition": 10.0,
@@ -3288,7 +3288,7 @@
     "Small lot: 0.08 ac",
     "No garage",
     "Built 1933: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,731/mo: doable but tight"
+    "Payment ~$2,726/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 320340,
@@ -3306,7 +3306,7 @@
    "buy_closing": 11850,
    "sale_costs": 29268,
    "target_profit": 40000,
-   "monthly_payment": 2731,
+   "monthly_payment": 2726,
    "payment_level": "tight",
    "down_pct": 0.125,
    "pmi_monthly": 109,
@@ -3314,7 +3314,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -3348,7 +3348,7 @@
    "fit_score": 43,
    "score_breakdown": {
     "profit": 1.5,
-    "affordability": 12.7,
+    "affordability": 12.8,
     "resale_layout": 15.0,
     "value_vs_market": 0.0,
     "condition": 4.5,
@@ -3367,7 +3367,7 @@
     "$374/sqft is above the ~$250 Eagle Mountain median",
     "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
     "Already updated: little left for you to add value",
-    "Payment ~$2,440/mo: doable but tight"
+    "Payment ~$2,436/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 253750,
@@ -3385,7 +3385,7 @@
    "buy_closing": 11397,
    "sale_costs": 25947,
    "target_profit": 40000,
-   "monthly_payment": 2440,
+   "monthly_payment": 2436,
    "payment_level": "tight",
    "down_pct": 0.18,
    "pmi_monthly": 57,
@@ -3427,7 +3427,7 @@
    "fit_score": 43,
    "score_breakdown": {
     "profit": 1.7,
-    "affordability": 10.6,
+    "affordability": 10.7,
     "resale_layout": 15.0,
     "value_vs_market": 2.1,
     "condition": 4.5,
@@ -3448,7 +3448,7 @@
     "$230/sqft is above the ~$203 Eagle Mountain median",
     "Thin profit: only ~$6k after fixing up and selling in 3 yrs",
     "Already updated: little left for you to add value",
-    "Payment ~$2,615/mo: doable but tight"
+    "Payment ~$2,611/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 349160,
@@ -3466,7 +3466,7 @@
    "buy_closing": 11850,
    "sale_costs": 27421,
    "target_profit": 40000,
-   "monthly_payment": 2615,
+   "monthly_payment": 2611,
    "payment_level": "tight",
    "down_pct": 0.15,
    "pmi_monthly": 62,
@@ -3508,7 +3508,7 @@
    "fit_score": 43,
    "score_breakdown": {
     "profit": 7.7,
-    "affordability": 10.8,
+    "affordability": 10.9,
     "resale_layout": 5.2,
     "value_vs_market": 3.3,
     "condition": 10.0,
@@ -3524,7 +3524,7 @@
    "cons": [
     "Built 1906: check for lead paint, the electrical, and the sewer line",
     "Deed restriction: you must live there (no renting at first)",
-    "Payment ~$2,598/mo: doable but tight",
+    "Payment ~$2,593/mo: doable but tight",
     "2 bed / 1 bath: fewer buyers when you sell"
    ],
    "rehab_tier": "medium",
@@ -3543,7 +3543,7 @@
    "buy_closing": 11247,
    "sale_costs": 28322,
    "target_profit": 40000,
-   "monthly_payment": 2598,
+   "monthly_payment": 2593,
    "payment_level": "tight",
    "down_pct": 0.125,
    "pmi_monthly": 104,
@@ -3606,7 +3606,7 @@
     "No garage",
     "Built 1918: check for lead paint, the electrical, and the sewer line",
     "Thin profit: only ~$20k after fixing up and selling in 3 yrs",
-    "Payment ~$2,577/mo: doable but tight"
+    "Payment ~$2,572/mo: doable but tight"
    ],
    "rehab_tier": "medium",
    "market_value": 278304,
@@ -3624,7 +3624,7 @@
    "buy_closing": 11397,
    "sale_costs": 27646,
    "target_profit": 40000,
-   "monthly_payment": 2577,
+   "monthly_payment": 2572,
    "payment_level": "tight",
    "down_pct": 0.145,
    "pmi_monthly": 103,
@@ -3686,7 +3686,7 @@
     "$281/sqft is above the ~$243 Payson median",
     "No garage",
     "Built 1947: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,658/mo: doable but tight",
+    "Payment ~$2,653/mo: doable but tight",
     "2 bed / 1 bath: fewer buyers when you sell"
    ],
    "rehab_tier": "medium",
@@ -3705,7 +3705,7 @@
    "buy_closing": 11397,
    "sale_costs": 28870,
    "target_profit": 40000,
-   "monthly_payment": 2658,
+   "monthly_payment": 2653,
    "payment_level": "tight",
    "down_pct": 0.115,
    "pmi_monthly": 106,
@@ -3713,7 +3713,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3747,7 +3747,7 @@
    "fit_score": 42,
    "score_breakdown": {
     "profit": 5.2,
-    "affordability": 14.6,
+    "affordability": 14.7,
     "resale_layout": 5.2,
     "value_vs_market": 0.0,
     "condition": 10.0,
@@ -3767,7 +3767,7 @@
     "No garage",
     "Built 1950: check for lead paint, the electrical, and the sewer line",
     "Thin profit: only ~$17k after fixing up and selling in 3 yrs",
-    "Payment ~$2,282/mo: doable but tight",
+    "Payment ~$2,278/mo: doable but tight",
     "2 bed / 1 bath: fewer buyers when you sell"
    ],
    "rehab_tier": "medium",
@@ -3786,7 +3786,7 @@
    "buy_closing": 10500,
    "sale_costs": 25383,
    "target_profit": 40000,
-   "monthly_payment": 2282,
+   "monthly_payment": 2278,
    "payment_level": "tight",
    "down_pct": 0.17,
    "pmi_monthly": 53,
@@ -3794,7 +3794,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -3851,7 +3851,7 @@
     "Built 1913: check for lead paint, the electrical, and the sewer line",
     "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
     "Already updated: little left for you to add value",
-    "Payment ~$2,435/mo: doable but tight"
+    "Payment ~$2,431/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 270480,
@@ -3869,7 +3869,7 @@
    "buy_closing": 11370,
    "sale_costs": 25824,
    "target_profit": 40000,
-   "monthly_payment": 2435,
+   "monthly_payment": 2431,
    "payment_level": "tight",
    "down_pct": 0.18,
    "pmi_monthly": 57,
@@ -3936,7 +3936,7 @@
     "Small lot: 0.06 ac",
     "HOA $119/mo",
     "Thin profit: only ~$11k after fixing up and selling in 3 yrs",
-    "Payment ~$2,658/mo: doable but tight"
+    "Payment ~$2,653/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 365238,
@@ -3954,7 +3954,7 @@
    "buy_closing": 11550,
    "sale_costs": 27212,
    "target_profit": 40000,
-   "monthly_payment": 2658,
+   "monthly_payment": 2653,
    "payment_level": "tight",
    "down_pct": 0.155,
    "pmi_monthly": 60,
@@ -3996,7 +3996,7 @@
    "fit_score": 40,
    "score_breakdown": {
     "profit": 8.5,
-    "affordability": 9.1,
+    "affordability": 9.2,
     "resale_layout": 5.2,
     "value_vs_market": 4.0,
     "condition": 10.0,
@@ -4011,7 +4011,7 @@
    ],
    "cons": [
     "Stretch: $10k over your $380k target",
-    "Payment ~$2,739/mo: doable but tight",
+    "Payment ~$2,734/mo: doable but tight",
     "2 bed / 1 bath: fewer buyers when you sell"
    ],
    "rehab_tier": "medium",
@@ -4030,7 +4030,7 @@
    "buy_closing": 11697,
    "sale_costs": 29684,
    "target_profit": 40000,
-   "monthly_payment": 2739,
+   "monthly_payment": 2734,
    "payment_level": "tight",
    "down_pct": 0.11,
    "pmi_monthly": 110,
@@ -4043,6 +4043,86 @@
     {
      "date": "2026-11-07",
      "price": 389900
+    }
+   ],
+   "price_drop": 0
+  },
+  {
+   "id": "92-n-700-w-provo",
+   "address": "92 N 700 W",
+   "city": "Provo",
+   "region": "Central",
+   "price": 350000,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 755,
+   "price_per_sqft": 464,
+   "lot_acres": 0.08,
+   "year_built": 1926,
+   "garage": null,
+   "hoa_monthly": 0,
+   "days_on_market": null,
+   "url": "https://www.coldwellbankerhomes.com/ut/provo/92-n-700-w/pid_75191699/",
+   "photo": "https://images-listings.century21.com/SL/22/09/30/4/_P/2209304_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 6,
+   "description": "Single Family bungalow/cottage in central Provo, 2 bed, 1 bath rental with updated kitchen, new appliances, refreshed flooring. Dual-property opportunity: to be sold alongside the adjacent 681 W 100 N property. Buyer to verify all information.",
+   "mls": "2209304",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 40,
+   "score_breakdown": {
+    "profit": 5.1,
+    "affordability": 14.7,
+    "resale_layout": 5.2,
+    "value_vs_market": 0.0,
+    "condition": 10.0,
+    "price": 1.6,
+    "lot_garage": 0,
+    "hoa": 3.0,
+    "days_on_market": 0
+   },
+   "pros": [
+    "Offer $328k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates"
+   ],
+   "cons": [
+    "$464/sqft is above the ~$334 Provo median",
+    "Small: 755 sqft",
+    "Small lot: 0.08 ac",
+    "Built 1926: check for lead paint, the electrical, and the sewer line",
+    "Thin profit: only ~$17k after fixing up and selling in 3 yrs",
+    "Payment ~$2,278/mo: doable but tight",
+    "2 bed / 1 bath: fewer buyers when you sell"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 252170,
+   "arv": 380200,
+   "rehab_cost": 18875,
+   "selling_costs": 22812,
+   "buy_hold_costs": 10500,
+   "flip_profit": -21987,
+   "flip_roi_pct": -5.8,
+   "live_in_years": 3,
+   "live_in_value": 421535,
+   "live_in_gain": 16867,
+   "live_in_roi_pct": 19,
+   "max_offer": 328000,
+   "buy_closing": 10500,
+   "sale_costs": 25292,
+   "target_profit": 40000,
+   "monthly_payment": 2278,
+   "payment_level": "tight",
+   "down_pct": 0.17,
+   "pmi_monthly": 53,
+   "cash_needed": 88875,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "price": 350000
     }
    ],
    "price_drop": 0
@@ -4072,7 +4152,7 @@
    "fit_score": 40,
    "score_breakdown": {
     "profit": 1.6,
-    "affordability": 11.6,
+    "affordability": 11.7,
     "resale_layout": 15.0,
     "value_vs_market": 0.0,
     "condition": 4.5,
@@ -4092,7 +4172,7 @@
     "Built 1943: check for lead paint, the electrical, and the sewer line",
     "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
     "Already updated: little left for you to add value",
-    "Payment ~$2,529/mo: doable but tight"
+    "Payment ~$2,525/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 304584,
@@ -4110,7 +4190,7 @@
    "buy_closing": 11700,
    "sale_costs": 26633,
    "target_profit": 40000,
-   "monthly_payment": 2529,
+   "monthly_payment": 2525,
    "payment_level": "tight",
    "down_pct": 0.17,
    "pmi_monthly": 59,
@@ -4152,7 +4232,7 @@
    "fit_score": 39,
    "score_breakdown": {
     "profit": 1.6,
-    "affordability": 12.0,
+    "affordability": 12.1,
     "resale_layout": 11.2,
     "value_vs_market": 0.1,
     "condition": 4.5,
@@ -4174,7 +4254,7 @@
     "Built 1943: check for lead paint, the electrical, and the sewer line",
     "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
     "Already updated: little left for you to add value",
-    "Payment ~$2,498/mo: doable but tight"
+    "Payment ~$2,494/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 321360,
@@ -4192,7 +4272,7 @@
    "buy_closing": 11550,
    "sale_costs": 26434,
    "target_profit": 40000,
-   "monthly_payment": 2498,
+   "monthly_payment": 2494,
    "payment_level": "tight",
    "down_pct": 0.17,
    "pmi_monthly": 59,
@@ -4200,7 +4280,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -4234,7 +4314,7 @@
    "fit_score": 39,
    "score_breakdown": {
     "profit": 13.7,
-    "affordability": 0.3,
+    "affordability": 0.4,
     "resale_layout": 11.2,
     "value_vs_market": 2.2,
     "condition": 3.5,
@@ -4255,7 +4335,7 @@
     "No garage",
     "Built 1906: check for lead paint, the electrical, and the sewer line",
     "Heavy fixer: may be hard to live in or finance while you work on it",
-    "Payment ~$2,971/mo: likely more than you'd want to carry",
+    "Payment ~$2,966/mo: likely more than you'd want to carry",
     "Needs ~$95k cash to buy and fix: more than your cash budget"
    ],
    "rehab_tier": "heavy",
@@ -4274,7 +4354,7 @@
    "buy_closing": 11397,
    "sale_costs": 32522,
    "target_profit": 40000,
-   "monthly_payment": 2971,
+   "monthly_payment": 2966,
    "payment_level": "high",
    "down_pct": 0.03,
    "pmi_monthly": 200,
@@ -4320,7 +4400,7 @@
    "fit_score": 39,
    "score_breakdown": {
     "profit": 6.5,
-    "affordability": 12.6,
+    "affordability": 12.7,
     "resale_layout": 5.2,
     "value_vs_market": 0.0,
     "condition": 10.0,
@@ -4336,7 +4416,7 @@
    ],
    "cons": [
     "$349/sqft is above the ~$280 Saratoga Springs median",
-    "Payment ~$2,448/mo: doable but tight",
+    "Payment ~$2,443/mo: doable but tight",
     "2 bed / 1 bath: fewer buyers when you sell"
    ],
    "rehab_tier": "medium",
@@ -4355,7 +4435,7 @@
    "buy_closing": 10800,
    "sale_costs": 26691,
    "target_profit": 40000,
-   "monthly_payment": 2448,
+   "monthly_payment": 2443,
    "payment_level": "tight",
    "down_pct": 0.145,
    "pmi_monthly": 97,
@@ -4397,7 +4477,7 @@
    "fit_score": 39,
    "score_breakdown": {
     "profit": 1.5,
-    "affordability": 12.9,
+    "affordability": 13.0,
     "resale_layout": 11.2,
     "value_vs_market": 1.8,
     "condition": 4.5,
@@ -4417,7 +4497,7 @@
     "Built 1954: check for lead paint, the electrical, and the sewer line",
     "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
     "Already updated: little left for you to add value",
-    "Payment ~$2,423/mo: doable but tight"
+    "Payment ~$2,419/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 329216,
@@ -4435,7 +4515,7 @@
    "buy_closing": 11250,
    "sale_costs": 25802,
    "target_profit": 40000,
-   "monthly_payment": 2423,
+   "monthly_payment": 2419,
    "payment_level": "tight",
    "down_pct": 0.175,
    "pmi_monthly": 57,
@@ -4448,86 +4528,6 @@
     {
      "date": "2026-12-06",
      "price": 375000
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "92-n-700-w-provo",
-   "address": "92 N 700 W",
-   "city": "Provo",
-   "region": "Central",
-   "price": 350000,
-   "beds": 2,
-   "baths": 1,
-   "sqft": 755,
-   "price_per_sqft": 464,
-   "lot_acres": 0.08,
-   "year_built": 1926,
-   "garage": null,
-   "hoa_monthly": 0,
-   "days_on_market": null,
-   "url": "https://www.coldwellbankerhomes.com/ut/provo/92-n-700-w/pid_75191699/",
-   "photo": "https://images-listings.century21.com/SL/22/09/30/4/_P/2209304_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 6,
-   "description": "Single Family bungalow/cottage in central Provo, 2 bed, 1 bath rental with updated kitchen, new appliances, refreshed flooring. Dual-property opportunity: to be sold alongside the adjacent 681 W 100 N property. Buyer to verify all information.",
-   "mls": "2209304",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 39,
-   "score_breakdown": {
-    "profit": 5.1,
-    "affordability": 14.6,
-    "resale_layout": 5.2,
-    "value_vs_market": 0.0,
-    "condition": 10.0,
-    "price": 1.6,
-    "lot_garage": 0,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "Offer $328k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates"
-   ],
-   "cons": [
-    "$464/sqft is above the ~$334 Provo median",
-    "Small: 755 sqft",
-    "Small lot: 0.08 ac",
-    "Built 1926: check for lead paint, the electrical, and the sewer line",
-    "Thin profit: only ~$17k after fixing up and selling in 3 yrs",
-    "Payment ~$2,282/mo: doable but tight",
-    "2 bed / 1 bath: fewer buyers when you sell"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 252170,
-   "arv": 380200,
-   "rehab_cost": 18875,
-   "selling_costs": 22812,
-   "buy_hold_costs": 10500,
-   "flip_profit": -21987,
-   "flip_roi_pct": -5.8,
-   "live_in_years": 3,
-   "live_in_value": 421535,
-   "live_in_gain": 16867,
-   "live_in_roi_pct": 19,
-   "max_offer": 328000,
-   "buy_closing": 10500,
-   "sale_costs": 25292,
-   "target_profit": 40000,
-   "monthly_payment": 2282,
-   "payment_level": "tight",
-   "down_pct": 0.17,
-   "pmi_monthly": 53,
-   "cash_needed": 88875,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
-   "price_history": [
-    {
-     "date": "2026-12-24",
-     "price": 350000
     }
    ],
    "price_drop": 0
@@ -4557,7 +4557,7 @@
    "fit_score": 37,
    "score_breakdown": {
     "profit": 5.8,
-    "affordability": 9.7,
+    "affordability": 9.8,
     "resale_layout": 5.2,
     "value_vs_market": 0.0,
     "condition": 10.0,
@@ -4579,7 +4579,7 @@
     "No garage",
     "Built 1970: check for lead paint, the electrical, and the sewer line",
     "Thin profit: only ~$19k after fixing up and selling in 3 yrs",
-    "Payment ~$2,688/mo: doable but tight",
+    "Payment ~$2,684/mo: doable but tight",
     "2 bed / 1 bath: fewer buyers when you sell"
    ],
    "rehab_tier": "medium",
@@ -4598,7 +4598,7 @@
    "buy_closing": 11850,
    "sale_costs": 28605,
    "target_profit": 40000,
-   "monthly_payment": 2688,
+   "monthly_payment": 2684,
    "payment_level": "tight",
    "down_pct": 0.14,
    "pmi_monthly": 108,
@@ -4659,7 +4659,7 @@
     "Only 1 bathroom: adding a second is a common value-add",
     "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
     "Already updated: little left for you to add value",
-    "Payment ~$2,484/mo: doable but tight"
+    "Payment ~$2,480/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 286272,
@@ -4677,7 +4677,7 @@
    "buy_closing": 11547,
    "sale_costs": 26275,
    "target_profit": 40000,
-   "monthly_payment": 2484,
+   "monthly_payment": 2480,
    "payment_level": "tight",
    "down_pct": 0.175,
    "pmi_monthly": 58,
@@ -4685,7 +4685,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -4719,7 +4719,7 @@
    "fit_score": 35,
    "score_breakdown": {
     "profit": 1.4,
-    "affordability": 13.6,
+    "affordability": 13.7,
     "resale_layout": 9.0,
     "value_vs_market": 0.0,
     "condition": 4.5,
@@ -4742,7 +4742,7 @@
     "Small lot: 0.08 ac",
     "HOA $144/mo",
     "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
-    "Payment ~$2,365/mo: doable but tight"
+    "Payment ~$2,361/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 288680,
@@ -4760,7 +4760,7 @@
    "buy_closing": 10500,
    "sale_costs": 23968,
    "target_profit": 40000,
-   "monthly_payment": 2365,
+   "monthly_payment": 2361,
    "payment_level": "tight",
    "down_pct": 0.195,
    "pmi_monthly": 52,
@@ -4827,7 +4827,7 @@
     "Small lot: 0.07 ac",
     "HOA $168/mo",
     "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
-    "Payment ~$2,461/mo: doable but tight"
+    "Payment ~$2,457/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 288400,
@@ -4845,7 +4845,7 @@
    "buy_closing": 10800,
    "sale_costs": 24633,
    "target_profit": 40000,
-   "monthly_payment": 2461,
+   "monthly_payment": 2457,
    "payment_level": "tight",
    "down_pct": 0.19,
    "pmi_monthly": 53,
@@ -4887,7 +4887,7 @@
    "fit_score": 33,
    "score_breakdown": {
     "profit": 1.5,
-    "affordability": 12.2,
+    "affordability": 12.3,
     "resale_layout": 9.0,
     "value_vs_market": 0.0,
     "condition": 4.5,
@@ -4908,7 +4908,7 @@
     "Small lot: 0.08 ac",
     "HOA $144/mo",
     "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
-    "Payment ~$2,480/mo: doable but tight"
+    "Payment ~$2,476/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 288680,
@@ -4926,7 +4926,7 @@
    "buy_closing": 10950,
    "sale_costs": 24966,
    "target_profit": 40000,
-   "monthly_payment": 2480,
+   "monthly_payment": 2476,
    "payment_level": "tight",
    "down_pct": 0.185,
    "pmi_monthly": 55,
@@ -4968,7 +4968,7 @@
    "fit_score": 31,
    "score_breakdown": {
     "profit": 1.5,
-    "affordability": 10.8,
+    "affordability": 10.9,
     "resale_layout": 9.0,
     "value_vs_market": 0.0,
     "condition": 4.5,
@@ -4987,7 +4987,7 @@
     "$369/sqft is above the ~$280 Saratoga Springs median",
     "HOA $144/mo",
     "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
-    "Payment ~$2,598/mo: doable but tight"
+    "Payment ~$2,594/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 288680,
@@ -5005,7 +5005,7 @@
    "buy_closing": 11400,
    "sale_costs": 25964,
    "target_profit": 40000,
-   "monthly_payment": 2598,
+   "monthly_payment": 2594,
    "payment_level": "tight",
    "down_pct": 0.175,
    "pmi_monthly": 57,
@@ -5051,7 +5051,7 @@
    "fit_score": 31,
    "score_breakdown": {
     "profit": 1.4,
-    "affordability": 12.7,
+    "affordability": 12.8,
     "resale_layout": 9.0,
     "value_vs_market": 0.0,
     "condition": 4.5,
@@ -5072,7 +5072,7 @@
     "Small lot: 0.08 ac",
     "HOA $144/mo",
     "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
-    "Payment ~$2,437/mo: doable but tight"
+    "Payment ~$2,433/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 288680,
@@ -5090,7 +5090,7 @@
    "buy_closing": 10800,
    "sale_costs": 24633,
    "target_profit": 40000,
-   "monthly_payment": 2437,
+   "monthly_payment": 2433,
    "payment_level": "tight",
    "down_pct": 0.19,
    "pmi_monthly": 53,
@@ -5098,7 +5098,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -5153,7 +5153,7 @@
     "Small lot: 0.08 ac",
     "HOA $144/mo",
     "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
-    "Payment ~$2,511/mo: doable but tight"
+    "Payment ~$2,507/mo: doable but tight"
    ],
    "rehab_tier": "light",
    "market_value": 288680,
@@ -5171,7 +5171,7 @@
    "buy_closing": 11100,
    "sale_costs": 25299,
    "target_profit": 40000,
-   "monthly_payment": 2511,
+   "monthly_payment": 2507,
    "payment_level": "tight",
    "down_pct": 0.185,
    "pmi_monthly": 55,
@@ -5179,7 +5179,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "price_history": [
     {
      "date": "2026-11-07",
