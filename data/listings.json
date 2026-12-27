@@ -175,7 +175,7 @@
      "price": 365000
     }
    ],
-   "status": "active"
+   "status": "gone"
   },
   "130-n-provo-river-rd-241-saratoga-springs": {
    "data": {
@@ -233,7 +233,7 @@
     "year_built": 1941
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -265,7 +265,7 @@
     "year_built": 1992
    },
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -416,7 +416,7 @@
     "year_built": 1970
    },
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -610,7 +610,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -676,7 +676,7 @@
     "year_built": 2007
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1138,7 +1138,7 @@
     "year_built": 1906
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1273,7 +1273,7 @@
     "year_built": 1986
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1529,7 +1529,7 @@
     "year_built": 1923
    },
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -1562,7 +1562,7 @@
     "year_built": 1967
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1855,7 +1855,7 @@
     "year_built": 1916
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1888,7 +1888,7 @@
     "year_built": 1944
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2198,7 +2198,7 @@
     "year_built": 1931
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2234,7 +2234,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -2392,7 +2392,7 @@
     "year_built": 1933
    },
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -2424,7 +2424,7 @@
     "year_built": 1903
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2457,7 +2457,7 @@
     "year_built": 1954
    },
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-12-06",
@@ -2850,7 +2850,7 @@
     "year_built": 1926
    },
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -2989,7 +2989,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -3099,5 +3099,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }
