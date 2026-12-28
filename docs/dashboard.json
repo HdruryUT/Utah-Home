@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0721,
@@ -65,85 +65,6 @@
   "target_max": 380000
  },
  "rows": [
-  {
-   "id": "1047-w-720-n-orem",
-   "address": "1047 W 720 N",
-   "city": "Orem",
-   "region": "Central",
-   "price": 340000,
-   "beds": 3,
-   "baths": 3,
-   "sqft": 2238,
-   "price_per_sqft": 152,
-   "lot_acres": 0.13,
-   "year_built": 1999,
-   "garage": false,
-   "hoa_monthly": 0,
-   "days_on_market": null,
-   "url": "https://www.coldwellbankerhomes.com/ut/orem/1047-w-720-n/pid_75043100/",
-   "photo": "https://images-listings.century21.com/SL/22/04/54/7/_P/2204547_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 2,
-   "description": "Single Family home in Orem with 3 bedrooms, 2 full baths and 1 partial bath, 2,238 sq ft on 0.13 acre, 3-story A-Frame with full basement, brick exterior, 1-space covered carport. Under contract.",
-   "mls": "2204547",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 87,
-   "score_breakdown": {
-    "profit": 30.0,
-    "affordability": 11.7,
-    "resale_layout": 15.0,
-    "value_vs_market": 13.8,
-    "condition": 10.0,
-    "price": 1.9,
-    "lot_garage": 1.5,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "$152/sqft vs ~$205 Orem median (26% below)",
-    "Roomy: 2,238 sqft",
-    "Strong profit potential: ~$129k after fixing up and selling in 3 yrs",
-    "Clears ~$40k profit even at asking price",
-    "Dated but livable: room to add value with cosmetic updates",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "No garage",
-    "Payment ~$2,527/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 458790,
-   "arv": 513845,
-   "rehab_cost": 55950,
-   "selling_costs": 30831,
-   "buy_hold_costs": 10200,
-   "flip_profit": 76864,
-   "flip_roi_pct": 18.9,
-   "live_in_years": 3,
-   "live_in_value": 569709,
-   "live_in_gain": 129377,
-   "live_in_roi_pct": 144,
-   "max_offer": 427000,
-   "buy_closing": 10200,
-   "sale_costs": 34183,
-   "target_profit": 40000,
-   "monthly_payment": 2527,
-   "payment_level": "tight",
-   "down_pct": 0.07,
-   "pmi_monthly": 132,
-   "cash_needed": 89950,
-   "cash_ok": true,
-   "status": "pending",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-25",
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "price": 340000
-    }
-   ],
-   "price_drop": 0
-  },
   {
    "id": "130-w-600-n-spanish-fork",
    "address": "130 W 600 N",
@@ -299,7 +220,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -717,7 +638,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1048,7 +969,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1127,7 +1048,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1287,7 +1208,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1371,7 +1292,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1454,7 +1375,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1611,7 +1532,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -1694,7 +1615,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -1780,85 +1701,6 @@
    "price_drop": 0
   },
   {
-   "id": "44-e-400-n-lehi",
-   "address": "44 E 400 N",
-   "city": "Lehi",
-   "region": "North",
-   "price": 297500,
-   "beds": 2,
-   "baths": 1,
-   "sqft": 969,
-   "price_per_sqft": 307,
-   "lot_acres": 0.15,
-   "year_built": 1947,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": null,
-   "url": "https://www.coldwellbankerhomes.com/ut/lehi/44-e-400-n/pid_72091805/",
-   "photo": "https://images-listings.century21.com/SL/21/66/78/0/_P/2166780_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 9,
-   "description": "Lehi bungalow, 2 bed 1 bath, main-level living. HUD home; bidding rules apply. Under Contract.",
-   "mls": "2166780",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 51,
-   "score_breakdown": {
-    "profit": 5.9,
-    "affordability": 15.0,
-    "resale_layout": 5.2,
-    "value_vs_market": 4.9,
-    "condition": 10.0,
-    "price": 3.4,
-    "lot_garage": 4.0,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "Has a garage",
-    "Offer $278k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Payment ~$1,912/mo: comfortable for your budget",
-    "Trim the fix-up by ~$3k to reach 20% down and drop PMI entirely"
-   ],
-   "cons": [
-    "Built 1947: check for lead paint, the electrical, and the sewer line",
-    "Thin profit: only ~$20k after fixing up and selling in 3 yrs",
-    "2 bed / 1 bath: fewer buyers when you sell"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 286824,
-   "arv": 336260,
-   "rehab_cost": 24225,
-   "selling_costs": 20176,
-   "buy_hold_costs": 8925,
-   "flip_profit": -14566,
-   "flip_roi_pct": -4.4,
-   "live_in_years": 3,
-   "live_in_value": 372817,
-   "live_in_gain": 19798,
-   "live_in_roi_pct": 22,
-   "max_offer": 278000,
-   "buy_closing": 8925,
-   "sale_costs": 22369,
-   "target_profit": 40000,
-   "monthly_payment": 1912,
-   "payment_level": "comfortable",
-   "down_pct": 0.19,
-   "pmi_monthly": 44,
-   "cash_needed": 89675,
-   "cash_ok": true,
-   "status": "pending",
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-24",
-   "price_history": [
-    {
-     "date": "2026-11-11",
-     "price": 297500
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "618-e-500-n-provo",
    "address": "618 E 500 N",
    "city": "Provo",
@@ -1929,7 +1771,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -2008,7 +1850,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2171,7 +2013,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2413,7 +2255,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2494,7 +2336,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -2577,7 +2419,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2739,7 +2581,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2822,7 +2664,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3237,7 +3079,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -3316,7 +3158,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -3397,7 +3239,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -3555,7 +3397,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -3636,7 +3478,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3798,9 +3640,9 @@
    "pmi_monthly": 57,
    "cash_needed": 88790,
    "cash_ok": true,
-   "status": "active",
+   "status": "pending",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -4041,7 +3883,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -4366,7 +4208,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -4608,7 +4450,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-12-22",
@@ -4691,7 +4533,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -4776,7 +4618,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -4857,7 +4699,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -4936,7 +4778,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "price_history": [
     {
      "date": "2026-11-11",

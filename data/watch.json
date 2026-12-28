@@ -158,7 +158,7 @@
  "/ut/spanish-fork/1644-e-ridgefield-rd/pid_73081533/": {
   "address": "1644 E Ridgefield Rd",
   "city": "Spanish Fork",
-  "price": 415000,
+  "price": 405000,
   "first_seen": "2026-11-10"
  },
  "/ut/orem/847-n-275-e/pid_73034073/": {
@@ -734,7 +734,7 @@
  "/ut/eagle-mountain/7162-n-ute-dr-e/pid_73402304/": {
   "address": "7162 N Ute Dr E",
   "city": "Eagle Mountain",
-  "price": 429000,
+  "price": 424000,
   "first_seen": "2026-12-07"
  },
  "/ut/orem/1592-s-main-st/pid_74023412/": {
@@ -958,5 +958,11 @@
   "city": "Payson",
   "price": 409000,
   "first_seen": "2026-12-25"
+ },
+ "/ut/eagle-mountain/1100-e-bell-buoy-way-lot-1408/pid_73795394/": {
+  "address": "1100 E Bell Buoy Way Lot #1408",
+  "city": "Eagle Mountain",
+  "price": 399388,
+  "first_seen": "2026-12-28"
  }
 }
