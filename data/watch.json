@@ -964,5 +964,35 @@
   "city": "Eagle Mountain",
   "price": 399388,
   "first_seen": "2026-12-28"
+ },
+ "/ut/spanish-fork/1299-s-somerset-dr/pid_75213987/": {
+  "address": "1299 S Somerset Dr",
+  "city": "Spanish Fork",
+  "price": 425000,
+  "first_seen": "2026-12-29"
+ },
+ "/ut/saratoga-springs/29-n-jordan-river-way-369/": {
+  "address": "29 N Jordan River Way #369",
+  "city": "Saratoga Springs",
+  "price": 449990,
+  "first_seen": "2026-12-29"
+ },
+ "/ut/springville/127-w-300-n/": {
+  "address": "127 W 300 N",
+  "city": "Springville",
+  "price": 449500,
+  "first_seen": "2026-12-29"
+ },
+ "/ut/saratoga-springs/17-n-jordan-river-way-372/pid_71937677/": {
+  "address": "17 N Jordan River Way #372",
+  "city": "Saratoga Springs",
+  "price": 449990,
+  "first_seen": "2026-12-29"
+ },
+ "/ut/saratoga-springs/3269-s-peregrine-trail/pid_71676203/": {
+  "address": "3269 S Peregrine Trail",
+  "city": "Saratoga Springs",
+  "price": 450000,
+  "first_seen": "2026-12-29"
  }
 }

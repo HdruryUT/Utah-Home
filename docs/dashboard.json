@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0721,
@@ -301,7 +301,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -385,7 +385,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -885,7 +885,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1208,7 +1208,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1701,6 +1701,85 @@
    "price_drop": 0
   },
   {
+   "id": "44-e-400-n-lehi",
+   "address": "44 E 400 N",
+   "city": "Lehi",
+   "region": "North",
+   "price": 297500,
+   "beds": 2,
+   "baths": 1,
+   "sqft": 969,
+   "price_per_sqft": 307,
+   "lot_acres": 0.15,
+   "year_built": 1947,
+   "garage": true,
+   "hoa_monthly": 0,
+   "days_on_market": null,
+   "url": "https://www.coldwellbankerhomes.com/ut/lehi/44-e-400-n/pid_75210809/",
+   "photo": "https://images-listings.century21.com/SL/21/66/78/0/_P/2166780_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 9,
+   "description": "Lehi bungalow, 2 bed 1 bath, main-level living. HUD home; bidding rules apply. Under Contract.",
+   "mls": "2166780",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 51,
+   "score_breakdown": {
+    "profit": 5.9,
+    "affordability": 15.0,
+    "resale_layout": 5.2,
+    "value_vs_market": 4.9,
+    "condition": 10.0,
+    "price": 3.4,
+    "lot_garage": 4.0,
+    "hoa": 3.0,
+    "days_on_market": 0
+   },
+   "pros": [
+    "Has a garage",
+    "Offer $278k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates",
+    "Payment ~$1,912/mo: comfortable for your budget",
+    "Trim the fix-up by ~$3k to reach 20% down and drop PMI entirely"
+   ],
+   "cons": [
+    "Built 1947: check for lead paint, the electrical, and the sewer line",
+    "Thin profit: only ~$20k after fixing up and selling in 3 yrs",
+    "2 bed / 1 bath: fewer buyers when you sell"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 286824,
+   "arv": 336260,
+   "rehab_cost": 24225,
+   "selling_costs": 20176,
+   "buy_hold_costs": 8925,
+   "flip_profit": -14566,
+   "flip_roi_pct": -4.4,
+   "live_in_years": 3,
+   "live_in_value": 372817,
+   "live_in_gain": 19798,
+   "live_in_roi_pct": 22,
+   "max_offer": 278000,
+   "buy_closing": 8925,
+   "sale_costs": 22369,
+   "target_profit": 40000,
+   "monthly_payment": 1912,
+   "payment_level": "comfortable",
+   "down_pct": 0.19,
+   "pmi_monthly": 44,
+   "cash_needed": 89675,
+   "cash_ok": true,
+   "status": "pending",
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-12-29",
+   "price_history": [
+    {
+     "date": "2026-11-11",
+     "price": 297500
+    }
+   ],
+   "price_drop": 0
+  },
+  {
    "id": "618-e-500-n-provo",
    "address": "618 E 500 N",
    "city": "Provo",
@@ -1850,7 +1929,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1929,7 +2008,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2176,7 +2255,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2255,7 +2334,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2581,7 +2660,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2763,6 +2842,90 @@
    "price_drop": 0
   },
   {
+   "id": "2035-e-weeping-willow-way-eagle-mountain",
+   "address": "2035 E Weeping Willow Way",
+   "city": "Eagle Mountain",
+   "region": "North",
+   "price": 374900,
+   "beds": 3,
+   "baths": 2,
+   "sqft": 1015,
+   "price_per_sqft": 369,
+   "lot_acres": 0.16,
+   "year_built": 2000,
+   "garage": true,
+   "hoa_monthly": 0,
+   "days_on_market": 95,
+   "url": "https://www.coldwellbankerhomes.com/ut/eagle-mountain/2035-e-weeping-willow-way/pid_72926808/",
+   "photo": "https://images-listings.century21.com/SL/21/76/95/4/_P/2176954_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 28,
+   "description": "Recently remodeled rambler with three bedrooms, two bathrooms, two-car garage, private backyard. New kitchen, flooring, HVAC, paint and countertops; xeriscaped front yard. No HOA. Lender credits and transferable home warranty mentioned.",
+   "mls": "2176954",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 44,
+   "score_breakdown": {
+    "profit": 1.5,
+    "affordability": 13.1,
+    "resale_layout": 15.0,
+    "value_vs_market": 0.0,
+    "condition": 4.5,
+    "price": 0.7,
+    "lot_garage": 4.0,
+    "hoa": 3.0,
+    "days_on_market": 2.0
+   },
+   "pros": [
+    "Has a garage",
+    "On market 95 days: room to negotiate",
+    "Price dropped $5k",
+    "Offer $341k or less to clear ~$40k profit",
+    "3+ bed / 2 bath: the layout most buyers want when you sell"
+   ],
+   "cons": [
+    "$369/sqft is above the ~$250 Eagle Mountain median",
+    "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
+    "Already updated: little left for you to add value",
+    "Payment ~$2,406/mo: doable but tight"
+   ],
+   "rehab_tier": "light",
+   "market_value": 253750,
+   "arv": 385050,
+   "rehab_cost": 10150,
+   "selling_costs": 23103,
+   "buy_hold_costs": 11247,
+   "flip_profit": -34350,
+   "flip_roi_pct": -8.7,
+   "live_in_years": 3,
+   "live_in_value": 426912,
+   "live_in_gain": 5000,
+   "live_in_roi_pct": 6,
+   "max_offer": 341000,
+   "buy_closing": 11247,
+   "sale_costs": 25615,
+   "target_profit": 40000,
+   "monthly_payment": 2406,
+   "payment_level": "tight",
+   "down_pct": 0.18,
+   "pmi_monthly": 56,
+   "cash_needed": 88879,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-11-10",
+   "last_seen": "2026-12-29",
+   "price_history": [
+    {
+     "date": "2026-11-10",
+     "price": 379900
+    },
+    {
+     "date": "2026-12-29",
+     "price": 374900
+    }
+   ],
+   "price_drop": 5000
+  },
+  {
    "id": "380-e-300-s-pleasant-grove",
    "address": "380 E 300 S",
    "city": "Pleasant Grove",
@@ -2830,9 +2993,9 @@
    "pmi_monthly": 126,
    "cash_needed": 89480,
    "cash_ok": true,
-   "status": "pending",
+   "status": "active",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -3089,85 +3252,6 @@
    "price_drop": 0
   },
   {
-   "id": "2035-e-weeping-willow-way-eagle-mountain",
-   "address": "2035 E Weeping Willow Way",
-   "city": "Eagle Mountain",
-   "region": "North",
-   "price": 379900,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1015,
-   "price_per_sqft": 374,
-   "lot_acres": 0.16,
-   "year_built": 2000,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": 95,
-   "url": "https://www.coldwellbankerhomes.com/ut/eagle-mountain/2035-e-weeping-willow-way/pid_72926808/",
-   "photo": "https://images-listings.century21.com/SL/21/76/95/4/_P/2176954_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 28,
-   "description": "Recently remodeled rambler with three bedrooms, two bathrooms, two-car garage, private backyard. New kitchen, flooring, HVAC, paint and countertops; xeriscaped front yard. No HOA. Lender credits and transferable home warranty mentioned.",
-   "mls": "2176954",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 43,
-   "score_breakdown": {
-    "profit": 1.5,
-    "affordability": 12.8,
-    "resale_layout": 15.0,
-    "value_vs_market": 0.0,
-    "condition": 4.5,
-    "price": 0.5,
-    "lot_garage": 4.0,
-    "hoa": 3.0,
-    "days_on_market": 2.0
-   },
-   "pros": [
-    "Has a garage",
-    "On market 95 days: room to negotiate",
-    "Offer $346k or less to clear ~$40k profit",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "$374/sqft is above the ~$250 Eagle Mountain median",
-    "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
-    "Already updated: little left for you to add value",
-    "Payment ~$2,436/mo: doable but tight"
-   ],
-   "rehab_tier": "light",
-   "market_value": 253750,
-   "arv": 390050,
-   "rehab_cost": 10150,
-   "selling_costs": 23403,
-   "buy_hold_costs": 11397,
-   "flip_profit": -34800,
-   "flip_roi_pct": -8.7,
-   "live_in_years": 3,
-   "live_in_value": 432455,
-   "live_in_gain": 5061,
-   "live_in_roi_pct": 6,
-   "max_offer": 346000,
-   "buy_closing": 11397,
-   "sale_costs": 25947,
-   "target_profit": 40000,
-   "monthly_payment": 2436,
-   "payment_level": "tight",
-   "down_pct": 0.18,
-   "pmi_monthly": 57,
-   "cash_needed": 89929,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-12-28",
-   "price_history": [
-    {
-     "date": "2026-11-10",
-     "price": 379900
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "2152-e-weeping-willow-way-n-eagle-mountain",
    "address": "2152 E Weeping Willow Way N",
    "city": "Eagle Mountain",
@@ -3239,7 +3323,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -3559,7 +3643,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -3642,7 +3726,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -4045,7 +4129,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -4208,7 +4292,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -4778,7 +4862,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -4861,9 +4945,9 @@
    "pmi_monthly": 53,
    "cash_needed": 89508,
    "cash_ok": true,
-   "status": "active",
+   "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4944,7 +5028,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-07",

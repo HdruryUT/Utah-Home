@@ -128,7 +128,7 @@
     "year_built": 1961
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -330,7 +330,7 @@
     "year_built": 1938
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -475,7 +475,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -643,7 +643,7 @@
     "year_built": 1914
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -846,7 +846,7 @@
     "mls": "2176954",
     "photo": "https://images-listings.century21.com/SL/21/76/95/4/_P/2176954_P00.jpg?format=webp&quality=70&width=800",
     "photo_count": 28,
-    "price": 379900,
+    "price": 374900,
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1015,
@@ -855,11 +855,15 @@
     "year_built": 2000
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-10",
      "price": 379900
+    },
+    {
+     "date": "2026-12-29",
+     "price": 374900
     }
    ],
    "status": "active"
@@ -887,7 +891,7 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -920,7 +924,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -1458,7 +1462,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1492,19 +1496,19 @@
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1036,
-    "status": "pending",
+    "status": "active",
     "url": "https://www.coldwellbankerhomes.com/ut/pleasant-grove/380-e-300-s/pid_74706971/",
     "year_built": 1951
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-12",
      "price": 325000
     }
    ],
-   "status": "pending"
+   "status": "active"
   },
   "387-e-200-s-payson": {
    "data": {
@@ -1650,7 +1654,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/41-n-jordan-river-way-365/pid_72177617/"
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1720,7 +1724,7 @@
     "address": "44 E 400 N",
     "baths": 1,
     "beds": 2,
-    "cb_url": "https://www.coldwellbankerhomes.com/ut/lehi/44-e-400-n/pid_72091805/",
+    "cb_url": "https://www.coldwellbankerhomes.com/ut/lehi/44-e-400-n/pid_75210809/",
     "city": "Lehi",
     "description": "Lehi bungalow, 2 bed 1 bath, main-level living. HUD home; bidding rules apply. Under Contract.",
     "garage": true,
@@ -1733,18 +1737,18 @@
     "source": "Coldwell Banker",
     "sqft": 969,
     "status": "pending",
-    "url": "https://www.coldwellbankerhomes.com/ut/lehi/44-e-400-n/pid_72091805/",
+    "url": "https://www.coldwellbankerhomes.com/ut/lehi/44-e-400-n/pid_75210809/",
     "year_built": 1947
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-11",
      "price": 297500
     }
    ],
-   "status": "gone"
+   "status": "pending"
   },
   "45-n-330-e-american-fork": {
    "data": {
@@ -1922,7 +1926,7 @@
     "year_built": 2026
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2361,7 +2365,7 @@
     "year_built": 1916
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2490,7 +2494,7 @@
     "year_built": 1913
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -2559,7 +2563,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2656,7 +2660,7 @@
     "year_built": 1949
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2684,19 +2688,19 @@
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1031,
-    "status": "active",
+    "status": "pending",
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/83-n-jordan-river-way/pid_74609850/",
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 359990
     }
    ],
-   "status": "active"
+   "status": "pending"
   },
   "837-w-500-n-orem": {
    "data": {
@@ -2783,7 +2787,7 @@
     "year_built": 1940
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2820,7 +2824,7 @@
     "year_built": 1908
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -3089,7 +3093,7 @@
     "year_built": 1950
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-29",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -3099,5 +3103,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }
