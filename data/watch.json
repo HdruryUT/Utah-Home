@@ -657,7 +657,7 @@
   "address": "215 N 360 W",
   "city": "Orem",
   "price": 405000,
-  "first_seen": "2026-12-02"
+  "first_seen": "2026-12-30"
  },
  "/ut/saratoga-springs/188-e-hamilton-row/pid_73398089/": {
   "address": "188 E Hamilton Row",
@@ -770,8 +770,8 @@
  "/ut/payson/196-w-300-s/pid_75042604/": {
   "address": "196 W 300 S",
   "city": "Payson",
-  "price": 420000,
-  "first_seen": "2026-12-09"
+  "price": 400000,
+  "first_seen": "2026-12-30"
  },
  "/ut/spanish-fork/824-e-200-n/pid_75041503/": {
   "address": "824 E 200 N",
@@ -951,7 +951,7 @@
   "address": "855 W 1100 N",
   "city": "Orem",
   "price": 399900,
-  "first_seen": "2026-12-25"
+  "first_seen": "2026-12-30"
  },
  "/ut/payson/742-w-400-s/pid_69680488/": {
   "address": "742 W 400 S",

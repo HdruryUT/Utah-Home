@@ -201,7 +201,7 @@
     "year_built": 2026
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -233,7 +233,7 @@
     "year_built": 1941
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -265,7 +265,7 @@
     "year_built": 1992
    },
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -416,7 +416,7 @@
     "year_built": 1970
    },
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -610,7 +610,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -676,7 +676,7 @@
     "year_built": 2007
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1091,7 +1091,7 @@
      "price": 374900
     }
    ],
-   "status": "active"
+   "status": "gone"
   },
   "2775-w-1390-n-provo": {
    "data": {
@@ -1142,7 +1142,7 @@
     "year_built": 1906
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1268,7 +1268,7 @@
     "mls": "2189237",
     "photo": "https://images-listings.century21.com/SL/21/89/23/7/_P/2189237_P00.jpg?format=webp&quality=70&width=800",
     "photo_count": 36,
-    "price": 370000,
+    "price": 365000,
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1181,
@@ -1277,7 +1277,7 @@
     "year_built": 1986
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1286,6 +1286,10 @@
     {
      "date": "2026-11-20",
      "price": 370000
+    },
+    {
+     "date": "2026-12-30",
+     "price": 365000
     }
    ],
    "status": "active"
@@ -1352,7 +1356,7 @@
      "price": 319900
     }
    ],
-   "status": "active"
+   "status": "gone"
   },
   "341-e-200-s-provo": {
    "data": {
@@ -1533,7 +1537,7 @@
     "year_built": 1923
    },
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -1566,7 +1570,7 @@
     "year_built": 1967
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1741,7 +1745,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1892,7 +1896,7 @@
     "year_built": 1944
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2076,7 +2080,7 @@
     "year_built": 1918
    },
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -2170,7 +2174,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -2202,7 +2206,7 @@
     "year_built": 1931
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2332,7 +2336,7 @@
     "year_built": 1919
    },
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -2396,7 +2400,7 @@
     "year_built": 1933
    },
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -2461,7 +2465,7 @@
     "year_built": 1954
    },
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-12-06",
@@ -2579,31 +2583,35 @@
     "beds": 4,
     "cb_url": "https://www.coldwellbankerhomes.com/ut/payson/742-w-400-s/pid_69680488/",
     "city": "Payson",
-    "days_on_market": 262,
-    "description": "Single-level ranch, 4 bed 2 bath on main plus finished basement. Evaporative cooling, fenced yard, patio, shed. Short sale requiring third-party approval, sold as is.",
+    "days_on_market": 315,
+    "description": "Rambler on a 0.18-acre lot in Payson, 4 bed 2 bath with finished basement. Fenced yard, patio, shed, 1-car carport. Short sale requiring third-party approval, sold as is.",
     "garage": true,
     "hoa_monthly": 0,
     "lot_acres": 0.18,
     "mls": "2137675",
     "photo": "https://images-listings.century21.com/SL/21/37/67/5/_P/2137675_P00.jpg?format=webp&quality=70&width=800",
     "photo_count": 26,
-    "price": 375000,
+    "price": 379000,
     "property_type": "single_family",
-    "source": "Century21",
+    "source": "Coldwell Banker",
     "sqft": 1966,
     "status": "active",
     "url": "https://www.coldwellbankerhomes.com/ut/payson/742-w-400-s/pid_69680488/",
     "year_built": 1940
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 375000
+    },
+    {
+     "date": "2026-12-30",
+     "price": 379000
     }
    ],
-   "status": "gone"
+   "status": "active"
   },
   "7629-n-short-st-eagle-mountain": {
    "data": {
@@ -2627,7 +2635,7 @@
     "year_built": 2001
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2854,7 +2862,7 @@
     "year_built": 1926
    },
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -2993,7 +3001,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -3103,5 +3111,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }

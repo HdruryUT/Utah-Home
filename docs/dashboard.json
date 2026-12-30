@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0721,
@@ -138,7 +138,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -220,7 +220,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -473,7 +473,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -718,7 +718,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1128,7 +1128,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1385,84 +1385,6 @@
    "price_drop": 0
   },
   {
-   "id": "315-n-100-w-santaquin",
-   "address": "315 N 100 W",
-   "city": "Santaquin",
-   "region": "South",
-   "price": 319900,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1080,
-   "price_per_sqft": 296,
-   "lot_acres": 0.19,
-   "year_built": 1996,
-   "garage": false,
-   "hoa_monthly": 0,
-   "days_on_market": 6,
-   "url": "https://www.century21.com/homes/detail/ut/santaquin/315-n-100-w/lid-P00800000HLhoXwcgq9XAMJ1O7IkwmDyWLcFLelR",
-   "photo": "https://images-listings.century21.com/SL/22/04/45/1/_P/2204451_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 12,
-   "description": "Manufactured single-level 3-bedroom, 2-bath home on a 0.19-acre corner lot. Newer water heater, furnace and roof. Needs updates, priced for renovation. Seller financing available.",
-   "mls": "2204451",
-   "source": "Century21",
-   "stretch": false,
-   "fit_score": 56,
-   "score_breakdown": {
-    "profit": 6.6,
-    "affordability": 15.0,
-    "resale_layout": 15.0,
-    "value_vs_market": 2.1,
-    "condition": 10.0,
-    "price": 2.6,
-    "lot_garage": 1.5,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "Seller may offer financing",
-    "Offer $302k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Payment ~$2,103/mo: comfortable for your budget",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "$296/sqft is above the ~$262 Santaquin median",
-    "No garage"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 282960,
-   "arv": 363100,
-   "rehab_cost": 27000,
-   "selling_costs": 21786,
-   "buy_hold_costs": 9597,
-   "flip_profit": -15183,
-   "flip_roi_pct": -4.3,
-   "live_in_years": 3,
-   "live_in_value": 402575,
-   "live_in_gain": 21924,
-   "live_in_roi_pct": 25,
-   "max_offer": 302000,
-   "buy_closing": 9597,
-   "sale_costs": 24154,
-   "target_profit": 40000,
-   "monthly_payment": 2103,
-   "payment_level": "comfortable",
-   "down_pct": 0.165,
-   "pmi_monthly": 49,
-   "cash_needed": 89380,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-20",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 319900
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "565-n-100-w-spanish-fork",
    "address": "565 N 100 W",
    "city": "Spanish Fork",
@@ -1532,7 +1454,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -1623,6 +1545,94 @@
     }
    ],
    "price_drop": 0
+  },
+  {
+   "id": "311-w-1610-s-provo",
+   "address": "311 W 1610 S",
+   "city": "Provo",
+   "region": "Central",
+   "price": 365000,
+   "beds": 3,
+   "baths": 1,
+   "sqft": 1181,
+   "price_per_sqft": 309,
+   "lot_acres": 0.19,
+   "year_built": 1986,
+   "garage": false,
+   "hoa_monthly": 0,
+   "days_on_market": 72,
+   "url": "https://www.coldwellbankerhomes.com/ut/provo/311-w-1610-s/pid_74107609/",
+   "photo": "https://images-listings.century21.com/SL/21/89/23/7/_P/2189237_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 36,
+   "description": "Single Family 2-story home in Provo with 3 bedrooms, 1 bath, open concept, quiet cul-de-sac near freeways, shopping, parks and schools.",
+   "mls": "2189237",
+   "source": "Coldwell Banker",
+   "stretch": false,
+   "fit_score": 51,
+   "score_breakdown": {
+    "profit": 7.2,
+    "affordability": 12.0,
+    "resale_layout": 11.2,
+    "value_vs_market": 2.8,
+    "condition": 10.0,
+    "price": 1.0,
+    "lot_garage": 1.5,
+    "hoa": 3.0,
+    "days_on_market": 2.0
+   },
+   "pros": [
+    "On market 72 days: room to negotiate",
+    "Price dropped $10k",
+    "Offer $350k or less to clear ~$40k profit",
+    "Dated but livable: room to add value with cosmetic updates",
+    "Trim the fix-up by ~$5k to reach 15% down and lower PMI"
+   ],
+   "cons": [
+    "$309/sqft is above the ~$279 Provo median",
+    "Only 1 bathroom: adding a second is a common value-add",
+    "No garage",
+    "Payment ~$2,502/mo: doable but tight"
+   ],
+   "rehab_tier": "medium",
+   "market_value": 329499,
+   "arv": 412240,
+   "rehab_cost": 29525,
+   "selling_costs": 24734,
+   "buy_hold_costs": 10950,
+   "flip_profit": -17969,
+   "flip_roi_pct": -4.4,
+   "live_in_years": 3,
+   "live_in_value": 457058,
+   "live_in_gain": 24159,
+   "live_in_roi_pct": 27,
+   "max_offer": 350000,
+   "buy_closing": 10950,
+   "sale_costs": 27423,
+   "target_profit": 40000,
+   "monthly_payment": 2502,
+   "payment_level": "tight",
+   "down_pct": 0.135,
+   "pmi_monthly": 100,
+   "cash_needed": 89750,
+   "cash_ok": true,
+   "status": "active",
+   "first_seen": "2026-11-07",
+   "last_seen": "2026-12-30",
+   "price_history": [
+    {
+     "date": "2026-11-07",
+     "price": 374999
+    },
+    {
+     "date": "2026-11-20",
+     "price": 370000
+    },
+    {
+     "date": "2026-12-30",
+     "price": 365000
+    }
+   ],
+   "price_drop": 9999
   },
   {
    "id": "341-e-200-s-provo",
@@ -1770,7 +1780,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1850,7 +1860,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -2102,88 +2112,91 @@
    "price_drop": 0
   },
   {
-   "id": "311-w-1610-s-provo",
-   "address": "311 W 1610 S",
-   "city": "Provo",
-   "region": "Central",
-   "price": 370000,
-   "beds": 3,
-   "baths": 1,
-   "sqft": 1181,
-   "price_per_sqft": 313,
-   "lot_acres": 0.19,
-   "year_built": 1986,
-   "garage": false,
+   "id": "742-w-400-s-payson",
+   "address": "742 W 400 S",
+   "city": "Payson",
+   "region": "South",
+   "price": 379000,
+   "beds": 4,
+   "baths": 2,
+   "sqft": 1966,
+   "price_per_sqft": 193,
+   "lot_acres": 0.18,
+   "year_built": 1940,
+   "garage": true,
    "hoa_monthly": 0,
-   "days_on_market": 72,
-   "url": "https://www.coldwellbankerhomes.com/ut/provo/311-w-1610-s/pid_74107609/",
-   "photo": "https://images-listings.century21.com/SL/21/89/23/7/_P/2189237_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 36,
-   "description": "Single Family 2-story home in Provo with 3 bedrooms, 1 bath, open concept, quiet cul-de-sac near freeways, shopping, parks and schools.",
-   "mls": "2189237",
+   "days_on_market": 315,
+   "url": "https://www.coldwellbankerhomes.com/ut/payson/742-w-400-s/pid_69680488/",
+   "photo": "https://images-listings.century21.com/SL/21/37/67/5/_P/2137675_P00.jpg?format=webp&quality=70&width=800",
+   "photo_count": 26,
+   "description": "Rambler on a 0.18-acre lot in Payson, 4 bed 2 bath with finished basement. Fenced yard, patio, shed, 1-car carport. Short sale requiring third-party approval, sold as is.",
+   "mls": "2137675",
    "source": "Coldwell Banker",
    "stretch": false,
    "fit_score": 50,
    "score_breakdown": {
-    "profit": 7.3,
-    "affordability": 11.4,
-    "resale_layout": 11.2,
-    "value_vs_market": 2.3,
-    "condition": 10.0,
-    "price": 0.9,
-    "lot_garage": 1.5,
+    "profit": 19.7,
+    "affordability": 0.5,
+    "resale_layout": 15.0,
+    "value_vs_market": 8.3,
+    "condition": 3.5,
+    "price": 0.6,
+    "lot_garage": 4.0,
     "hoa": 3.0,
-    "days_on_market": 2.0
+    "days_on_market": 2.0,
+    "dealbreakers": -6
    },
    "pros": [
-    "On market 72 days: room to negotiate",
-    "Price dropped $5k",
-    "Offer $355k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "Trim the fix-up by ~$7k to reach 15% down and lower PMI"
+    "Roomy: 1,966 sqft",
+    "Has a garage",
+    "On market 315 days: room to negotiate",
+    "Strong profit potential: ~$66k after fixing up and selling in 3 yrs",
+    "Clears ~$40k profit even at asking price",
+    "3+ bed / 2 bath: the layout most buyers want when you sell"
    ],
    "cons": [
-    "$313/sqft is above the ~$279 Provo median",
-    "Only 1 bathroom: adding a second is a common value-add",
-    "No garage",
-    "Payment ~$2,548/mo: doable but tight"
+    "Built 1940: check for lead paint, the electrical, and the sewer line",
+    "Heavy fixer: may be hard to live in or finance while you work on it",
+    "Short sale: needs bank approval, which can take months",
+    "Payment ~$2,959/mo: likely more than you'd want to carry",
+    "Needs ~$131k cash to buy and fix: more than your cash budget"
    ],
-   "rehab_tier": "medium",
-   "market_value": 329499,
-   "arv": 417240,
-   "rehab_cost": 29525,
-   "selling_costs": 25034,
-   "buy_hold_costs": 11100,
-   "flip_profit": -18419,
-   "flip_roi_pct": -4.5,
+   "rehab_tier": "heavy",
+   "market_value": 410894,
+   "arv": 541195,
+   "rehab_cost": 108130,
+   "selling_costs": 32472,
+   "buy_hold_costs": 11370,
+   "flip_profit": 10223,
+   "flip_roi_pct": 2.1,
    "live_in_years": 3,
-   "live_in_value": 462601,
-   "live_in_gain": 24220,
-   "live_in_roi_pct": 27,
-   "max_offer": 355000,
-   "buy_closing": 11100,
-   "sale_costs": 27756,
+   "live_in_value": 600033,
+   "live_in_gain": 65531,
+   "live_in_roi_pct": 50,
+   "max_offer": 404000,
+   "buy_closing": 11370,
+   "sale_costs": 36002,
    "target_profit": 40000,
-   "monthly_payment": 2548,
-   "payment_level": "tight",
-   "down_pct": 0.13,
-   "pmi_monthly": 102,
-   "cash_needed": 88725,
-   "cash_ok": true,
+   "monthly_payment": 2959,
+   "payment_level": "high",
+   "down_pct": 0.03,
+   "pmi_monthly": 199,
+   "cash_needed": 130870,
+   "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
-     "price": 374999
+     "price": 375000
     },
     {
-     "date": "2026-11-20",
-     "price": 370000
+     "date": "2026-12-30",
+     "price": 379000
     }
    ],
-   "price_drop": 4999
+   "price_drop": 0
   },
   {
    "id": "821-w-1280-n-provo",
@@ -2832,7 +2845,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3076,7 +3089,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -3158,7 +3171,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3242,7 +3255,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -3333,83 +3346,6 @@
    "price_drop": 0
   },
   {
-   "id": "268-n-300-w-provo",
-   "address": "268 N 300 W",
-   "city": "Provo",
-   "region": "Central",
-   "price": 374900,
-   "beds": 2,
-   "baths": 1,
-   "sqft": 1271,
-   "price_per_sqft": 295,
-   "lot_acres": 0.12,
-   "year_built": 1906,
-   "garage": null,
-   "hoa_monthly": 0,
-   "days_on_market": 39,
-   "url": "https://www.century21.com/homes/detail/ut/provo/268-n-300-w/lid-P00800000HI2NjOuG73TgnT2YPR08kRyZtaG0oXM",
-   "photo": "https://images-listings.century21.com/SL/21/87/95/0/_P/2187950_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 14,
-   "description": "Walkable to BYU, UVU, hospital, downtown. Provo owner-occupancy deed restriction: no leasing for first 12 months, no short-term rentals.",
-   "mls": "2187950",
-   "source": "Century21",
-   "stretch": false,
-   "fit_score": 43,
-   "score_breakdown": {
-    "profit": 7.7,
-    "affordability": 10.9,
-    "resale_layout": 5.2,
-    "value_vs_market": 3.3,
-    "condition": 10.0,
-    "price": 0.7,
-    "lot_garage": 1.5,
-    "hoa": 3.0,
-    "days_on_market": 1.0
-   },
-   "pros": [
-    "Offer $361k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates"
-   ],
-   "cons": [
-    "Built 1906: check for lead paint, the electrical, and the sewer line",
-    "Deed restriction: you must live there (no renting at first)",
-    "Payment ~$2,593/mo: doable but tight",
-    "2 bed / 1 bath: fewer buyers when you sell"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 344441,
-   "arv": 425740,
-   "rehab_cost": 31775,
-   "selling_costs": 25544,
-   "buy_hold_costs": 11247,
-   "flip_profit": -17726,
-   "flip_roi_pct": -4.2,
-   "live_in_years": 3,
-   "live_in_value": 472026,
-   "live_in_gain": 25782,
-   "live_in_roi_pct": 29,
-   "max_offer": 361000,
-   "buy_closing": 11247,
-   "sale_costs": 28322,
-   "target_profit": 40000,
-   "monthly_payment": 2593,
-   "payment_level": "tight",
-   "down_pct": 0.125,
-   "pmi_monthly": 104,
-   "cash_needed": 89884,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-20",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 374900
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "55-n-900-w-provo",
    "address": "55 N 900 W",
    "city": "Provo",
@@ -3481,7 +3417,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -3811,7 +3747,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3967,7 +3903,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -4047,7 +3983,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -4211,7 +4147,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4372,7 +4308,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-12-06",
@@ -4455,7 +4391,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -4702,7 +4638,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-30",
    "price_history": [
     {
      "date": "2026-11-12",
