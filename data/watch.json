@@ -260,7 +260,7 @@
  "/ut/saratoga-springs/75-n-jordan-river-rd/pid_74624949/": {
   "address": "75 N Jordan River Rd",
   "city": "Saratoga Springs",
-  "price": 404640,
+  "price": 399990,
   "first_seen": "2026-11-13"
  },
  "/ut/payson/443-e-100-n/pid_74763548/": {
@@ -392,7 +392,7 @@
  "/ut/eagle-mountain/2075-e-revere-way/pid_74816650/": {
   "address": "2075 E Revere Way",
   "city": "Eagle Mountain",
-  "price": 450000,
+  "price": 425000,
   "first_seen": "2026-11-19"
  },
  "/ut/spanish-fork/419-s-540-w/pid_74820997/": {
@@ -440,7 +440,7 @@
  "/ut/eagle-mountain/4326-e-angie-s-aly/pid_74848559/": {
   "address": "4326 E Angie's Aly",
   "city": "Eagle Mountain",
-  "price": 399999,
+  "price": 397500,
   "first_seen": "2026-11-21"
  },
  "/ut/saratoga-springs/37-n-jordan-river-way/pid_72201488/": {
@@ -824,7 +824,7 @@
  "/ut/eagle-mountain/949-e-eden-st-1699/pid_74620510/": {
   "address": "949 E Eden St #1699",
   "city": "Eagle Mountain",
-  "price": 417990,
+  "price": 399990,
   "first_seen": "2026-12-11"
  },
  "/ut/saratoga-springs/47-e-brushy-canyon-st-s/pid_74535552/": {
@@ -842,7 +842,7 @@
  "/ut/saratoga-springs/348-e-halls-creek-rd/pid_74390614/": {
   "address": "348 E Halls Creek Rd",
   "city": "Saratoga Springs",
-  "price": 444990,
+  "price": 439990,
   "first_seen": "2026-12-11"
  },
  "/ut/eagle-mountain/928-e-cody-st-6118/pid_74315811/": {
@@ -994,5 +994,23 @@
   "city": "Saratoga Springs",
   "price": 450000,
   "first_seen": "2026-12-29"
+ },
+ "/ut/provo/1781-w-80-s/pid_75218347/": {
+  "address": "1781 W 80 S",
+  "city": "Provo",
+  "price": 425000,
+  "first_seen": "2026-12-31"
+ },
+ "/ut/eagle-mountain/3637-n-annabell-street-lot-1405/pid_74852756/": {
+  "address": "3637 N Annabell Street Lot #1405",
+  "city": "Eagle Mountain",
+  "price": 425345,
+  "first_seen": "2026-12-31"
+ },
+ "/ut/orem/63-e-530-s/pid_74787093/": {
+  "address": "63 E 530 S",
+  "city": "Orem",
+  "price": 449000,
+  "first_seen": "2026-12-31"
  }
 }

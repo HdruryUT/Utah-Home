@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0721,
@@ -301,7 +301,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -385,7 +385,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -566,83 +566,6 @@
     {
      "date": "2026-11-07",
      "price": 275000
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "368-s-1000-w-payson",
-   "address": "368 S 1000 W",
-   "city": "Payson",
-   "region": "South",
-   "price": 364000,
-   "beds": 5,
-   "baths": 2,
-   "sqft": 1956,
-   "price_per_sqft": 186,
-   "lot_acres": null,
-   "year_built": null,
-   "garage": null,
-   "hoa_monthly": 0,
-   "days_on_market": null,
-   "url": "https://www.century21.com/homes/detail/ut/payson/368-s-1000-w/lid-P00800000H7NbbykKe3MFZOnS2zqXyYafLZQQB2V",
-   "photo": "https://images-listings.century21.com/SL/21/41/67/2/_P/2141672_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 2,
-   "description": null,
-   "mls": null,
-   "source": "Century21",
-   "stretch": false,
-   "fit_score": 64,
-   "score_breakdown": {
-    "profit": 16.0,
-    "affordability": 9.9,
-    "resale_layout": 15.0,
-    "value_vs_market": 9.3,
-    "condition": 10.0,
-    "price": 1.1,
-    "lot_garage": 0,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "$186/sqft vs ~$209 Payson median (11% below)",
-    "Roomy: 1,956 sqft",
-    "Clears ~$40k profit even at asking price",
-    "Dated but livable: room to add value with cosmetic updates",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "Payment ~$2,671/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 408804,
-   "arv": 457860,
-   "rehab_cost": 48900,
-   "selling_costs": 27472,
-   "buy_hold_costs": 10920,
-   "flip_profit": 6569,
-   "flip_roi_pct": 1.5,
-   "live_in_years": 3,
-   "live_in_value": 507638,
-   "live_in_gain": 53359,
-   "live_in_roi_pct": 60,
-   "max_offer": 377000,
-   "buy_closing": 10920,
-   "sale_costs": 30458,
-   "target_profit": 40000,
-   "monthly_payment": 2671,
-   "payment_level": "tight",
-   "down_pct": 0.08,
-   "pmi_monthly": 140,
-   "cash_needed": 88940,
-   "cash_ok": true,
-   "status": "pending",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-28",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 364000
     }
    ],
    "price_drop": 0
@@ -885,7 +808,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -969,7 +892,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1048,7 +971,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1292,7 +1215,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1375,7 +1298,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1537,7 +1460,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -2018,7 +1941,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2102,7 +2025,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2268,7 +2191,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2428,7 +2351,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -2440,85 +2363,6 @@
     }
    ],
    "price_drop": 39000
-  },
-  {
-   "id": "175-n-700-e-springville",
-   "address": "175 N 700 E",
-   "city": "Springville",
-   "region": "South",
-   "price": 389900,
-   "beds": 3,
-   "baths": 2,
-   "sqft": 1165,
-   "price_per_sqft": 335,
-   "lot_acres": 0.16,
-   "year_built": 1957,
-   "garage": null,
-   "hoa_monthly": 0,
-   "days_on_market": 129,
-   "url": "https://www.century21.com/homes/detail/ut/springville/175-e-700-n/lid-P00800000HDMfhZ7uNhgEjkJF4ieoBpJUUWvyMQe",
-   "photo": "https://images-listings.century21.com/SL/21/68/75/8/_P/2168758_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 32,
-   "description": "Well-kept 3-bed, 2-bath rambler, fenced yard, mature shade tree, rear lounge area. Kitchen updated with new countertops.",
-   "mls": "2168758",
-   "source": "Century21",
-   "stretch": true,
-   "fit_score": 49,
-   "score_breakdown": {
-    "profit": 7.3,
-    "affordability": 9.7,
-    "resale_layout": 15.0,
-    "value_vs_market": 0.0,
-    "condition": 10.0,
-    "price": 0.2,
-    "lot_garage": 1.5,
-    "hoa": 3.0,
-    "days_on_market": 2.0
-   },
-   "pros": [
-    "On market 129 days: room to negotiate",
-    "Offer $375k or less to clear ~$40k profit",
-    "Dated but livable: room to add value with cosmetic updates",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "Stretch: $10k over your $380k target",
-    "$335/sqft is above the ~$260 Springville median",
-    "Built 1957: check for lead paint, the electrical, and the sewer line",
-    "Payment ~$2,692/mo: doable but tight"
-   ],
-   "rehab_tier": "medium",
-   "market_value": 302900,
-   "arv": 436500,
-   "rehab_cost": 29125,
-   "selling_costs": 26190,
-   "buy_hold_costs": 11697,
-   "flip_profit": -20412,
-   "flip_roi_pct": -4.7,
-   "live_in_years": 3,
-   "live_in_value": 483955,
-   "live_in_gain": 24196,
-   "live_in_roi_pct": 27,
-   "max_offer": 375000,
-   "buy_closing": 11697,
-   "sale_costs": 29037,
-   "target_profit": 40000,
-   "monthly_payment": 2692,
-   "payment_level": "tight",
-   "down_pct": 0.125,
-   "pmi_monthly": 108,
-   "cash_needed": 89560,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-12-28",
-   "price_history": [
-    {
-     "date": "2026-11-07",
-     "price": 389900
-    }
-   ],
-   "price_drop": 0
   },
   {
    "id": "1064-e-400-s-springville",
@@ -2756,7 +2600,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3008,7 +2852,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -3498,7 +3342,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3579,7 +3423,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -3747,7 +3591,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3983,7 +3827,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -4065,7 +3909,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -4401,85 +4245,6 @@
    "price_drop": 0
   },
   {
-   "id": "577-w-465-s-spanish-fork",
-   "address": "577 W 465 S",
-   "city": "Spanish Fork",
-   "region": "South",
-   "price": 384900,
-   "beds": 3,
-   "baths": 1,
-   "sqft": 1008,
-   "price_per_sqft": 382,
-   "lot_acres": 0.18,
-   "year_built": 2000,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": 0,
-   "url": "https://www.coldwellbankerhomes.com/ut/spanish-fork/577-w-465-s/pid_75176952/",
-   "photo": "https://images-listings.century21.com/SL/22/03/83/8/_P/2203838_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 0,
-   "description": "Single Family rambler/ranch, single-level home on a quiet Spanish Fork street with 3 bedrooms, 1 bath, 2-car garage. Recent HVAC and water heater upgrades; sprinkler system with secondary water.",
-   "mls": "2203838",
-   "source": "Coldwell Banker",
-   "stretch": true,
-   "fit_score": 37,
-   "score_breakdown": {
-    "profit": 1.5,
-    "affordability": 12.2,
-    "resale_layout": 11.2,
-    "value_vs_market": 0.0,
-    "condition": 4.5,
-    "price": 0.3,
-    "lot_garage": 4.0,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "Has a garage",
-    "Offer $351k or less to clear ~$40k profit"
-   ],
-   "cons": [
-    "Stretch: $5k over your $380k target",
-    "$382/sqft is above the ~$284 Spanish Fork median",
-    "Only 1 bathroom: adding a second is a common value-add",
-    "Thin profit: only ~$5k after fixing up and selling in 3 yrs",
-    "Already updated: little left for you to add value",
-    "Payment ~$2,480/mo: doable but tight"
-   ],
-   "rehab_tier": "light",
-   "market_value": 286272,
-   "arv": 394980,
-   "rehab_cost": 10080,
-   "selling_costs": 23699,
-   "buy_hold_costs": 11547,
-   "flip_profit": -35246,
-   "flip_roi_pct": -8.7,
-   "live_in_years": 3,
-   "live_in_value": 437921,
-   "live_in_gain": 5119,
-   "live_in_roi_pct": 6,
-   "max_offer": 351000,
-   "buy_closing": 11547,
-   "sale_costs": 26275,
-   "target_profit": 40000,
-   "monthly_payment": 2480,
-   "payment_level": "tight",
-   "down_pct": 0.175,
-   "pmi_monthly": 58,
-   "cash_needed": 88984,
-   "cash_ok": true,
-   "status": "active",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
-   "price_history": [
-    {
-     "date": "2026-12-22",
-     "price": 384900
-    }
-   ],
-   "price_drop": 0
-  },
-  {
    "id": "55-n-jordon-river-way-saratoga-springs",
    "address": "55 N Jordon River Way",
    "city": "Saratoga Springs",
@@ -4553,7 +4318,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -4719,7 +4484,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -4883,7 +4648,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -4964,7 +4729,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",

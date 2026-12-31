@@ -128,7 +128,7 @@
     "year_built": 1961
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -330,7 +330,7 @@
     "year_built": 1938
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -475,7 +475,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-12-05",
@@ -577,14 +577,14 @@
     "year_built": 1957
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 389900
     }
    ],
-   "status": "active"
+   "status": "gone"
   },
   "175-s-200-e-payson": {
    "data": {
@@ -676,7 +676,7 @@
     "year_built": 2007
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -785,7 +785,7 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -891,7 +891,7 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -989,7 +989,7 @@
     "year_built": 1939
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1318,7 +1318,7 @@
     "year_built": 1913
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1407,7 +1407,7 @@
     "year_built": 1998
    },
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1433,14 +1433,14 @@
     "url": "https://www.century21.com/homes/detail/ut/payson/368-s-1000-w/lid-P00800000H7NbbykKe3MFZOnS2zqXyYafLZQQB2V"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
      "price": 364000
     }
    ],
-   "status": "pending"
+   "status": "gone"
   },
   "380-e-200-s-spanish-fork": {
    "data": {
@@ -1466,7 +1466,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1505,7 +1505,7 @@
     "year_built": 1951
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -2048,7 +2048,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2113,7 +2113,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -2242,14 +2242,14 @@
     "year_built": 2000
    },
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-12-22",
      "price": 384900
     }
    ],
-   "status": "active"
+   "status": "gone"
   },
   "609-e-100-n-spanish-fork": {
    "data": {
@@ -2305,7 +2305,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -2534,7 +2534,7 @@
     "year_built": 2008
    },
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -2567,7 +2567,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2668,7 +2668,7 @@
     "year_built": 1949
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-12-11",
@@ -2701,7 +2701,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2895,7 +2895,7 @@
     "year_built": 1918
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3001,7 +3001,7 @@
     "year_built": 1943
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-13",
@@ -3033,7 +3033,7 @@
     "year_built": 1974
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -3066,7 +3066,7 @@
     "year_built": 1958
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -3101,7 +3101,7 @@
     "year_built": 1950
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_history": [
     {
      "date": "2026-11-18",
@@ -3111,5 +3111,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }
