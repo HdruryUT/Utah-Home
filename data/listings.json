@@ -233,7 +233,7 @@
     "year_built": 1941
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -265,7 +265,7 @@
     "year_built": 1992
    },
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-30",
@@ -416,7 +416,7 @@
     "year_built": 1970
    },
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-12-21",
@@ -610,7 +610,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -643,7 +643,7 @@
     "year_built": 1914
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -855,7 +855,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -924,7 +924,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-12-14",
@@ -1109,7 +1109,7 @@
     "url": "https://www.century21.com/homes/detail/ut/provo/2775-w-1390/lid-P00800000HF6fPENYgxoxs863S6xp3PZj9ZHl3o7"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1142,7 +1142,7 @@
     "year_built": 1906
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1277,7 +1277,7 @@
     "year_built": 1986
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1374,7 +1374,7 @@
     "url": "https://www.century21.com/homes/detail/ut/provo/341-e-200-s/lid-P00800000HIF4yl7LlfqsqLjYEOeh079eGwPtBZ2"
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1537,7 +1537,7 @@
     "year_built": 1923
    },
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-08",
@@ -1570,7 +1570,7 @@
     "year_built": 1967
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1658,7 +1658,7 @@
     "url": "https://www.coldwellbankerhomes.com/ut/saratoga-springs/41-n-jordan-river-way-365/pid_72177617/"
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1863,7 +1863,7 @@
     "year_built": 1916
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1896,7 +1896,7 @@
     "year_built": 1944
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1921,7 +1921,7 @@
     "garage": true,
     "hoa_monthly": 144,
     "mls": "2167745",
-    "price": 379990,
+    "price": 374990,
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1031,
@@ -1930,7 +1930,7 @@
     "year_built": 2026
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1939,6 +1939,10 @@
     {
      "date": "2026-12-24",
      "price": 379990
+    },
+    {
+     "date": "2027-01-01",
+     "price": 374990
     }
    ],
    "status": "active"
@@ -2206,7 +2210,7 @@
     "year_built": 1931
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2369,7 +2373,7 @@
     "year_built": 1916
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2460,19 +2464,19 @@
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1286,
-    "status": "active",
+    "status": "pending",
     "url": "https://www.coldwellbankerhomes.com/ut/orem/690-n-120-e/pid_74143117/",
     "year_built": 1954
    },
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-12-06",
      "price": 375000
     }
    ],
-   "status": "active"
+   "status": "pending"
   },
   "694-e-100-s-spanish-fork": {
    "data": {
@@ -2498,7 +2502,7 @@
     "year_built": 1913
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -2795,7 +2799,7 @@
     "year_built": 1940
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2832,7 +2836,7 @@
     "year_built": 1908
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2027-01-01",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -3111,5 +3115,5 @@
    "status": "active"
   }
  },
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }

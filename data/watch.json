@@ -1012,5 +1012,23 @@
   "city": "Orem",
   "price": 449000,
   "first_seen": "2026-12-31"
+ },
+ "/ut/saratoga-springs/435-e-halls-creek-rd/pid_73847346/": {
+  "address": "435 E Halls Creek Rd",
+  "city": "Saratoga Springs",
+  "price": 449990,
+  "first_seen": "2027-01-01"
+ },
+ "/ut/eagle-mountain/952-e-cody-st-6121/pid_73783595/": {
+  "address": "952 E Cody St #6121",
+  "city": "Eagle Mountain",
+  "price": 439990,
+  "first_seen": "2027-01-01"
+ },
+ "/ut/eagle-mountain/3633-n-eagle-meadow-dr-312/pid_74295371/": {
+  "address": "3633 N Eagle Meadow Dr #312",
+  "city": "Eagle Mountain",
+  "price": 447490,
+  "first_seen": "2027-01-01"
  }
 }
