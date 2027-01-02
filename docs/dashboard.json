@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "plan": {
   "closing_cost_pct": 0.03,
   "mortgage_rate": 0.0721,
@@ -143,88 +143,6 @@
     {
      "date": "2026-11-07",
      "price": 345000
-    }
-   ],
-   "price_drop": 0
-  },
-  {
-   "id": "7629-n-short-st-eagle-mountain",
-   "address": "7629 N Short St",
-   "city": "Eagle Mountain",
-   "region": "North",
-   "price": 375000,
-   "beds": 3,
-   "baths": 3,
-   "sqft": 2416,
-   "price_per_sqft": 155,
-   "lot_acres": 0.13,
-   "year_built": 2001,
-   "garage": true,
-   "hoa_monthly": 0,
-   "days_on_market": null,
-   "url": "https://www.coldwellbankerhomes.com/ut/eagle-mountain/7629-n-short-st/pid_75065069/",
-   "photo": "https://images-listings.century21.com/SL/22/04/27/2/_P/2204272_P00.jpg?format=webp&quality=70&width=800",
-   "photo_count": 23,
-   "description": "A starter home in a quiet subdivision in east Eagle Mountain, priced below market and needs some updating. New roof, solar panels, stainless appliances, large primary suite. Mostly finished basement could add two bedrooms and a bathroom.",
-   "mls": "2204272",
-   "source": "Coldwell Banker",
-   "stretch": false,
-   "fit_score": 75,
-   "score_breakdown": {
-    "profit": 26.6,
-    "affordability": 11.5,
-    "resale_layout": 15.0,
-    "value_vs_market": 9.7,
-    "condition": 4.5,
-    "price": 0.7,
-    "lot_garage": 4.0,
-    "hoa": 3.0,
-    "days_on_market": 0
-   },
-   "pros": [
-    "$155/sqft vs ~$177 Eagle Mountain median (12% below)",
-    "Roomy: 2,416 sqft",
-    "Has a garage",
-    "Solar panels",
-    "Newer roof",
-    "Strong profit potential: ~$89k after fixing up and selling in 3 yrs",
-    "Clears ~$40k profit even at asking price",
-    "Trim the fix-up by ~$2k to reach 15% down and lower PMI",
-    "3+ bed / 2 bath: the layout most buyers want when you sell"
-   ],
-   "cons": [
-    "Already updated: little left for you to add value",
-    "Payment ~$2,540/mo: doable but tight"
-   ],
-   "rehab_tier": "light",
-   "market_value": 427632,
-   "arv": 478948,
-   "rehab_cost": 24160,
-   "selling_costs": 28737,
-   "buy_hold_costs": 11250,
-   "flip_profit": 39801,
-   "flip_roi_pct": 9.7,
-   "live_in_years": 3,
-   "live_in_value": 531018,
-   "live_in_gain": 88747,
-   "live_in_roi_pct": 99,
-   "max_offer": 422000,
-   "buy_closing": 11250,
-   "sale_costs": 31861,
-   "target_profit": 40000,
-   "monthly_payment": 2540,
-   "payment_level": "tight",
-   "down_pct": 0.145,
-   "pmi_monthly": 102,
-   "cash_needed": 89785,
-   "cash_ok": true,
-   "status": "pending",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-30",
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "price": 375000
     }
    ],
    "price_drop": 0
@@ -892,7 +810,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -971,7 +889,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1215,7 +1133,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1298,7 +1216,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1312,7 +1230,7 @@
    "address": "565 N 100 W",
    "city": "Spanish Fork",
    "region": "South",
-   "price": 385000,
+   "price": 384900,
    "beds": 3,
    "baths": 2,
    "sqft": 1716,
@@ -1343,6 +1261,7 @@
    },
    "pros": [
     "Roomy: 1,716 sqft",
+    "Price dropped $100",
     "Clears ~$40k profit even at asking price",
     "3+ bed / 2 bath: the layout most buyers want when you sell"
    ],
@@ -1358,33 +1277,37 @@
    "arv": 440120,
    "rehab_cost": 17160,
    "selling_costs": 26407,
-   "buy_hold_costs": 11550,
-   "flip_profit": 2,
+   "buy_hold_costs": 11547,
+   "flip_profit": 105,
    "flip_roi_pct": 0.0,
    "live_in_years": 3,
    "live_in_value": 487969,
-   "live_in_gain": 44981,
+   "live_in_gain": 45084,
    "live_in_roi_pct": 51,
    "max_offer": 390000,
-   "buy_closing": 11550,
+   "buy_closing": 11547,
    "sale_costs": 29278,
    "target_profit": 40000,
    "monthly_payment": 2534,
    "payment_level": "tight",
    "down_pct": 0.155,
    "pmi_monthly": 60,
-   "cash_needed": 88385,
+   "cash_needed": 88366,
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-12-05",
      "price": 385000
+    },
+    {
+     "date": "2027-01-02",
+     "price": 384900
     }
    ],
-   "price_drop": 0
+   "price_drop": 100
   },
   {
    "id": "7065-n-cherokee-st-eagle-mountain",
@@ -1460,7 +1383,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -1703,7 +1626,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -1783,7 +1706,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -2025,7 +1948,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -2108,7 +2031,7 @@
    "cash_ok": false,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2351,7 +2274,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -2600,7 +2523,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2769,7 +2692,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -3099,7 +3022,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -3261,7 +3184,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -3342,7 +3265,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3747,7 +3670,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -4318,7 +4241,7 @@
    "cash_ok": true,
    "status": "active",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -4403,7 +4326,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -4484,7 +4407,7 @@
    "cash_ok": true,
    "status": "pending",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-10",

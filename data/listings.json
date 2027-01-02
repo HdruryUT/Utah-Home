@@ -201,7 +201,7 @@
     "year_built": 2026
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-12",
@@ -785,7 +785,7 @@
     "year_built": 1934
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -855,7 +855,7 @@
     "year_built": 2000
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -989,7 +989,7 @@
     "year_built": 1939
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -1318,7 +1318,7 @@
     "year_built": 1913
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -1407,7 +1407,7 @@
     "year_built": 1998
    },
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-27",
@@ -1745,7 +1745,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-11",
@@ -2052,7 +2052,7 @@
     "year_built": 1947
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2084,7 +2084,7 @@
     "year_built": 1918
    },
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-12-17",
@@ -2117,7 +2117,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -2169,7 +2169,7 @@
     "mls": "2202890",
     "photo": "https://images-listings.century21.com/SL/22/02/89/0/_P/2202890_P00.jpg?format=webp&quality=70&width=800",
     "photo_count": 31,
-    "price": 385000,
+    "price": 384900,
     "property_type": "single_family",
     "source": "Coldwell Banker",
     "sqft": 1716,
@@ -2178,11 +2178,15 @@
     "year_built": 1951
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-12-05",
      "price": 385000
+    },
+    {
+     "date": "2027-01-02",
+     "price": 384900
     }
    ],
    "status": "active"
@@ -2309,7 +2313,7 @@
     "year_built": 2027
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-10",
@@ -2340,7 +2344,7 @@
     "year_built": 1919
    },
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-12-04",
@@ -2404,7 +2408,7 @@
     "year_built": 1933
    },
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -2538,7 +2542,7 @@
     "year_built": 2008
    },
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-12-13",
@@ -2604,7 +2608,7 @@
     "year_built": 1940
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -2639,14 +2643,14 @@
     "year_built": 2001
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-12-11",
      "price": 375000
     }
    ],
-   "status": "pending"
+   "status": "gone"
   },
   "821-w-1280-n-provo": {
    "data": {
@@ -2866,7 +2870,7 @@
     "year_built": 1926
    },
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-30",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-12-24",
@@ -2899,7 +2903,7 @@
     "year_built": 1918
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-07",
@@ -3037,7 +3041,7 @@
     "year_built": 1974
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-09",
@@ -3070,7 +3074,7 @@
     "year_built": 1958
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-02",
    "price_history": [
     {
      "date": "2026-11-15",
@@ -3115,5 +3119,5 @@
    "status": "active"
   }
  },
- "updated": "2027-01-01"
+ "updated": "2027-01-02"
 }

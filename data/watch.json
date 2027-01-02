@@ -1030,5 +1030,29 @@
   "city": "Eagle Mountain",
   "price": 447490,
   "first_seen": "2027-01-01"
+ },
+ "/ut/eagle-mountain/944-e-cody-st-6120/pid_73643835/": {
+  "address": "944 E Cody St #6120",
+  "city": "Eagle Mountain",
+  "price": 439990,
+  "first_seen": "2027-01-02"
+ },
+ "/ut/santaquin/379-n-200-w/pid_73273186/": {
+  "address": "379 N 200 W",
+  "city": "Santaquin",
+  "price": 445000,
+  "first_seen": "2027-01-02"
+ },
+ "/ut/eagle-mountain/7084-n-cairns-way/pid_73251395/": {
+  "address": "7084 N Cairns Wy",
+  "city": "Eagle Mountain",
+  "price": 439990,
+  "first_seen": "2027-01-02"
+ },
+ "/ut/eagle-mountain/8704-n-pebble-aly/pid_73225724/": {
+  "address": "8704 N Pebble Aly",
+  "city": "Eagle Mountain",
+  "price": 447900,
+  "first_seen": "2027-01-02"
  }
 }
